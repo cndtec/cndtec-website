@@ -4,16 +4,16 @@
 <meta charset="UTF-8" />
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>기술자료 | CND TECH 씨앤디테크</title>
-<meta name="description" content="잔류응력 측정, 스트레인게이지, 축력 볼트, PCB 응력 측정(IPC/JEDEC 9704A), 텔레메트리 시스템에 관한 씨앤디테크의 기술 자료 모음입니다." />
-<meta property="og:title" content="기술자료 | CND TECH 씨앤디테크" />
+<title>기술자료 — 잔류응력·스트레인게이지·진동·DAQ·센서 | CND TECH 씨앤디테크</title>
+<meta name="description" content="잔류응력 측정(ASTM E837), 스트레인게이지 부착, 볼트 축력, 진동·소음 측정, DAQ·텔레메터리, 센서 선정에 관한 씨앤디테크의 기술자료 47건을 카테고리별로 모았습니다." />
+<meta property="og:title" content="기술자료 — 잔류응력·스트레인게이지·진동·DAQ·센서 | CND TECH 씨앤디테크" />
 <meta property="og:description" content="잔류응력·스트레인게이지·축력볼트·PCB응력·텔레메트리 전문 기술 자료" />
 <meta property="og:type" content="website" />
 <meta property="og:image" content="https://www.cndtec.co.kr/assets/images/cnd-logo-400.png" />
 <meta property="og:image:width" content="400" />
 <meta property="og:image:alt" content="CND TECH 씨앤디테크 로고" />
-<meta property="og:url" content="https://www.cndtec.co.kr/resources/index.html" />
-<link rel="canonical" href="https://www.cndtec.co.kr/resources/index.html" />
+<meta property="og:url" content="https://www.cndtec.co.kr/resources/" />
+<link rel="canonical" href="https://www.cndtec.co.kr/resources/" />
 <link rel="alternate" type="application/rss+xml" title="CND TECH 기술자료" href="https://www.cndtec.co.kr/rss.xml" />
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
@@ -36,10 +36,14 @@ body, .container, p, h1, h2, h3, h4, h5, span, div, li, td, th, button, a {
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "씨앤디테크 기술자료",
-  "url": "https://www.cndtec.co.kr/resources/index.html",
+  "url": "https://www.cndtec.co.kr/resources/",
   "publisher": { "@type": "Organization", "name": "씨앤디테크", "url": "https://www.cndtec.co.kr" },
-  "description": "잔류응력 측정, 스트레인게이지, 축력 볼트, PCB 응력 측정, 텔레메트리 시스템 기술 자료"
+  "description": "잔류응력 측정, 스트레인게이지, 축력 볼트, PCB 응력 측정, 텔레메트리 시스템 기술 자료",
+  "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://www.cndtec.co.kr/resources/category/sensors.html", "name": "센서 기술자료"}, {"@type": "ListItem", "position": 2, "url": "https://www.cndtec.co.kr/resources/category/residual-stress-measurement.html", "name": "잔류응력 측정 기술자료"}, {"@type": "ListItem", "position": 3, "url": "https://www.cndtec.co.kr/resources/category/strain-gauge-force-measurement.html", "name": "스트레인게이지·힘 측정 기술자료"}, {"@type": "ListItem", "position": 4, "url": "https://www.cndtec.co.kr/resources/category/torque-shaft-power.html", "name": "토크·축마력·비틀림진동 기술자료"}, {"@type": "ListItem", "position": 5, "url": "https://www.cndtec.co.kr/resources/category/noise-vibration-measurement.html", "name": "소음·진동 측정 기술자료"}, {"@type": "ListItem", "position": 6, "url": "https://www.cndtec.co.kr/resources/category/daq-telemetry-systems.html", "name": "DAQ·계측 시스템 기술자료"}, {"@type": "ListItem", "position": 7, "url": "https://www.cndtec.co.kr/resources/category/field-measurement-cases.html", "name": "현장 계측 사례 기술자료"}]}
 }
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://www.cndtec.co.kr/"}, {"@type": "ListItem", "position": 2, "name": "기술자료", "item": "https://www.cndtec.co.kr/resources/"}]}
 </script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B25Y10FQK1"></script>
@@ -116,6 +120,12 @@ body, .container, p, h1, h2, h3, h4, h5, span, div, li, td, th, button, a {
 <section style="padding-bottom:100px;">
   <div class="container">
 
+    <div class="res-search" style="margin-bottom:24px;">
+      <label for="resSearch" style="display:block; font-size:14px; font-weight:600; color:var(--charcoal); margin-bottom:8px;">기술자료 검색</label>
+      <input id="resSearch" type="search" placeholder="예: 잔류응력, 스트레인게이지 부착, 볼트 축력, VM31, ISO 10816" autocomplete="off" style="width:100%; max-width:640px; padding:14px 18px; font-size:16px; border:1px solid var(--line); border-radius:12px; background:var(--white); color:var(--charcoal); font-family:'Pretendard',sans-serif;">
+      <p id="resSearchMsg" style="display:none; margin-top:12px; font-size:15px; color:var(--text-dim);"></p>
+    </div>
+
     <div class="res-filter-bar" role="tablist" aria-label="기술자료 카테고리 필터">
       <button class="res-filter-btn active" data-filter="all">전체</button>
       <button class="res-filter-btn" data-filter="sensor">센서</button>
@@ -129,7 +139,7 @@ body, .container, p, h1, h2, h3, h4, h5, span, div, li, td, th, button, a {
 
     <div style="display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:24px;">
 
-      <h3 id="sensor" class="res-cat-heading" data-cat-heading="sensor">센서</h3>
+      <h3 id="sensor" class="res-cat-heading" data-cat-heading="sensor">센서 <a href="category/sensors.html" style="font-size:14px; font-weight:600; letter-spacing:0; text-transform:none; margin-left:12px; color:var(--text-dim); text-decoration:none;">카테고리 페이지 →</a></h3>
 
       <a href="tachometer-sensor.html" data-cat="sensor" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON  RPM센서.png" alt="비접촉식 RPM 측정센서 타코미터 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
@@ -166,7 +176,7 @@ body, .container, p, h1, h2, h3, h4, h5, span, div, li, td, th, button, a {
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <h3 id="stress" class="res-cat-heading" data-cat-heading="stress">잔류응력 측정</h3>
+      <h3 id="stress" class="res-cat-heading" data-cat-heading="stress">잔류응력 측정 <a href="category/residual-stress-measurement.html" style="font-size:14px; font-weight:600; letter-spacing:0; text-transform:none; margin-left:12px; color:var(--text-dim); text-decoration:none;">카테고리 페이지 →</a></h3>
 
       <a href="mts3000-hole-drilling-system.html" data-cat="stress" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 잔류응력측정.png" alt="잔류응력측정 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
@@ -258,7 +268,7 @@ body, .container, p, h1, h2, h3, h4, h5, span, div, li, td, th, button, a {
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <h3 id="strain" class="res-cat-heading" data-cat-heading="strain">스트레인게이지 · 힘 측정</h3>
+      <h3 id="strain" class="res-cat-heading" data-cat-heading="strain">스트레인게이지 · 힘 측정 <a href="category/strain-gauge-force-measurement.html" style="font-size:14px; font-weight:600; letter-spacing:0; text-transform:none; margin-left:12px; color:var(--text-dim); text-decoration:none;">카테고리 페이지 →</a></h3>
 
       <a href="strain-gauge.html" data-cat="strain" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 스트레인게이지.png" alt="스트레인게이지 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
@@ -333,7 +343,7 @@ body, .container, p, h1, h2, h3, h4, h5, span, div, li, td, th, button, a {
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <h3 id="torque" class="res-cat-heading" data-cat-heading="torque">토크 · 축마력 · 비틀림진동</h3>
+      <h3 id="torque" class="res-cat-heading" data-cat-heading="torque">토크 · 축마력 · 비틀림진동 <a href="category/torque-shaft-power.html" style="font-size:14px; font-weight:600; letter-spacing:0; text-transform:none; margin-left:12px; color:var(--text-dim); text-decoration:none;">카테고리 페이지 →</a></h3>
 
       <a href="torque-measurement.html" data-cat="torque" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON TELEMETRY SYSTEM.png" alt="토크 측정 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
@@ -351,7 +361,7 @@ body, .container, p, h1, h2, h3, h4, h5, span, div, li, td, th, button, a {
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <h3 id="vibration" class="res-cat-heading" data-cat-heading="vibration">소음·진동 측정</h3>
+      <h3 id="vibration" class="res-cat-heading" data-cat-heading="vibration">소음·진동 측정 <a href="category/noise-vibration-measurement.html" style="font-size:14px; font-weight:600; letter-spacing:0; text-transform:none; margin-left:12px; color:var(--text-dim); text-decoration:none;">카테고리 페이지 →</a></h3>
 
       <a href="vibration.html" data-cat="vibration" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON DAQ.png" alt="휴대용 진동측정기 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
@@ -449,7 +459,7 @@ body, .container, p, h1, h2, h3, h4, h5, span, div, li, td, th, button, a {
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <h3 id="daq" class="res-cat-heading" data-cat-heading="daq">DAQ · 계측 시스템</h3>
+      <h3 id="daq" class="res-cat-heading" data-cat-heading="daq">DAQ · 계측 시스템 <a href="category/daq-telemetry-systems.html" style="font-size:14px; font-weight:600; letter-spacing:0; text-transform:none; margin-left:12px; color:var(--text-dim); text-decoration:none;">카테고리 페이지 →</a></h3>
 
       <a href="telemetry.html" data-cat="daq" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON TELEMETRY SYSTEM.png" alt="텔레메터리 시스템 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
@@ -493,7 +503,7 @@ body, .container, p, h1, h2, h3, h4, h5, span, div, li, td, th, button, a {
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <h3 id="field" class="res-cat-heading" data-cat-heading="field">현장 계측 사례</h3>
+      <h3 id="field" class="res-cat-heading" data-cat-heading="field">현장 계측 사례 <a href="category/field-measurement-cases.html" style="font-size:14px; font-weight:600; letter-spacing:0; text-transform:none; margin-left:12px; color:var(--text-dim); text-decoration:none;">카테고리 페이지 →</a></h3>
 
       <a href="pzt-tube-gauge.html" data-cat="field" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 현장계측.png" alt="현장 계측 스트레인게이지 부착 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
@@ -569,7 +579,7 @@ body, .container, p, h1, h2, h3, h4, h5, span, div, li, td, th, button, a {
         <div class="footer-col"><h5>CONTACT</h5><ul><li><a href="tel:031-680-1225">031-680-1225</a></li><li><a href="mailto:wgjeon@cndtec.co.kr">wgjeon@cndtec.co.kr</a></li><li><a href="https://candj.tistory.com/" target="_blank" rel="noopener">Tistory Blog</a></li></ul></div>
       </div>
     </div>
-    <div class="footer-meta"><span>© 2026 CNDTECH (씨앤디테크) · 경기도 화성시 동탄영천동 131 코너원스마트타워 1018호 · TEL 031-680-1225 · wgjeon@cndtec.co.kr</span></div>
+    <div class="footer-meta"><span>© 2026 CNDTECH (씨앤디테크) · 경기도 화성시 동탄영천로 131 코너원스마트타워 1018호 · TEL 031-680-1225 · wgjeon@cndtec.co.kr</span></div>
   </div>
 </footer>
 <script>
@@ -621,6 +631,26 @@ if (resInitialHash && Array.from(resHeadings).some(h => h.dataset.catHeading ===
     setTimeout(() => goToResCategory(resInitialHash, 'smooth'), 60);
   });
 }
+
+
+// 기술자료 검색 — 카드 제목·설명·태그에서 모든 검색어(AND)를 포함하는 카드만 표시
+(function(){
+  const input=document.getElementById('resSearch'); if(!input) return;
+  const msg=document.getElementById('resSearchMsg');
+  const cards=Array.from(document.querySelectorAll('.res-card'));
+  const heads=Array.from(document.querySelectorAll('.res-cat-heading'));
+  const idx=cards.map(c=>c.textContent.replace(/\s+/g,' ').toLowerCase());
+  const run=()=>{
+    const q=input.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    let shown=0;
+    cards.forEach((c,i)=>{ const ok=q.every(w=>idx[i].includes(w)); c.classList.toggle('res-hide',!ok); if(ok){shown++; c.classList.add('visible');} });
+    heads.forEach(h=>{ const cat=h.dataset.catHeading; const any=cards.some(c=>c.dataset.cat===cat && !c.classList.contains('res-hide')); h.style.display=any?'':'none'; });
+    if(q.length){ msg.style.display='block'; msg.textContent= shown? ('검색 결과 '+shown+'건') : '일치하는 기술자료가 없습니다. 다른 검색어로 시도하거나 문의 페이지로 연락해 주세요.'; }
+    else { msg.style.display='none'; }
+  };
+  input.addEventListener('input',run);
+  const qs=new URLSearchParams(location.search).get('q'); if(qs){ input.value=qs; run(); }
+})();
 
 // Fade-in
 const observer = new IntersectionObserver(entries => {

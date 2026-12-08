@@ -4,8 +4,8 @@
 # non-www → www 정규화 (Cloudflare에서 실제로 www를 canonical로 사용 중 — 2026-06-22 확인)
 https://cndtec.co.kr/*   https://www.cndtec.co.kr/:splat   301!
 
-# 확장자 없는 URL 지원 (선택적)
-/about     /about.html    200
-/contact   /contact.html  200
-/products  /products.html 200
-/projects  /projects.html 200
+# 확장자 없는 URL → .html 로 301 (canonical·사이트맵과 일치, 중복 URL 방지)
+/about     /about.html    301
+/contact   /contact.html  301
+/products  /products.html 301
+/projects  /projects.html 301

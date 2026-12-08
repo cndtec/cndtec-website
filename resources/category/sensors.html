@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<title>센서 기술자료 — RPM·온도·압력·진동센서 선정 | CND TECH 씨앤디테크</title>
+<meta name="description" content="RPM(타코미터), 적외선 온도, 압력, 가속도(진동) 센서의 측정 방식과 사양, 선정 기준을 정리한 씨앤디테크 기술자료입니다." />
+<meta property="og:title" content="센서 기술자료 — RPM·온도·압력·진동센서 선정 | CND TECH 씨앤디테크" />
+<meta property="og:description" content="RPM(타코미터), 적외선 온도, 압력, 가속도(진동) 센서의 측정 방식과 사양, 선정 기준을 정리한 씨앤디테크 기술자료입니다." />
+<meta property="og:url" content="https://www.cndtec.co.kr/resources/category/sensors.html" />
+<link rel="canonical" href="https://www.cndtec.co.kr/resources/category/sensors.html" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://www.cndtec.co.kr/assets/images/cnd-logo-400.png" />
+<meta property="og:image:width" content="400" />
+<meta property="og:image:alt" content="CND TECH 씨앤디테크 로고" />
+<link rel="alternate" type="application/rss+xml" title="CND TECH 기술자료" href="https://www.cndtec.co.kr/rss.xml" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+<link rel="stylesheet" href="/css/style.css?v=6">
+<style>
+body, .container, p, h1, h2, h3, h4, h5, span, div, li, td, th, button, a {
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Malgun Gothic', sans-serif;
+}
+.res-filter-bar { display:flex; flex-wrap:wrap; gap:12px; margin-bottom:40px; }
+.res-filter-btn { font-family:'Pretendard',sans-serif; font-size:15px; font-weight:600; padding:11px 20px; border-radius:999px; border:1px solid var(--line); background:var(--white); color:var(--text-dim); cursor:pointer; transition:all 0.2s; }
+.res-filter-btn:hover { border-color:var(--accent); color:var(--accent-deep); }
+.res-filter-btn.active { background:var(--charcoal); border-color:var(--charcoal); color:#fff; }
+.res-cat-heading { grid-column:1/-1; font-family:'Pretendard',sans-serif; font-size:20px; font-weight:700; letter-spacing:1.2px; text-transform:uppercase; color:var(--accent-deep); margin:32px 0 -4px; padding-bottom:12px; border-bottom:1px solid var(--line); }
+.res-cat-heading:first-of-type { margin-top:0; }
+.res-card.res-hide { display:none !important; }
+@media (max-width: 700px) { .res-filter-bar { gap:9px; } .res-filter-btn { font-size:13px; padding:9px 16px; } .res-cat-heading { font-size:17px; } }
+</style>
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "센서 기술자료 — RPM·온도·압력·진동센서 선정",
+  "url": "https://www.cndtec.co.kr/resources/category/sensors.html",
+  "description": "RPM(타코미터), 적외선 온도, 압력, 가속도(진동) 센서의 측정 방식과 사양, 선정 기준을 정리한 씨앤디테크 기술자료입니다.",
+  "inLanguage": "ko",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "씨앤디테크",
+    "url": "https://www.cndtec.co.kr/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "씨앤디테크",
+    "url": "https://www.cndtec.co.kr"
+  },
+  "mainEntity": {
+    "@type": "ItemList",
+    "numberOfItems": 4,
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "url": "https://www.cndtec.co.kr/resources/tachometer-sensor.html",
+        "name": "비접촉식 RPM 측정센서 (타코미터)"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "url": "https://www.cndtec.co.kr/resources/ir-temperature-sensor.html",
+        "name": "비접촉식 적외선(IR) 온도센서"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "url": "https://www.cndtec.co.kr/resources/pressure-sensor.html",
+        "name": "BD SENSORS 압력센서"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "url": "https://www.cndtec.co.kr/resources/mmf-accelerometer.html",
+        "name": "MMF 가속도센서 (진동센서)"
+      }
+    ]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "홈",
+      "item": "https://www.cndtec.co.kr/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "기술자료",
+      "item": "https://www.cndtec.co.kr/resources/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "센서",
+      "item": "https://www.cndtec.co.kr/resources/category/sensors.html"
+    }
+  ]
+}
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B25Y10FQK1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B25Y10FQK1');
+</script>
+</head>
+<body>
+<div class="bg-grid"></div>
+<div class="bg-orange-glow"></div>
+
+<header>
+  <div class="nav">
+    <a href="/index.html" class="brand">
+      <img src="/assets/images/cnd-logo.png" alt="CND TECH" class="brand-logo"
+           onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+      <span style="display:none; align-items:center; gap:6px; font-family:'Pretendard',sans-serif; font-weight:700; font-size:18px; color:var(--charcoal)"><span style="color:var(--accent)">CND</span> TECH</span>
+    </a>
+    <nav class="nav-links">
+      <a href="/about.html" data-ko="회사소개" data-en="About">회사소개</a>
+      <a href="/products.html" data-ko="사업분야·제품" data-en="Products">사업분야·제품</a>
+      <a href="/projects.html" data-ko="주요실적" data-en="Projects">주요실적</a>
+      <a href="/resources/" class="page-active" data-ko="기술자료" data-en="Resources">기술자료</a>
+      <a href="/index.html#blog" data-ko="블로그" data-en="Blog">블로그</a>
+      <a href="/contact.html" data-ko="문의" data-en="Contact">문의</a>
+    </nav>
+    <div class="nav-cta">
+      <div class="lang-toggle">
+        <button class="lang-btn active" data-lang="ko">KO</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <a href="/contact.html" class="btn btn-primary" data-ko="문의하기" data-en="Contact Us">문의하기 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+      <button class="menu-toggle" id="menuBtn" aria-label="메뉴">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+<nav class="mobile-subnav" aria-label="모바일 카테고리 메뉴">
+  <a href="/about.html">회사소개</a>
+  <a href="/products.html">사업분야·제품</a>
+  <a href="/projects.html">주요실적</a>
+  <a href="/resources/" class="pill-active">기술자료</a>
+  <a href="/index.html#blog">블로그</a>
+  <a href="/contact.html">문의</a>
+</nav>
+</header>
+
+<div class="mobile-nav" id="mobileNav">
+  <div class="mobile-nav-panel">
+    <button class="mobile-nav-close" id="navClose"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+    <a href="/about.html">회사소개</a>
+    <a href="/products.html">사업분야·제품</a>
+    <a href="/projects.html">주요실적</a>
+    <a href="/resources/">기술자료</a>
+    <a href="/index.html#blog">블로그</a>
+    <a href="/contact.html">문의</a>
+    <div class="nav-divider"></div>
+    <a href="/contact.html" class="btn btn-primary" style="justify-content:center; margin-top:8px">문의하기</a>
+  </div>
+</div>
+
+<main>
+<section style="padding-top:160px; padding-bottom:24px;">
+  <div class="container">
+    <nav aria-label="breadcrumb" style="font-size:14px; color:var(--text-dim); margin-bottom:18px;"><a href="/" style="color:var(--text-dim);">홈</a> &rsaquo; <a href="/resources/" style="color:var(--text-dim);">기술자료</a> &rsaquo; <span style="color:var(--charcoal); font-weight:600;">센서</span></nav>
+    <div class="sec-tag"><span class="bar"></span>TECHNICAL RESOURCES</div>
+    <h1 style="font-family:'Space Grotesk','Pretendard',sans-serif; font-size:clamp(30px,4.6vw,48px); font-weight:700; letter-spacing:-0.03em; margin:16px 0 16px; color:var(--charcoal);">센서 기술자료</h1>
+    <p style="font-size:18px; color:var(--text-dim); max-width:760px; line-height:1.7;">RPM·적외선 온도·압력·가속도(진동) 센서의 방식별 사양과 선정 기준을 정리한 기술자료입니다. (총 4건)</p>
+  </div>
+</section>
+<section style="padding-bottom:60px;">
+  <div class="container">
+    <div style="display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:24px;">
+<a href="/resources/tachometer-sensor.html" data-cat="sensor" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
+        <img src="/assets/images/LINE ICON  RPM센서.png" alt="비접촉식 RPM 측정센서 타코미터 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+        <div style="display:none; width:96px; height:96px; border-radius:16px; margin-bottom:18px; background:var(--orange-tint); align-items:center; justify-content:center; flex-shrink:0;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></div>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">옵티컬·레이저·적외선·유도형</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">비접촉식 RPM 측정센서 (타코미터)</h2>
+        <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">회전체에 접촉하지 않고 회전속도를 측정하는 타코미터용 센서 전 방식 — LED·레이저·방수형·유도형·적외선·고온형까지 방식별 사양 비교.</p>
+        <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
+      </a>
+<a href="/resources/ir-temperature-sensor.html" data-cat="sensor" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
+        <img src="/assets/images/LINE ICON 온도측정.png" alt="비접촉식 적외선 온도센서 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+        <div style="display:none; width:96px; height:96px; border-radius:16px; margin-bottom:18px; background:var(--orange-tint); border:1px solid var(--orange-line); align-items:center; justify-content:center; flex-shrink:0;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z"/><line x1="9" y1="9" x2="12" y2="9"/></svg></div>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">RS485·아날로그·USB · 온도</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">비접촉식 적외선(IR) 온도센서</h2>
+        <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">비접촉식 IR 온도센서 방식별 소개 — RS485·아날로그(0-10V, 4-20mA) 출력형과 USB 인터페이스형 사양 비교, 디지털 인디게이터 연동 사례.</p>
+        <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
+      </a>
+<a href="/resources/pressure-sensor.html" data-cat="sensor" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
+        <img src="/assets/images/LINE ICON 압력측정.png" alt="BD센서 압력센서 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">BD SENSORS · 압력·수위</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">BD SENSORS 압력센서</h2>
+        <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">독일 BD SENSORS 압력센서 전 라인업 — 압력 트랜스미터, 차압 트랜스미터, 디지털 압력계 3대 제품군에 수위레벨·압력스위치까지. 모델별 사양 비교 및 적용 사례.</p>
+        <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
+      </a>
+<a href="/resources/mmf-accelerometer.html" data-cat="sensor" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
+        <img src="/assets/images/LINE ICON 진동측정.png" alt="MMF 가속도센서 진동센서 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+        <div style="display:none; width:96px; height:96px; border-radius:16px; margin-bottom:18px; background:var(--orange-tint); align-items:center; justify-content:center; flex-shrink:0;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg></div>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">MMF · 범용·소형·3축·산업용</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">MMF 가속도센서 (진동센서)</h2>
+        <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">독일 MMF 가속도센서 전 제품군 — 범용·소형·고감도·3축·산업용 가속도센서부터 4-20mA 전류루프 트랜스듀서, 포스 트랜스듀서까지. 모델별 사양 비교 및 선정 가이드.</p>
+        <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
+      </a>
+    </div>
+  </div>
+</section>
+<section style="padding-bottom:100px;">
+  <div class="container">
+    <h2 style="font-size:20px; font-weight:700; color:var(--charcoal); margin-bottom:16px;">다른 카테고리</h2>
+    <div class="res-filter-bar"><a href="/resources/category/residual-stress-measurement.html" class="res-filter-btn" style="text-decoration:none;display:inline-block;">잔류응력 측정</a><a href="/resources/category/strain-gauge-force-measurement.html" class="res-filter-btn" style="text-decoration:none;display:inline-block;">스트레인게이지·힘 측정</a><a href="/resources/category/torque-shaft-power.html" class="res-filter-btn" style="text-decoration:none;display:inline-block;">토크·축마력·비틀림진동</a><a href="/resources/category/noise-vibration-measurement.html" class="res-filter-btn" style="text-decoration:none;display:inline-block;">소음·진동 측정</a><a href="/resources/category/daq-telemetry-systems.html" class="res-filter-btn" style="text-decoration:none;display:inline-block;">DAQ·계측 시스템</a><a href="/resources/category/field-measurement-cases.html" class="res-filter-btn" style="text-decoration:none;display:inline-block;">현장 계측 사례</a><a href="/resources/" class="res-filter-btn" style="text-decoration:none;display:inline-block;">전체 기술자료</a></div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="container">
+    <div class="footer-row">
+      <div class="footer-brand">
+        <img src="/assets/images/cnd-logo-white.png" alt="CND TECH" class="brand-logo-dark" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'">
+        <span style="display:none; font-family:'Pretendard',sans-serif; font-weight:700; font-size:16px; color:#fff">CND TECH</span>
+        <p>시험·계측 토탈 솔루션. 25년 이상의 현장 경험으로, 측정의 정확도를 책임집니다.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col"><h5>COMPANY</h5><ul><li><a href="/about.html">회사소개</a></li><li><a href="/products.html">사업분야</a></li><li><a href="/projects.html">주요실적</a></li></ul></div>
+        <div class="footer-col"><h5>RESOURCES</h5><ul><li><a href="/resources/residual-stress.html">잔류응력 측정</a></li><li><a href="/resources/strain-gauge.html">스트레인게이지</a></li><li><a href="/resources/bolt-tension.html">볼트 축력 측정</a></li><li><a href="/resources/pcb-stress.html">PCB 응력 측정</a></li></ul></div>
+        <div class="footer-col"><h5>CONTACT</h5><ul><li><a href="tel:031-680-1225">031-680-1225</a></li><li><a href="mailto:wgjeon@cndtec.co.kr">wgjeon@cndtec.co.kr</a></li><li><a href="https://candj.tistory.com/" target="_blank" rel="noopener">Tistory Blog</a></li></ul></div>
+      </div>
+    </div>
+    <div class="footer-meta"><span>© 2026 CNDTECH (씨앤디테크) · 경기도 화성시 동탄영천로 131 코너원스마트타워 1018호 · TEL 031-680-1225 · wgjeon@cndtec.co.kr</span></div>
+  </div>
+</footer>
+<script>
+const langBtns = document.querySelectorAll('.lang-btn');
+const setLang = (lang) => {
+  document.documentElement.setAttribute('lang', lang);
+  document.querySelectorAll('[data-ko]').forEach(el => {
+    const t = el.getAttribute('data-' + lang);
+    if (t) el.innerHTML = t.replace(/\n/g, '<br>');
+  });
+  langBtns.forEach(b => b.classList.toggle('active', b.dataset.lang === lang));
+  try { localStorage.setItem('cndtec-lang', lang); } catch(e) {}
+};
+langBtns.forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+try { const saved = localStorage.getItem('cndtec-lang'); if (saved) setLang(saved); } catch(e) {}
+
+// Mobile nav
+const menuBtn = document.getElementById('menuBtn');
+const mobileNav = document.getElementById('mobileNav');
+const navClose = document.getElementById('navClose');
+if (menuBtn && mobileNav) {
+  menuBtn.addEventListener('click', () => mobileNav.classList.add('open'));
+  navClose && navClose.addEventListener('click', () => mobileNav.classList.remove('open'));
+  mobileNav.addEventListener('click', e => { if (e.target === mobileNav) mobileNav.classList.remove('open'); });
+}
+
+// Fade-in
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+}, { threshold: 0.1 });
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+// Scroll header
+window.addEventListener('scroll', () => {
+  document.querySelector('header')?.classList.toggle('scrolled', window.scrollY > 40);
+});
+</script>
+<script src="/js/main.js"></script>
+</body>
+</html>

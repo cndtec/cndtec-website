@@ -1,5 +1,16 @@
 # CND TECH 웹사이트 — 작업 현황
 
+## ⭐ 2026-12-08 완료: SEO 진단보고서 반영 (1·2단계) — URL 통일, 주소 수정, 카테고리 허브, 기술자료 검색
+- **주소**: 전 페이지(about/contact/index/products/projects + resources 47개 + JSON-LD·지도 쿼리·영문 data-en) "동탄영천동 131" → "동탄영천로 131", 영문 Dongtanyeongcheon-ro.
+- **메인**: "8가지 핵심 사업 분야" → "4가지"(실제 카드 4개), 통계 "5 DOMAINS" → "4".
+- **URL 규칙(통일)**: 루트 페이지는 `.html` 형태(about.html 등)를 canonical/og:url/JSON-LD/사이트맵에 사용, 홈은 `https://www.cndtec.co.kr/`, 기술자료 목록은 `https://www.cndtec.co.kr/resources/`. `_redirects`의 확장자 없는 주소(/about 등)는 200 → 301로 변경. 신규 페이지도 이 규칙을 따를 것.
+- **twitter:card**: summary → summary_large_image (5개 페이지).
+- **sitemap.xml**: 위 URL 규칙 반영, lastmod를 git 마지막 커밋일로 재설정, 카테고리 허브 7개 추가(총 60 URL).
+- **BreadcrumbList JSON-LD**: 기술자료 47개 전부 추가(홈 > 기술자료 > 카테고리 > 글). resources/index.html에도 추가.
+- **카테고리 허브 7개 신규**: `resources/category/{sensors, residual-stress-measurement, strain-gauge-force-measurement, torque-shaft-power, noise-vibration-measurement, daq-telemetry-systems, field-measurement-cases}.html` — CollectionPage+ItemList+BreadcrumbList JSON-LD, 눈에 보이는 breadcrumb, 카드 목록은 resources/index.html 카드에서 생성(경로는 루트 절대경로). ⚠️ resources/index.html에 카드를 추가·삭제하면 해당 허브에도 반영해야 함(생성 스크립트는 저장소에 없음).
+- **resources/index.html**: 검색창(#resSearch, `?q=` 지원, AND 검색), 각 카테고리 제목 옆 "카테고리 페이지 →" 링크, title/description 키워드 보강.
+- 미해결(사용자 확인 필요): residual-stress.html 홀 치수 불일치(FAQ 1.6~2mm·0.4~1mm / 본문 1.6~4mm·0.5~2mm), 푸터 "25년 이상" vs 소개서 "20년 이상".
+
 ## ⭐ 2026-07-25 완료: 카드 호버 테두리 과하게 진했던 문제 수정 (전역 .fx-spotlight)
 - 사용자가 스크린샷으로 지적한 카드("데이터 계측"/"센서·트랜스듀서"/"특수 목적 측정" — products.html의 `.area-card`)는 이전에 수정한 `.prod-img-card:hover`가 아니라, `css/style.css`에 정의된 **전역 공용 클래스** `.fx-spotlight:hover`가 적용된 것이었음(about.html·contact.html·index.html·products.html·projects.html의 블로그 카드·프로젝트 카드·영역 카드·제품 카드 등 다수 요소가 공유).
 - `.fx-spotlight:hover`를 `border-color: var(--accent-deep)`(진한 갈색-오렌지) + `box-shadow 2px` → `border-color: var(--accent)`(중간 오렌지) + `box-shadow 1px`로 완화 — 사이트 전역에 동일하게 적용되어 일관되게 더 연해짐.
