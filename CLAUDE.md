@@ -1,7 +1,7 @@
 # CND TECH 웹사이트 — 작업 현황
 
 ## ⭐ 2026-12-16 완료: 노트북 PCB 스트레인 측정 현장 사례 페이지
-- 신규 `resources/laptop-pcb-strain.html`(접두사 `lp-`, car-undercover-strain 구조 차용, 카테고리 field). 고객사 익명("노트북"), 수치는 시험 보고서 표 기준(하면 잔류 302~504 με — 보고서 요약의 315~504는 표와 불일치).
+- 신규 `resources/laptop-pcb-strain.html`(접두사 `lp-`, car-undercover-strain 구조 차용, 카테고리 field). 고객사 익명("노트북"), 공개 정책: 수치(με·%)·결과값·해석식·상세 시험조건·결론/권고는 게재하지 않고 그래프와 시험 내용만 게재(사용자 지시). 의뢰 배경 = 일부 제품 동일 파손 원인 검증.
 - 이미지: assets/images/laptop-pcb-strain/ (사진 13 + 보고서 그림·그래프 13, EXIF 제거).
 - 등록: resources/index.html 카드, category/field-measurement-cases.html(총 7건·ItemList), sitemap.xml, rss.xml, pcb-stress.html 관련 링크.
 
