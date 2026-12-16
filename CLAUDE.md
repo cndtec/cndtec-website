@@ -1,5 +1,10 @@
 # CND TECH 웹사이트 — 작업 현황
 
+## ⭐ 2026-12-16 완료: 노트북 PCB 스트레인 측정 현장 사례 페이지
+- 신규 `resources/laptop-pcb-strain.html`(접두사 `lp-`, car-undercover-strain 구조 차용, 카테고리 field). 고객사 익명("노트북"), 수치는 시험 보고서 표 기준(하면 잔류 302~504 με — 보고서 요약의 315~504는 표와 불일치).
+- 이미지: assets/images/laptop-pcb-strain/ (사진 13 + 보고서 그림·그래프 13, EXIF 제거).
+- 등록: resources/index.html 카드, category/field-measurement-cases.html(총 7건·ItemList), sitemap.xml, rss.xml, pcb-stress.html 관련 링크.
+
 ## ⭐ 2026-12-08 완료: SEO 진단보고서 반영 (1·2단계) — URL 통일, 주소 수정, 카테고리 허브, 기술자료 검색
 - **주소**: 전 페이지(about/contact/index/products/projects + resources 47개 + JSON-LD·지도 쿼리·영문 data-en) "동탄영천동 131" → "동탄영천로 131", 영문 Dongtanyeongcheon-ro.
 - **메인**: "8가지 핵심 사업 분야" → "4가지"(실제 카드 4개), 통계 "5 DOMAINS" → "4".

@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>현장 측정 사례 - 노트북 PCB 스트레인 측정 (스크류 체결·힌지·DROP) | 씨앤디테크</title>
+<meta name="description" content="노트북 메인 PCB(t=1.0mm)의 스크류 체결 순서와 힌지 개폐·DROP 시 변형률을 3축 로제트(TML FRA-1)와 HBK QuantumX로 측정한 현장 사례. 5→1 역순 체결로 잔류 최대 주변형률 3.9~29.7% 감소." />
+<meta name="keywords" content="노트북 PCB 스트레인 측정, PCB 변형률 측정, 스크류 체결 변형률, PCB 스크류 체결 순서, 3축 로제트 스트레인게이지, 주변형률 PS1 PS2, 힌지 개폐 변형률, DROP 변형률, QuantumX, 현장 측정 사례, PCB strain gauge, PCB 조립 응력" />
+<link rel="canonical" href="https://www.cndtec.co.kr/resources/laptop-pcb-strain.html" />
+<meta property="og:title" content="현장 측정 사례 - 노트북 PCB 스트레인 측정 (스크류 체결·힌지·DROP) | 씨앤디테크" />
+<meta property="og:description" content="노트북 메인 PCB(t=1.0mm)의 스크류 체결 순서와 힌지 개폐·DROP 시 변형률을 3축 로제트(TML FRA-1)와 HBK QuantumX로 측정한 현장 사례. 5→1 역순 체결로 잔류 최대 주변형률 3.9~29.7% 감소." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://www.cndtec.co.kr/resources/laptop-pcb-strain.html" />
+<meta property="og:image" content="https://www.cndtec.co.kr/assets/images/laptop-pcb-strain/rosette-gauge-near-connector.jpg" />
+<meta property="og:image:alt" content="노트북 메인 PCB 스크류 인접부에 부착한 3축 로제트 스트레인게이지" />
+<meta property="og:site_name" content="씨앤디테크 기술자료" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+<link rel="stylesheet" href="../css/style.css?v=6">
+<style>
+body, .container, p, h1, h2, h3, h4, h5, span, div, li, td, th, button, a {
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Malgun Gothic', sans-serif;
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "현장 측정 사례 - 노트북 PCB 스트레인 측정 (스크류 체결·힌지·DROP)",
+  "description": "노트북 메인 PCB(t=1.0mm)의 스크류 체결 순서와 힌지 개폐·DROP 시 변형률을 3축 로제트(TML FRA-1)와 HBK QuantumX로 측정한 현장 사례. 5→1 역순 체결로 잔류 최대 주변형률 3.9~29.7% 감소.",
+  "keywords": "노트북 PCB 스트레인 측정, PCB 변형률 측정, 스크류 체결 변형률, PCB 스크류 체결 순서, 3축 로제트 스트레인게이지, 주변형률 PS1 PS2, 힌지 개폐 변형률, DROP 변형률, QuantumX, 현장 측정 사례, PCB strain gauge, PCB 조립 응력",
+  "author": {
+    "@type": "Organization",
+    "name": "씨앤디테크",
+    "url": "https://www.cndtec.co.kr"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "씨앤디테크",
+    "url": "https://www.cndtec.co.kr"
+  },
+  "datePublished": "2026-12-16",
+  "dateModified": "2026-12-16",
+  "inLanguage": "ko",
+  "mainEntityOfPage": "https://www.cndtec.co.kr/resources/laptop-pcb-strain.html",
+  "image": "https://www.cndtec.co.kr/assets/images/laptop-pcb-strain/rosette-gauge-near-connector.jpg"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "노트북 PCB 스트레인 측정은 왜 필요한가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "노트북 메인 PCB는 두께가 약 1mm로 얇고 스크류 5개소로 체결되기 때문에, 조립 과정에서 스크류를 조일 때 기판에 굽힘 변형이 생길 수 있습니다. 변형이 과도하면 솔더 접합부나 부품에 부담을 줄 수 있어, 체결 순서와 취급 조건에서 실제로 얼마의 변형률이 발생하는지 스트레인게이지로 실측해 조립 공정 조건을 정하는 데 활용합니다. 이 사례는 4번 스크류 인접부를 상면과 하면에서 측정했습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "왜 3축 로제트 스트레인게이지를 사용했나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "PCB 표면의 주변형률 방향은 스크류와 부품 배치에 따라 달라 미리 알기 어렵습니다. 3축 로제트(0°/45°/90°)는 한 지점에서 세 방향 변형률을 동시에 측정해 최대·최소 주변형률(PS1, PS2)과 방향(β)을 계산할 수 있습니다. 이 시험에서는 TML FRA-1(게이지 길이 1mm, 120Ω)을 4번 스크류 인접부 상면과 반대면 같은 위치에 부착했습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "스크류 체결 순서에 따라 변형률이 달라지나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "달라졌습니다. 3회 시험 모두 5→4→3→2→1 역순 체결이 1→2→3→4→5 정순 체결보다 잔류 최대 주변형률이 낮았고, 6개 측정점에서 3.9~29.7% 감소했습니다. 정순에서는 1~3번 스크류로 PCB가 먼저 구속된 뒤 게이지에 가까운 4번 스크류가 체결되어 변형이 해소되지 못하고 남는 것으로 판단했습니다. 또한 정순 체결 시 하면 PS1 최종값의 89~97%가 4번 스크류 체결 단계에서 발생했습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "상면과 하면에 모두 게이지를 붙인 이유는 무엇인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "두 면의 변형 부호를 비교하면 기판이 어떤 형태로 변형했는지 알 수 있습니다. 체결 완료 후 상면은 스크류 방향(반경 방향) 인장·접선 방향 압축, 하면은 그 반대로 부호가 반전되어 4번 스크류 보스 주변의 국부 굽힘으로 판단했습니다. 한 면만 측정하면 굽힘과 면내 인장을 구분하기 어렵습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "힌지 개폐와 DROP 중 PCB 변형에 더 큰 영향을 주는 것은 무엇인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "이 시험에서는 손으로 반복 개폐한 힌지 굽힘의 최대 전단변형률 변동분(Δγmax)이 109~256με로 가장 컸고, DROP은 44~78με, 힌지 방향 DROP은 14~23με였습니다. 다만 체결 순간 과도 최대값(최대 639με)이 취급 시험보다 큰 부하 조건이었습니다. 수치는 해당 노트북 3대와 측정 지점 기준입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "PCB 스트레인 측정 지원은 어디까지 가능한가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "시험 설계, 3축 로제트 게이지 선정과 부착, 배선, DAQ 구성(HBK QuantumX 등), 현장 측정, 주변형률·방향 해석, 보고서 작성까지 지원합니다. 대상 기판의 구조와 시험 목적(조립 공정, 취급, 낙하, 굽힘 등)을 알려 주시면 게이지 수와 위치를 함께 제안해 드립니다. 문의는 031-680-1225 또는 wgjeon@cndtec.co.kr입니다."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "홈",
+      "item": "https://www.cndtec.co.kr/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "기술자료",
+      "item": "https://www.cndtec.co.kr/resources/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "현장 계측 사례",
+      "item": "https://www.cndtec.co.kr/resources/category/field-measurement-cases.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "현장 측정 사례 - 노트북 PCB 스트레인 측정 (스크류 체결·힌지·DROP)",
+      "item": "https://www.cndtec.co.kr/resources/laptop-pcb-strain.html"
+    }
+  ]
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B25Y10FQK1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B25Y10FQK1');
+</script>
+<style>
+/* ── LAPTOP PCB STRAIN 페이지 전용 스타일 ── */
+.lp-tag{display:inline-flex;align-items:center;gap:6px;padding:4px 12px;background:var(--orange-tint);border:1px solid var(--orange-line);border-radius:999px;font-family:'Pretendard',sans-serif;font-size:11px;color:var(--accent-deep);font-weight:700;margin-bottom:14px;}
+.lp-h2{font-family:'Space Grotesk','Pretendard',sans-serif;font-size:clamp(20px,3.5vw,28px);font-weight:700;color:var(--charcoal);margin-bottom:8px;letter-spacing:-0.02em;}
+.lp-sub{font-size:15px;color:var(--text-dim);line-height:1.75;max-width:740px;margin-bottom:24px;}
+.lp-section-tag{font-size:11px;font-family:'Pretendard',sans-serif;font-weight:700;color:var(--accent);letter-spacing:1px;text-transform:uppercase;margin-bottom:6px;}
+/* stat cards */
+.lp-stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:32px;}
+@media(max-width:700px){.lp-stat-grid{grid-template-columns:1fr 1fr;}}
+.lp-stat{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 16px;text-align:center;}
+.lp-stat-num{font-family:'Pretendard',sans-serif;font-size:20px;font-weight:700;color:var(--accent);line-height:1;}
+.lp-stat-sub{font-size:11px;color:var(--text-mute);margin-top:5px;line-height:1.45;}
+/* feature grid */
+.lp-feat-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:20px;}
+@media(max-width:580px){.lp-feat-grid{grid-template-columns:1fr;}}
+.lp-feat-item{display:flex;gap:10px;align-items:flex-start;padding:14px 16px;background:var(--surface);border:1px solid var(--line);border-radius:10px;font-size:13.5px;color:var(--text-dim);line-height:1.6;}
+.lp-feat-item .fi{flex-shrink:0;width:28px;height:28px;border-radius:8px;background:var(--orange-tint);border:1px solid var(--orange-line);display:flex;align-items:center;justify-content:center;font-size:14px;margin-top:1px;}
+.lp-feat-item strong{color:var(--charcoal);}
+/* photo gallery */
+.lp-gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px;}
+@media(max-width:760px){.lp-gallery-grid{grid-template-columns:1fr 1fr;}}
+.lp-gallery-item img{width:100%;height:200px;object-fit:cover;background:#f8fafc;border-radius:var(--radius);display:block;border:1px solid var(--line);}
+.lp-gallery-label{font-size:12px;color:var(--text-mute);text-align:center;margin-top:6px;}
+/* hero image */
+.lp-hero-img{width:100%;max-width:640px;border-radius:var(--radius);margin:40px auto 0;display:block;box-shadow:var(--shadow-md);}
+/* comparison table */
+.lp-wrap{overflow-x:auto;margin-top:20px;}
+.lp-table{width:100%;border-collapse:collapse;font-size:13px;min-width:640px;}
+.lp-table th{background:var(--charcoal);color:#fff;padding:11px 14px;text-align:left;font-weight:600;font-size:12px;}
+.lp-table td{padding:12px 14px;border-bottom:1px solid var(--line);color:var(--text-dim);vertical-align:top;line-height:1.6;}
+.lp-table td:first-child{font-weight:700;color:var(--charcoal);white-space:nowrap;background:#fafafa;width:14%;}
+.lp-table tr:last-child td{border-bottom:none;}
+/* two-col media block */
+.lp-media-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px;}
+@media(max-width:700px){.lp-media-row{grid-template-columns:1fr;}}
+.lp-media-row img{width:100%;height:240px;object-fit:cover;border-radius:var(--radius);border:1px solid var(--line);display:block;}
+.lp-media-cap{font-size:12px;color:var(--text-mute);text-align:center;margin-top:6px;}
+/* data type chips */
+.lp-data-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px;}
+@media(max-width:640px){.lp-data-grid{grid-template-columns:1fr 1fr;}}
+.lp-data-card{padding:16px 16px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);}
+.lp-data-card .dic{font-size:22px;margin-bottom:6px;}
+.lp-data-card .dname{font-size:13px;font-weight:700;color:var(--charcoal);margin-bottom:4px;}
+.lp-data-card .ddesc{font-size:12px;color:var(--text-dim);line-height:1.6;margin:0;}
+/* graph gallery */
+.lp-graph-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px;}
+@media(max-width:700px){.lp-graph-grid{grid-template-columns:1fr;}}
+.lp-graph-grid img{width:100%;border-radius:var(--radius);border:1px solid var(--line);display:block;background:#fff;}
+/* divider */
+.lp-divider{border:none;border-top:1px solid var(--line);margin:48px 0 0;}
+/* faq */
+.lp-faq-list{display:flex;flex-direction:column;gap:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin-top:24px;}
+.lp-faq-item{border-bottom:1px solid var(--line);}
+.lp-faq-item:last-child{border-bottom:none;}
+.lp-faq-q{width:100%;text-align:left;padding:18px 22px;background:var(--surface);border:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14.5px;font-weight:600;color:var(--charcoal);line-height:1.5;}
+.lp-faq-q:hover{background:var(--orange-tint);}
+.lp-fq-icon{flex-shrink:0;width:20px;height:20px;border-radius:50%;border:1.5px solid var(--accent);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:13px;transition:transform .25s;}
+.lp-faq-item.open .lp-fq-icon{transform:rotate(45deg);}
+.lp-faq-a{display:none;padding:16px 22px 20px;background:#fff;font-size:14px;color:var(--text-dim);line-height:1.8;border-top:1px solid var(--line);}
+.lp-faq-item.open .lp-faq-a{display:block;}
+</style>
+</head>
+<body>
+<div class="bg-grid"></div>
+<div class="bg-orange-glow"></div>
+
+<header>
+  <div class="nav">
+    <a href="../index.html" class="brand">
+      <img src="../assets/images/cnd-logo.png" alt="CND TECH" class="brand-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+      <span style="display:none; align-items:center; gap:6px; font-family:'Pretendard',sans-serif; font-weight:700; font-size:18px; color:var(--charcoal)"><span style="color:var(--accent)">CND</span> TECH</span>
+    </a>
+    <nav class="nav-links">
+      <a href="../about.html" data-ko="회사소개" data-en="About">회사소개</a>
+      <a href="../products.html" data-ko="사업분야·제품" data-en="Products">사업분야·제품</a>
+      <a href="../projects.html" data-ko="주요실적" data-en="Projects">주요실적</a>
+      <a href="index.html" class="page-active" data-ko="기술자료" data-en="Resources">기술자료</a>
+      <a href="../index.html#blog" data-ko="블로그" data-en="Blog">블로그</a>
+      <a href="../contact.html" data-ko="문의" data-en="Contact">문의</a>
+    </nav>
+    <div class="nav-cta">
+      <div class="lang-toggle">
+        <button class="lang-btn active" data-lang="ko">KO</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <a href="../contact.html" class="btn btn-primary" data-ko="문의하기" data-en="Contact Us">문의하기 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+      <button class="menu-toggle" id="menuBtn" aria-label="메뉴"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+    </div>
+  </div>
+<nav class="mobile-subnav" aria-label="모바일 카테고리 메뉴">
+  <a href="../about.html">회사소개</a>
+  <a href="../products.html">사업분야·제품</a>
+  <a href="../projects.html">주요실적</a>
+  <a href="index.html" class="pill-active">기술자료</a>
+  <a href="../index.html#blog">블로그</a>
+  <a href="../contact.html">문의</a>
+</nav>
+</header>
+<div class="mobile-nav" id="mobileNav">
+  <div class="mobile-nav-panel">
+    <button class="mobile-nav-close" id="navClose"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+    <a href="../about.html">회사소개</a><a href="../products.html">사업분야·제품</a><a href="../projects.html">주요실적</a><a href="index.html">기술자료</a><a href="../index.html#blog">블로그</a><a href="../contact.html">문의</a>
+    <div class="nav-divider"></div>
+    <a href="../contact.html" class="btn btn-primary" style="justify-content:center; margin-top:8px">문의하기</a>
+  </div>
+</div>
+
+<!-- ── HERO ───────────────────────────────────────────────────────── -->
+<main>
+<section style="padding-top:160px; padding-bottom:0;">
+  <div class="container">
+    <a href="index.html" style="font-size:13px; color:var(--text-mute); text-decoration:none;">← 기술자료 목록</a>
+    <div style="margin-top:20px;">
+      <div class="lp-tag">현장 계측 사례 · 노트북 PCB · 3축 로제트 · 스크류 체결</div>
+      <h1 style="font-family:'Space Grotesk','Pretendard',sans-serif; font-size:clamp(28px,5vw,54px); font-weight:700; letter-spacing:-0.03em; margin-bottom:16px; color:var(--charcoal); line-height:1.15;">현장 측정 사례 - 노트북 PCB 스트레인 측정<br>(스크류 체결·힌지·DROP)</h1>
+      <p style="font-size:17px; color:var(--text-dim); max-width:720px; line-height:1.75; margin-bottom:0;">노트북 메인 PCB(두께 1.0mm)의 스크류 체결 순서와 힌지 개폐·DROP 취급 조건에서 PCB 표면 변형률이 얼마나 발생하는지, 3축 로제트 스트레인게이지와 DAQ(HBK QuantumX)로 실측하고 주변형률(PS1, PS2)과 방향(β)을 해석한 현장 측정 사례입니다. 시험일 2026년 10월 28일 · 게시 2026년 12월 16일</p>
+    </div>
+    <div class="lp-stat-grid">
+      <div class="lp-stat"><div class="lp-stat-num">−3.9~−29.7%</div><div class="lp-stat-sub">5→1 역순 체결 시<br>잔류 최대 주변형률 감소</div></div>
+      <div class="lp-stat"><div class="lp-stat-num">89~97%</div><div class="lp-stat-sub">정순 체결 하면 PS1 최종값 중<br>4번 스크류 체결 단계 비중</div></div>
+      <div class="lp-stat"><div class="lp-stat-num">639 με</div><div class="lp-stat-sub">체결 중 과도 최대값<br>(TEST02, 1→5)</div></div>
+      <div class="lp-stat"><div class="lp-stat-num">256 με</div><div class="lp-stat-sub">힌지 개폐 최대<br>전단변형률 변동분</div></div>
+    </div>
+    <img src="../assets/images/laptop-pcb-strain/rosette-gauge-near-connector.jpg" alt="노트북 메인 PCB 스크류 인접부에 부착한 3축 로제트 스트레인게이지와 리드선" class="lp-hero-img fade-in" loading="lazy">
+  </div>
+</section>
+
+<section style="padding:48px 0 100px;">
+  <div class="container" style="max-width:960px;">
+    <div class="fade-in" style="padding-bottom:40px;">
+      <div class="lp-section-tag">01 · TEST OVERVIEW</div>
+      <h2 class="lp-h2">시험 개요</h2>
+      <p class="lp-sub">노트북 PCB는 얇은 기판을 여러 스크류로 고정하기 때문에 체결 순서와 사용 중 취급에 따라 기판 굽힘 변형이 달라질 수 있습니다. 이 시험은 체결 순서(정순·역순), 체결 후 유지, 힌지 굽힘, DROP, 힌지 방향 DROP 조건에서 4번 스크류 인접부의 상면과 하면 변형률을 측정했습니다. 고객사 정보는 비공개입니다.</p>
+<div class="lp-wrap"><table class="lp-table"><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody><tr><td>시험명</td><td>노트북 PCB 스크류 체결 및 취급 시 Strain 측정</td></tr><tr><td>시험 대상</td><td>노트북 메인 PCB (좌측 I/O 영역, 체결 스크류 5개소, PCB 두께 1.0 mm)</td></tr><tr><td>시험 일시</td><td>2026년 10월 28일</td></tr><tr><td>측정 위치</td><td>4번 스크류 인접부 상면 1개소, 동일 위치 반대면(하면) 1개소</td></tr><tr><td>해석 항목</td><td>주변형률 PS1·PS2, 최대전단변형률 γmax, 주변형률 방향 β</td></tr><tr><td>시험 횟수</td><td>노트북 3대(TEST01~TEST03), 정순·역순 체결</td></tr></tbody></table></div><div class="lp-media-row"><div><img src="../assets/images/laptop-pcb-strain/laptop-mainboard-before-gauge.jpg" alt="게이지 부착 전 노트북 메인 PCB 스크류 체결부와 커넥터" loading="lazy"><div class="lp-media-cap">게이지 부착 전 메인 PCB</div></div><div><img src="../assets/images/laptop-pcb-strain/laptop-assembled-gauge-installed.jpg" alt="게이지를 부착한 메인 PCB를 조립한 상태의 노트북 내부" loading="lazy"><div class="lp-media-cap">조립 상태에서 측정</div></div></div>
+    </div>
+    <hr class="lp-divider">
+    <div class="fade-in" style="padding-bottom:40px; padding-top:48px;">
+      <div class="lp-section-tag">02 · SETUP</div>
+      <h2 class="lp-h2">측정 구성 — 3축 로제트와 DAQ</h2>
+      <p class="lp-sub">스트레인게이지는 4번 스크류 인접부 상면에 부착하고, 동일 위치 반대면에 같은 방향으로 1개를 더 부착해 두 면의 부호를 비교했습니다. 로제트의 a소자를 0° 기준축으로 두고 b소자(45°), c소자(90°)로 주변형률과 방향을 계산했습니다.</p>
+<div class="lp-wrap"><table class="lp-table"><thead><tr><th>구분</th><th>사양</th></tr></thead><tbody><tr><td>스트레인게이지</td><td>TML FRA-1 (0°/45°/90° 3축 적층형 로제트, 게이지 길이 1 mm, 120 Ω)</td></tr><tr><td>데이터 수집 장치</td><td>HBK QuantumX MX1615B, catman 소프트웨어</td></tr><tr><td>브리지 구성</td><td>1/4 브리지, 3선식, 120 Ω · 여기전압 2.5 V · 게이지율 2.00</td></tr><tr><td>샘플링 · 필터</td><td>600 Hz (1.67 ms), Bessel Low-pass 100 Hz · 측정 범위 ±16,000 με</td></tr><tr><td>영점 설정</td><td>각 TEST의 체결 시험 시작 시(스크류 미체결 상태)</td></tr></tbody></table></div><div style="margin-top:20px;"></div><div class="lp-wrap"><table class="lp-table"><thead><tr><th>채널</th><th>게이지</th><th>소자</th><th>방향</th></tr></thead><tbody><tr><td>CH1</td><td>상면</td><td>a</td><td>0° (기준축)</td></tr><tr><td>CH2</td><td>상면</td><td>b</td><td>45°</td></tr><tr><td>CH3</td><td>상면</td><td>c</td><td>90°</td></tr><tr><td>CH4</td><td>하면(반대면)</td><td>a</td><td>0° (기준축)</td></tr><tr><td>CH5</td><td>하면(반대면)</td><td>b</td><td>45°</td></tr><tr><td>CH6</td><td>하면(반대면)</td><td>c</td><td>90°</td></tr></tbody></table></div><div class="lp-media-row"><div><img src="../assets/images/laptop-pcb-strain/fig-screw-numbering-gauge-position.jpg" alt="노트북 PCB 스크류 번호 1~5번과 4번 스크류 옆 스트레인게이지 부착 위치" loading="lazy"><div class="lp-media-cap">스크류 번호(1~5)와 게이지 부착 위치</div></div><div><img src="../assets/images/laptop-pcb-strain/fig-rosette-grid-direction.jpg" alt="3축 로제트 스트레인게이지 GRID 방향 a, b, c 표시" loading="lazy"><div class="lp-media-cap">로제트 GRID 방향 (b = 45°)</div></div></div><div class="lp-media-row"><div><img src="../assets/images/laptop-pcb-strain/rosette-gauge-closeup-wiring.jpg" alt="노트북 PCB 표면에 부착된 3축 로제트 스트레인게이지와 리드선 배선" loading="lazy"><div class="lp-media-cap">로제트 부착 근접 사진</div></div><div><img src="../assets/images/laptop-pcb-strain/daq-quantumx-test-setup.jpg" alt="HBK QuantumX DAQ에 6채널을 연결한 노트북 PCB 스트레인 측정 구성" loading="lazy"><div class="lp-media-cap">QuantumX DAQ 연결 구성</div></div></div>
+    </div>
+    <hr class="lp-divider">
+    <div class="fade-in" style="padding-bottom:40px; padding-top:48px;">
+      <div class="lp-section-tag">03 · TEST ITEMS</div>
+      <h2 class="lp-h2">시험 항목과 방법</h2>
+      <p class="lp-sub">체결 시험의 각 단계 값은 해당 스크류 체결 완료 1초 후부터 다음 체결 직전까지의 안정 구간 평균값이며, 취급 시험은 시험 시작 시점 대비 변동분(Δ)으로 평가했습니다.</p>
+<div class="lp-wrap"><table class="lp-table"><thead><tr><th>No.</th><th>시험 항목</th><th>시험 방법</th></tr></thead><tbody><tr><td>1</td><td>스크류 체결(정순)</td><td>스크류를 1→2→3→4→5 순서로 체결하며 연속 측정</td></tr><tr><td>2</td><td>스크류 체결(역순)</td><td>해체 후 영점 재설정, 5→4→3→2→1 순서로 체결하며 연속 측정</td></tr><tr><td>3</td><td>체결 후 유지(잔류)</td><td>체결 완료 후 약 2분(121 s) 유지 상태 측정 (TEST01)</td></tr><tr><td>4</td><td>힌지 굽힘</td><td>손으로 노트북을 반복 개폐하며 측정</td></tr><tr><td>5</td><td>DROP</td><td>노트북을 손으로 들었다가 놓으며 반복 측정</td></tr><tr><td>6</td><td>힌지 방향 DROP</td><td>노트북을 세로로 세워 힌지 방향으로 낙하하며 측정</td></tr></tbody></table></div>
+    </div>
+    <hr class="lp-divider">
+    <div class="fade-in" style="padding-bottom:40px; padding-top:48px;">
+      <div class="lp-section-tag">04 · ANALYSIS</div>
+      <h2 class="lp-h2">주변형률·방향 해석 방법</h2>
+      <p class="lp-sub">FRA-1은 a(0°), b(45°), c(90°) 소자로 이루어진 직각 로제트이므로 아래 식으로 계산했습니다. 인장은 +, 압축은 −이며, β는 a축에서 PS1 방향까지의 각도입니다. 최대전단변형률 γmax/2가 15 με 미만인 구간은 β의 신뢰도가 낮아 그래프에서 생략했습니다.</p>
+<div style="padding:18px 22px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);font-family:'JetBrains Mono',monospace;font-size:13.5px;line-height:2;color:var(--charcoal);overflow-x:auto;">PS1, PS2 = (εa + εc)/2 ± (1/√2) · √[(εa − εb)² + (εb − εc)²]<br>γmax = PS1 − PS2<br>β = ½ · atan2(2εb − εa − εc, εa − εc)</div>
+    </div>
+    <hr class="lp-divider">
+    <div class="fade-in" style="padding-bottom:40px; padding-top:48px;">
+      <div class="lp-section-tag">05 · RESULT 1</div>
+      <h2 class="lp-h2">결과 1 — 체결 순서가 잔류 변형률을 바꿉니다</h2>
+      <p class="lp-sub">5→4→3→2→1 역순 체결은 1→2→3→4→5 정순 체결보다 체결 완료 후 잔류 최대 주변형률이 6개 측정점 모두에서 감소했습니다. 정순에서는 1~3번 스크류로 PCB가 먼저 구속된 상태에서 게이지에 가까운 4번 스크류가 체결되어 변형이 해소되지 못하고 남는 것으로 판단했습니다.</p>
+<div class="lp-wrap"><table class="lp-table"><thead><tr><th>TEST</th><th>게이지</th><th>1→5 최대 주변형률 [με]</th><th>5→1 최대 주변형률 [με]</th><th>감소율 [%]</th></tr></thead><tbody><tr><td>TEST01</td><td>상면</td><td>159.3</td><td>122.3</td><td>23.2</td></tr><tr><td>TEST01</td><td>하면</td><td>328.3</td><td>315.5</td><td>3.9</td></tr><tr><td>TEST02</td><td>상면</td><td>253.6</td><td>216.6</td><td>14.6</td></tr><tr><td>TEST02</td><td>하면</td><td>503.8</td><td>415.6</td><td>17.5</td></tr><tr><td>TEST03</td><td>상면</td><td>355.7</td><td>250.3</td><td>29.7</td></tr><tr><td>TEST03</td><td>하면</td><td>410.7</td><td>302.4</td><td>26.4</td></tr></tbody></table></div><figure style="margin:20px 0 0;"><img src="../assets/images/laptop-pcb-strain/fig-residual-strain-comparison-bar.png" alt="TEST01~03 상면·하면 게이지의 체결 완료 후 PS1과 PS2, 1→5 순서와 5→1 순서 비교 막대그래프" loading="lazy" style="width:100%;border-radius:var(--radius);border:1px solid var(--line);display:block;background:#fff;"><figcaption class="lp-media-cap">체결 완료 후 주변형률 비교 (정순 vs 역순)</figcaption></figure><p class="lp-sub" style="margin-top:20px;">체결 완료 후 잔류 최대 주변형률은 상면 122~356 με, 하면 302~504 με였습니다. 정순 체결에서 하면 PS1 최종값의 89%(TEST03)~97%(TEST02)가 4번 스크류 체결 단계에서 발생했습니다. 예를 들어 TEST02 정순에서 하면 PS1은 3번 체결 후 34 με에서 4번 체결 후 523 με로 급증했습니다.</p><figure style="margin:20px 0 0;"><img src="../assets/images/laptop-pcb-strain/graph-test02-forward-tightening.png" alt="TEST02 정순 1→2→3→4→5 체결 시 상면·하면 PS1, PS2 및 β 시간이력, 4번 체결 시점에 급증" loading="lazy" style="width:100%;border-radius:var(--radius);border:1px solid var(--line);display:block;background:#fff;"><figcaption class="lp-media-cap">TEST02 정순 체결 시간이력 — 4번 체결 시점의 급변</figcaption></figure><p class="lp-sub" style="margin-top:20px;">체결 완료 후 상면은 스크류 방향(반경 방향) 인장·접선 방향 압축, 하면은 그 반대로 두 면의 부호가 반전되어 4번 스크류 보스 주변의 국부 굽힘으로 판단했습니다.</p><figure style="margin:20px 0 0;"><img src="../assets/images/laptop-pcb-strain/fig-principal-strain-direction-map.jpg" alt="체결 완료 후 PCB 게이지 사진 위에 표시한 주변형률 PS1 PS2 방향도, 빨강 인장 파랑 압축" loading="lazy" style="width:100%;border-radius:var(--radius);border:1px solid var(--line);display:block;background:#fff;"><figcaption class="lp-media-cap">체결 완료 후 주변형률 방향도 (빨강 인장, 파랑 압축)</figcaption></figure>
+    </div>
+    <hr class="lp-divider">
+    <div class="fade-in" style="padding-bottom:40px; padding-top:48px;">
+      <div class="lp-section-tag">06 · RESULT 2</div>
+      <h2 class="lp-h2">결과 2 — 체결 순간 과도값과 유지 안정성</h2>
+      <p class="lp-sub">체결 중 최대값은 드라이버 가압과 착좌 순간의 과도값을 포함합니다. 하면 게이지 PS1 최대값은 TEST03 역순을 제외하고 모두 4번 스크류 체결 순간에 발생했고, 변형률 속도는 약 5,000~10,000 με/s였습니다. 체결 완료 후 121초 동안 주변형률 변화는 −2.7~−0.9 με로, 체결 직후의 잔류 변형률이 그대로 유지되었습니다.</p>
+<div class="lp-wrap"><table class="lp-table"><thead><tr><th>TEST</th><th>체결 순서</th><th>발생 시점</th><th>하면 PS1 최대 [με]</th><th>변형률 속도 [με/s]</th></tr></thead><tbody><tr><td>TEST01</td><td>1→5</td><td>4번 체결</td><td>393</td><td>5,134</td></tr><tr><td>TEST01</td><td>5→1</td><td>4번 체결</td><td>369</td><td>5,700</td></tr><tr><td>TEST02</td><td>1→5</td><td>4번 체결</td><td>639</td><td>6,070</td></tr><tr><td>TEST02</td><td>5→1</td><td>4번 체결</td><td>513</td><td>9,857</td></tr><tr><td>TEST03</td><td>1→5</td><td>4번 체결</td><td>465</td><td>6,707</td></tr><tr><td>TEST03</td><td>5→1</td><td>3번 체결 후 서서히 누적</td><td>323</td><td>24</td></tr></tbody></table></div><figure style="margin:20px 0 0;"><img src="../assets/images/laptop-pcb-strain/graph-test01-hold-121s.png" alt="TEST01 체결 후 121초 유지 측정 시 상면·하면 PS1, PS2와 β 시간이력" loading="lazy" style="width:100%;border-radius:var(--radius);border:1px solid var(--line);display:block;background:#fff;"><figcaption class="lp-media-cap">TEST01 체결 후 121초 유지 측정</figcaption></figure>
+    </div>
+    <hr class="lp-divider">
+    <div class="fade-in" style="padding-bottom:40px; padding-top:48px;">
+      <div class="lp-section-tag">07 · RESULT 3</div>
+      <h2 class="lp-h2">결과 3 — 힌지 개폐가 가장 크고 DROP 영향은 작습니다</h2>
+      <p class="lp-sub">시험 시작 시점 대비 변동분(Δ)으로 평가한 결과, 힌지 굽힘의 최대 전단변형률 변동분 Δγmax가 109~256 με로 가장 컸고 DROP은 44~78 με, 힌지 방향 DROP은 14~23 με였습니다. 힌지 굽힘과 DROP 모두 변형률 속도는 600 με/s 이하로 체결 과정보다 느렸습니다.</p>
+<div class="lp-wrap"><table class="lp-table"><thead><tr><th>시험</th><th>TEST</th><th>상면 Δγmax [με]</th><th>하면 Δγmax [με]</th></tr></thead><tbody><tr><td>힌지 굽힘</td><td>TEST01</td><td>177</td><td>256</td></tr><tr><td>힌지 굽힘</td><td>TEST02</td><td>109 ※</td><td>131</td></tr><tr><td>힌지 굽힘</td><td>TEST03</td><td>187</td><td>185</td></tr><tr><td>DROP</td><td>TEST01</td><td>판정 제외</td><td>64</td></tr><tr><td>DROP</td><td>TEST02</td><td>산출 불가</td><td>78</td></tr><tr><td>DROP</td><td>TEST03</td><td>64</td><td>44</td></tr><tr><td>힌지 방향 DROP</td><td>TEST01</td><td>판정 제외</td><td>20</td></tr><tr><td>힌지 방향 DROP</td><td>TEST02</td><td>산출 불가</td><td>16</td></tr><tr><td>힌지 방향 DROP</td><td>TEST03</td><td>23</td><td>14</td></tr></tbody></table></div><p class="lp-sub" style="margin-top:12px;font-size:13px;">※ TEST02는 13.2초 이후 상면 c소자(CH3) 단선으로 초반 구간만 유효합니다.</p><div class="lp-media-row"><div><img src="../assets/images/laptop-pcb-strain/graph-test01-hinge-bending.png" alt="TEST01 힌지 굽힘 시험 상면·하면 PS1, PS2 변동분 시간이력" loading="lazy"><div class="lp-media-cap">TEST01 힌지 굽힘(반복 개폐)</div></div><div><img src="../assets/images/laptop-pcb-strain/graph-test01-drop.png" alt="TEST01 DROP 시험 상면·하면 PS1, PS2 변동분 시간이력" loading="lazy"><div class="lp-media-cap">TEST01 DROP</div></div></div>
+    </div>
+    <hr class="lp-divider">
+    <div class="fade-in" style="padding-bottom:40px; padding-top:48px;">
+      <div class="lp-section-tag">08 · DATA VALIDITY</div>
+      <h2 class="lp-h2">데이터 유효성 — 이상 신호는 판정에서 제외했습니다</h2>
+      <p class="lp-sub">상면 게이지 c소자(CH3)에서 일부 구간에 이상 신호(영점의 계단형 이동, 단선)가 확인되었습니다. 이 신호는 물리적 변형이 아닌 리드선 또는 납땜부 접촉 불량으로 판단했고, 해당 구간의 상면 로제트 결과는 판정에서 제외하거나 참고용으로만 표시했습니다. 후속 시험 전에는 납땜부와 리드선 점검을 권장합니다.</p>
+
+    </div>
+    <hr class="lp-divider">
+    <div class="fade-in" style="padding-bottom:40px; padding-top:48px;">
+      <div class="lp-section-tag">09 · CONCLUSION</div>
+      <h2 class="lp-h2">결론 및 권고</h2>
+      <p class="lp-sub">이 시험은 노트북 3대, 4번 스크류 인접부 1개 지점(상·하면) 기준의 실측 결과이며, 다른 모델이나 위치에 그대로 일반화하기보다 대상 기판별 측정을 권장합니다.</p>
+<div class="lp-feat-grid"><div class="lp-feat-item"><div class="fi">1</div><div>게이지에 인접한 <strong>4번 스크류가 지배 인자</strong>이며, 체결 후 잔류 최대 주변형률은 상면 122~356 με, 하면 302~504 με입니다.</div></div><div class="lp-feat-item"><div class="fi">2</div><div><strong>5→4→3→2→1 역순</strong> 체결이 정순 대비 잔류 최대 주변형률을 3.9~29.7% 낮춥니다.</div></div><div class="lp-feat-item"><div class="fi">3</div><div>체결 순간 과도 최대값은 639 με로 <strong>체결 공정이 가장 큰 부하 조건</strong>입니다.</div></div><div class="lp-feat-item"><div class="fi">4</div><div>힌지 개폐 Δγmax 최대 256 με, DROP 78 με 이하, 힌지 방향 DROP 23 με 이하이며 잔류 변형률은 취급 후에도 유지되었습니다.</div></div><div class="lp-feat-item"><div class="fi">5</div><div>상면 c소자 이상이 반복되어 <strong>후속 시험 전 리드선·납땜부 점검</strong>이 필요합니다.</div></div></div>
+    </div>
+    <hr class="lp-divider">
+    <div class="fade-in" style="padding-bottom:40px; padding-top:48px;">
+      <div class="lp-section-tag">FAQ</div>
+      <h2 class="lp-h2">자주 묻는 질문</h2>
+      <div class="lp-faq-list">
+        <div class="lp-faq-item">
+          <button class="lp-faq-q"><span>노트북 PCB 스트레인 측정은 왜 필요한가요?</span><span class="lp-fq-icon">+</span></button>
+          <div class="lp-faq-a">노트북 메인 PCB는 두께가 약 1mm로 얇고 스크류 5개소로 체결되기 때문에, 조립 과정에서 스크류를 조일 때 기판에 굽힘 변형이 생길 수 있습니다. 변형이 과도하면 솔더 접합부나 부품에 부담을 줄 수 있어, 체결 순서와 취급 조건에서 실제로 얼마의 변형률이 발생하는지 스트레인게이지로 실측해 조립 공정 조건을 정하는 데 활용합니다. 이 사례는 4번 스크류 인접부를 상면과 하면에서 측정했습니다.</div>
+        </div>
+        <div class="lp-faq-item">
+          <button class="lp-faq-q"><span>왜 3축 로제트 스트레인게이지를 사용했나요?</span><span class="lp-fq-icon">+</span></button>
+          <div class="lp-faq-a">PCB 표면의 주변형률 방향은 스크류와 부품 배치에 따라 달라 미리 알기 어렵습니다. 3축 로제트(0°/45°/90°)는 한 지점에서 세 방향 변형률을 동시에 측정해 최대·최소 주변형률(PS1, PS2)과 방향(β)을 계산할 수 있습니다. 이 시험에서는 TML FRA-1(게이지 길이 1mm, 120Ω)을 4번 스크류 인접부 상면과 반대면 같은 위치에 부착했습니다.</div>
+        </div>
+        <div class="lp-faq-item">
+          <button class="lp-faq-q"><span>스크류 체결 순서에 따라 변형률이 달라지나요?</span><span class="lp-fq-icon">+</span></button>
+          <div class="lp-faq-a">달라졌습니다. 3회 시험 모두 5→4→3→2→1 역순 체결이 1→2→3→4→5 정순 체결보다 잔류 최대 주변형률이 낮았고, 6개 측정점에서 3.9~29.7% 감소했습니다. 정순에서는 1~3번 스크류로 PCB가 먼저 구속된 뒤 게이지에 가까운 4번 스크류가 체결되어 변형이 해소되지 못하고 남는 것으로 판단했습니다. 또한 정순 체결 시 하면 PS1 최종값의 89~97%가 4번 스크류 체결 단계에서 발생했습니다.</div>
+        </div>
+        <div class="lp-faq-item">
+          <button class="lp-faq-q"><span>상면과 하면에 모두 게이지를 붙인 이유는 무엇인가요?</span><span class="lp-fq-icon">+</span></button>
+          <div class="lp-faq-a">두 면의 변형 부호를 비교하면 기판이 어떤 형태로 변형했는지 알 수 있습니다. 체결 완료 후 상면은 스크류 방향(반경 방향) 인장·접선 방향 압축, 하면은 그 반대로 부호가 반전되어 4번 스크류 보스 주변의 국부 굽힘으로 판단했습니다. 한 면만 측정하면 굽힘과 면내 인장을 구분하기 어렵습니다.</div>
+        </div>
+        <div class="lp-faq-item">
+          <button class="lp-faq-q"><span>힌지 개폐와 DROP 중 PCB 변형에 더 큰 영향을 주는 것은 무엇인가요?</span><span class="lp-fq-icon">+</span></button>
+          <div class="lp-faq-a">이 시험에서는 손으로 반복 개폐한 힌지 굽힘의 최대 전단변형률 변동분(Δγmax)이 109~256με로 가장 컸고, DROP은 44~78με, 힌지 방향 DROP은 14~23με였습니다. 다만 체결 순간 과도 최대값(최대 639με)이 취급 시험보다 큰 부하 조건이었습니다. 수치는 해당 노트북 3대와 측정 지점 기준입니다.</div>
+        </div>
+        <div class="lp-faq-item">
+          <button class="lp-faq-q"><span>PCB 스트레인 측정 지원은 어디까지 가능한가요?</span><span class="lp-fq-icon">+</span></button>
+          <div class="lp-faq-a">시험 설계, 3축 로제트 게이지 선정과 부착, 배선, DAQ 구성(HBK QuantumX 등), 현장 측정, 주변형률·방향 해석, 보고서 작성까지 지원합니다. 대상 기판의 구조와 시험 목적(조립 공정, 취급, 낙하, 굽힘 등)을 알려 주시면 게이지 수와 위치를 함께 제안해 드립니다. 문의는 031-680-1225 또는 wgjeon@cndtec.co.kr입니다.</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section style="padding:0 0 100px;">
+  <div class="container">
+    <div style="padding:40px 48px; background:linear-gradient(135deg, var(--orange-tint) 0%, #fff 100%); border:1px solid var(--orange-line); border-radius:var(--radius); max-width:840px;" class="fade-in">
+      <div class="lp-tag">CONTACT</div>
+      <h3 style="font-size:24px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">PCB 스트레인 측정 지원 문의</h3>
+      <p style="font-size:14.5px; color:var(--text-dim); line-height:1.75; margin-bottom:24px;">씨앤디테크는 PCB·FPCB 조립 공정과 취급 조건의 스트레인게이지 부착, DAQ 구성, 현장 측정, 주변형률 해석과 보고서 작성까지 지원합니다. 대상 기판과 시험 목적을 알려 주세요.</p>
+      <div style="display:flex; gap:12px; flex-wrap:wrap;">
+        <a href="../contact.html" class="btn btn-primary">측정 지원 문의하기 →</a>
+        <a href="tel:031-680-1225" class="btn btn-ghost">031-680-1225</a>
+      </div>
+      <p style="font-size:12px; color:var(--text-mute); margin-top:16px; margin-bottom:0;">관련 기술자료 →
+        <a href="pcb-stress.html" style="color:var(--accent); text-decoration:none; margin-left:4px;">PCB 스트레인·응력 측정 (IPC/JEDEC-9704A)</a> ·
+        <a href="strain-gauge.html" style="color:var(--accent); text-decoration:none; margin-left:4px;">스트레인게이지 원리·선정</a> ·
+        <a href="strain-gauge-bonding.html" style="color:var(--accent); text-decoration:none; margin-left:4px;">스트레인게이지 부착 방법</a> ·
+        <a href="daq-system.html" style="color:var(--accent); text-decoration:none; margin-left:4px;">DAQ 시스템 선정</a>
+      </p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-row">
+      <div class="footer-brand">
+        <img src="../assets/images/cnd-logo-white.png" alt="CND TECH" class="brand-logo-dark" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'">
+        <span style="display:none; font-family:'Pretendard',sans-serif; font-weight:700; font-size:16px; color:#fff">CND TECH</span>
+        <p>시험·계측 토탈 솔루션. 25년 이상의 현장 경험으로, 측정의 정확도를 책임집니다.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col"><h5>COMPANY</h5><ul><li><a href="../about.html">회사소개</a></li><li><a href="../products.html">사업분야</a></li><li><a href="../projects.html">주요실적</a></li></ul></div>
+        <div class="footer-col"><h5>RESOURCES</h5><ul><li><a href="strain-gauge.html">스트레인게이지</a></li><li><a href="strain-gauge-bonding.html">스트레인게이지 부착</a></li><li><a href="daq-system.html">DAQ 시스템</a></li><li><a href="field-service.html">현장 계측 용역</a></li></ul></div>
+        <div class="footer-col"><h5>CONTACT</h5><ul><li><a href="tel:031-680-1225">031-680-1225</a></li><li><a href="mailto:wgjeon@cndtec.co.kr">wgjeon@cndtec.co.kr</a></li><li><a href="https://candj.tistory.com/" target="_blank" rel="noopener">Tistory Blog</a></li></ul></div>
+      </div>
+    </div>
+    <div class="footer-meta"><span>© 2026 CNDTECH (씨앤디테크) · 경기도 화성시 동탄영천로 131 코너원스마트타워 1018호 · TEL 031-680-1225 · wgjeon@cndtec.co.kr</span></div>
+  </div>
+</footer>
+
+<script>
+const langBtns = document.querySelectorAll('.lang-btn');
+const setLang = (lang) => {
+  document.documentElement.setAttribute('lang', lang);
+  document.querySelectorAll('[data-ko]').forEach(el => { const t = el.getAttribute('data-' + lang); if (t) el.innerHTML = t; });
+  langBtns.forEach(b => b.classList.toggle('active', b.dataset.lang === lang));
+  try { localStorage.setItem('cndtec-lang', lang); } catch(e) {}
+};
+langBtns.forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+try { const saved = localStorage.getItem('cndtec-lang'); if (saved) setLang(saved); } catch(e) {}
+const menuBtn = document.getElementById('menuBtn');
+const mobileNav = document.getElementById('mobileNav');
+const navClose = document.getElementById('navClose');
+if (menuBtn && mobileNav) {
+  menuBtn.addEventListener('click', () => mobileNav.classList.add('open'));
+  navClose && navClose.addEventListener('click', () => mobileNav.classList.remove('open'));
+  mobileNav.addEventListener('click', e => { if (e.target === mobileNav) mobileNav.classList.remove('open'); });
+}
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+}, { threshold: 0.08 });
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+window.addEventListener('scroll', () => { document.querySelector('header')?.classList.toggle('scrolled', window.scrollY > 40); });
+document.querySelectorAll('.lp-faq-q').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const item = btn.closest('.lp-faq-item');
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.lp-faq-item.open').forEach(el => el.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  });
+});
+</script>
+<script src="../js/main.js"></script>
+</body>
+</html>
