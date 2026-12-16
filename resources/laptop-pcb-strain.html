@@ -86,6 +86,14 @@ body, .container, p, h1, h2, h3, h4, h5, span, div, li, td, th, button, a {
     },
     {
       "@type": "Question",
+      "name": "IPC/JEDEC-9704A 규격에 맞는 시험도 가능한가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "가능합니다. 3축 로제트 게이지를 BGA 주변에 부착하고 최소 1 kHz 샘플링·12 bit 이상 DAQ로 측정한 뒤, 주변형률과 변형률 속도를 계산해 PCB 두께별 한계 변형률 곡선 대비 Pass/Fail 판정과 리포트까지 지원합니다."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "PCB 스트레인 측정 지원은 어디까지 가능한가요?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -249,7 +257,7 @@ body, .container, p, h1, h2, h3, h4, h5, span, div, li, td, th, button, a {
     <div style="margin-top:20px;">
       <div class="lp-tag">현장 계측 사례 · 노트북 PCB · 3축 로제트 · 스크류 체결</div>
       <h1 style="font-family:'Space Grotesk','Pretendard',sans-serif; font-size:clamp(28px,5vw,54px); font-weight:700; letter-spacing:-0.03em; margin-bottom:16px; color:var(--charcoal); line-height:1.15;">현장 측정 사례 - 노트북 PCB 스트레인 측정<br>(스크류 체결·힌지·DROP)</h1>
-      <p style="font-size:17px; color:var(--text-dim); max-width:720px; line-height:1.75; margin-bottom:0;">노트북 메인보드 PCB의 스트레인(변형률)을 측정한 사례입니다. 메인 PCB에 3축 로제트 스트레인게이지(Strain gauge)를 부착하고 스크류 체결, 체결 후 유지, 힌지 굽힘, DROP 조건의 변형률을 측정했습니다. 게시 2026년 12월 16일</p>
+      <p style="font-size:17px; color:var(--text-dim); max-width:720px; line-height:1.75; margin-bottom:0;">노트북 메인보드 PCB의 스트레인(변형률)을 측정한 사례입니다. 메인 PCB에 3축 로제트 스트레인게이지(Strain gauge)를 부착하고 스크류 체결, 체결 후 유지, 힌지 굽힘, DROP 조건의 변형률을 측정했습니다.</p>
     </div>
     <div class="lp-stat-grid">
       <div class="lp-stat"><div class="lp-stat-num">PCB 스트레인</div><div class="lp-stat-sub">메인보드 변형률<br>실측</div></div>
@@ -264,24 +272,38 @@ body, .container, p, h1, h2, h3, h4, h5, span, div, li, td, th, button, a {
 <section style="padding:48px 0 100px;">
   <div class="container" style="max-width:960px;">
     <div class="fade-in" style="padding-bottom:40px;">
-      <div class="lp-section-tag">01 · OVERVIEW</div>
+      <div class="lp-section-tag">01 · SUPPORT</div>
+      <h2 class="lp-h2">씨앤디테크의 PCB 스트레인 측정 지원</h2>
+      <p class="lp-sub">씨앤디테크는 PCB 스트레인 측정을 시험, 분석, 리포트 작성까지 일괄 지원합니다. 기준은 PCB 스트레인게이지 시험 국제 규격인 IPC/JEDEC-9704A입니다. 규격 상세는 <a href="pcb-stress.html" style="color:var(--accent);">PCB 스트레인·응력 측정 가이드</a>를 참고하세요.</p>
+<div class="lp-wrap"><table class="lp-table"><thead><tr><th>단계</th><th>내용</th></tr></thead><tbody><tr><td>시험</td><td>BGA 주변 규정 위치에 3축 로제트 스트레인게이지를 부착하고, 규격 요구 사양(최소 1 kHz 샘플링, 12 bit 이상)의 DAQ로 공정 중 피크 스트레인 취득. 게이지 부착 대행(PCB 수령 후 부착·납품 또는 현장 방문)도 지원</td></tr><tr><td>분석</td><td>최대·최소 주변형률과 변형률 속도 계산, PCB 두께별 한계 변형률 곡선 대비 Pass/Fail 판정. 규격 기준 자동 분석 소프트웨어 공급</td></tr><tr><td>리포트</td><td>피크 스트레인·변형률 속도·판정 결과를 담은 고객사·원청 제출용 리포트 작성</td></tr><tr><td>지원 공정</td><td>Mount, Router(Panel 분리), FCT·기능검사, 하우징 조립(스크류·커넥터 체결), ICT 테스트 지그</td></tr><tr><td>지원 사례</td><td>노트북 메인보드 PCB 스트레인 측정(본 사례), 배터리 모듈 FPCB 조립 응력 측정(구조적 항복점 도출·지그 개선 지원)</td></tr><tr><td>서비스 형태</td><td>측정 용역, 시스템 공급(게이지·DAQ·소프트웨어)과 현장 교육, 게이지·접착제·코팅제 등 부자재 공급</td></tr></tbody></table></div><p class="lp-sub" style="margin-top:14px;font-size:13px;">※ 규격 시험이 아닌 조립·취급 조건 확인 목적의 측정도 같은 장비와 방법으로 진행할 수 있습니다.</p>
+    </div>
+    <hr class="lp-divider">
+    <div class="fade-in" style="padding-bottom:40px; padding-top:48px;">
+      <div class="lp-section-tag">02 · OVERVIEW</div>
       <h2 class="lp-h2">시험 개요</h2>
-      <p class="lp-sub">노트북 메인보드 PCB의 조립과 취급 과정에서 발생하는 스트레인(변형률)을 측정했습니다. 고객사 정보는 비공개입니다.</p>
+      <p class="lp-sub">노트북 메인보드 PCB의 조립과 취급 과정에서 발생하는 스트레인(변형률)을 측정했습니다.</p>
 <div class="lp-wrap"><table class="lp-table"><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody><tr><td>시험 목적</td><td>조립·취급 조건에서 PCB 스트레인(변형률) 측정</td></tr><tr><td>시험 대상</td><td>노트북 메인 PCB (좌측 I/O 영역, 스크류 체결)</td></tr><tr><td>측정 위치</td><td>스크류 인접부 상면과 반대면(하면)</td></tr><tr><td>시험 항목</td><td>스크류 체결, 체결 후 유지, 힌지 굽힘, DROP</td></tr></tbody></table></div><div class="lp-media-row"><div><img src="../assets/images/laptop-pcb-strain/laptop-mainboard-before-gauge.jpg" alt="게이지 부착 전 노트북 메인 PCB 스크류 체결부와 커넥터" loading="lazy"><div class="lp-media-cap">게이지 부착 전 메인 PCB</div></div><div><img src="../assets/images/laptop-pcb-strain/laptop-assembled-gauge-installed.jpg" alt="게이지를 부착한 메인 PCB를 조립한 상태의 노트북 내부" loading="lazy"><div class="lp-media-cap">조립 상태에서 측정</div></div></div>
     </div>
     <hr class="lp-divider">
     <div class="fade-in" style="padding-bottom:40px; padding-top:48px;">
-      <div class="lp-section-tag">02 · SETUP</div>
+      <div class="lp-section-tag">03 · SETUP</div>
       <h2 class="lp-h2">측정 구성</h2>
       <p class="lp-sub">스크류 인접부 상면에 3축 로제트 스트레인게이지를 부착하고, 동일 위치 반대면에도 같은 방향으로 부착해 두 면을 비교했습니다. 데이터 수집은 HBK QuantumX로 진행했습니다.</p>
-<div class="lp-wrap"><table class="lp-table"><thead><tr><th>구분</th><th>내용</th></tr></thead><tbody><tr><td>스트레인게이지</td><td>TML FRA-1 3축 로제트</td></tr><tr><td>데이터 수집 장치</td><td>HBK QuantumX, catman 소프트웨어</td></tr><tr><td>측정 방식</td><td>상면·하면 각 3축 (총 6채널)</td></tr></tbody></table></div><div class="lp-media-row"><div><img src="../assets/images/laptop-pcb-strain/fig-screw-numbering-gauge-position.jpg" alt="노트북 PCB 스크류 번호와 스트레인게이지 부착 위치" loading="lazy" style="height:auto;object-fit:contain;background:#fff;"><div class="lp-media-cap">스크류 번호와 게이지 부착 위치</div></div><div><img src="../assets/images/laptop-pcb-strain/fig-rosette-grid-direction.jpg" alt="3축 로제트 스트레인게이지 GRID 방향 표시" loading="lazy" style="height:auto;object-fit:contain;background:#fff;"><div class="lp-media-cap">로제트 GRID 방향</div></div></div><div class="lp-media-row"><div><img src="../assets/images/laptop-pcb-strain/rosette-gauge-closeup-wiring.jpg" alt="노트북 PCB 표면에 부착된 3축 로제트 스트레인게이지와 리드선 배선" loading="lazy"><div class="lp-media-cap">로제트 부착 근접 사진</div></div><div><img src="../assets/images/laptop-pcb-strain/daq-quantumx-test-setup.jpg" alt="HBK QuantumX DAQ에 채널을 연결한 노트북 PCB 스트레인 측정 구성" loading="lazy"><div class="lp-media-cap">QuantumX DAQ 연결 구성</div></div></div>
+<div class="lp-wrap"><table class="lp-table"><thead><tr><th>구분</th><th>내용</th></tr></thead><tbody><tr><td>스트레인게이지</td><td>TML FRA-1 3축 로제트</td></tr><tr><td>데이터 수집 장치</td><td>HBK QuantumX, catman 소프트웨어</td></tr><tr><td>측정 방식</td><td>상면·하면 각 3축 (총 6채널)</td></tr></tbody></table></div><div class="lp-media-row"><div><img src="../assets/images/laptop-pcb-strain/fig-screw-numbering-gauge-position.jpg" alt="노트북 PCB 스크류 번호와 스트레인게이지 부착 위치" loading="lazy" style="height:auto;object-fit:contain;background:#fff;"><div class="lp-media-cap">스크류 번호와 게이지 부착 위치</div></div><div><img src="../assets/images/laptop-pcb-strain/mainboard-gauge-leadwire-overview.jpg" alt="게이지 리드선이 지나가는 노트북 메인보드" loading="lazy" style="height:auto;object-fit:contain;background:#fff;"><div class="lp-media-cap">리드선 배선 경로</div></div></div><div class="lp-media-row"><div><img src="../assets/images/laptop-pcb-strain/rosette-gauge-closeup-wiring.jpg" alt="노트북 PCB 표면에 부착된 3축 로제트 스트레인게이지와 리드선 배선" loading="lazy"><div class="lp-media-cap">로제트 부착 근접 사진</div></div><div><img src="../assets/images/laptop-pcb-strain/daq-quantumx-test-setup.jpg" alt="HBK QuantumX DAQ에 채널을 연결한 노트북 PCB 스트레인 측정 구성" loading="lazy"><div class="lp-media-cap">QuantumX DAQ 연결 구성</div></div></div>
     </div>
     <hr class="lp-divider">
     <div class="fade-in" style="padding-bottom:40px; padding-top:48px;">
-      <div class="lp-section-tag">03 · TEST</div>
+      <div class="lp-section-tag">04 · TEST</div>
       <h2 class="lp-h2">시험 내용</h2>
       <p class="lp-sub">시험은 스크류 체결 순서를 다르게 해서 진행했고, 체결 후 유지하면서 잔류 스트레인을 측정했으며, 힌지 굽힘과 DROP 시험을 진행했습니다.</p>
 <figure style="margin:20px 0 0;"><img src="../assets/images/laptop-pcb-strain/graph-test02-forward-tightening.png" alt="스크류 체결 시 상면·하면 주변형률 시간이력 그래프" loading="lazy" style="width:100%;border-radius:var(--radius);border:1px solid var(--line);display:block;background:#fff;"><figcaption class="lp-media-cap">스크류 체결 시험 — 주변형률 시간이력</figcaption></figure><figure style="margin:20px 0 0;"><img src="../assets/images/laptop-pcb-strain/graph-test01-reverse-tightening.png" alt="스크류 역순 체결 시 상면·하면 주변형률 시간이력 그래프" loading="lazy" style="width:100%;border-radius:var(--radius);border:1px solid var(--line);display:block;background:#fff;"><figcaption class="lp-media-cap">체결 순서를 달리한 시험 — 주변형률 시간이력</figcaption></figure><figure style="margin:20px 0 0;"><img src="../assets/images/laptop-pcb-strain/graph-test01-hold-121s.png" alt="체결 후 유지 중 잔류 스트레인 측정 그래프" loading="lazy" style="width:100%;border-radius:var(--radius);border:1px solid var(--line);display:block;background:#fff;"><figcaption class="lp-media-cap">체결 후 유지 — 잔류 스트레인 측정</figcaption></figure><div class="lp-media-row"><div><img src="../assets/images/laptop-pcb-strain/graph-test01-hinge-bending.png" alt="힌지 굽힘 시험 주변형률 시간이력 그래프" loading="lazy" style="height:auto;object-fit:contain;background:#fff;"><div class="lp-media-cap">힌지 굽힘 시험</div></div><div><img src="../assets/images/laptop-pcb-strain/graph-test01-drop.png" alt="DROP 시험 주변형률 시간이력 그래프" loading="lazy" style="height:auto;object-fit:contain;background:#fff;"><div class="lp-media-cap">DROP 시험</div></div></div>
+    </div>
+    <hr class="lp-divider">
+    <div class="fade-in" style="padding-bottom:40px; padding-top:48px;">
+      <div class="lp-section-tag">05 · ANALYSIS</div>
+      <h2 class="lp-h2">주변형률·주응력 방향 분석</h2>
+      <p class="lp-sub">측정된 데이터를 이용하여 분석하여 실제 주변형률 방향과 주응력 방향을 산출하여 표시했습니다. 사진은 해당 면을 바라본 방향 기준이며, 빨강은 최대(PS1), 파랑은 최소(PS2) 방향입니다.</p>
+<figure style="margin:20px 0 0;"><img src="../assets/images/laptop-pcb-strain/fig-principal-strain-direction-map.jpg" alt="노트북 PCB 상면·하면 게이지 사진 위에 표시한 주변형률 PS1 PS2 방향도" loading="lazy" style="width:100%;border-radius:var(--radius);border:1px solid var(--line);display:block;background:#fff;"><figcaption class="lp-media-cap">상면·하면 게이지 위치의 주변형률·주응력 방향 표시</figcaption></figure>
     </div>
     <hr class="lp-divider">
     <div class="fade-in" style="padding-bottom:40px; padding-top:48px;">
@@ -303,6 +325,10 @@ body, .container, p, h1, h2, h3, h4, h5, span, div, li, td, th, button, a {
         <div class="lp-faq-item">
           <button class="lp-faq-q"><span>어떤 조건에서 측정했나요?</span><span class="lp-fq-icon">+</span></button>
           <div class="lp-faq-a">스크류 체결 순서를 달리한 체결 시험, 체결 후 유지하며 잔류 스트레인을 확인하는 시험, 힌지 굽힘과 DROP 시험을 진행했습니다.</div>
+        </div>
+        <div class="lp-faq-item">
+          <button class="lp-faq-q"><span>IPC/JEDEC-9704A 규격에 맞는 시험도 가능한가요?</span><span class="lp-fq-icon">+</span></button>
+          <div class="lp-faq-a">가능합니다. 3축 로제트 게이지를 BGA 주변에 부착하고 최소 1 kHz 샘플링·12 bit 이상 DAQ로 측정한 뒤, 주변형률과 변형률 속도를 계산해 PCB 두께별 한계 변형률 곡선 대비 Pass/Fail 판정과 리포트까지 지원합니다.</div>
         </div>
         <div class="lp-faq-item">
           <button class="lp-faq-q"><span>PCB 스트레인 측정 지원은 어디까지 가능한가요?</span><span class="lp-fq-icon">+</span></button>
