@@ -786,3 +786,80 @@ footer { background: var(--charcoal); color: #d6d2cb; padding: 64px 0 32px; }
 @media (max-width: 600px) {
   .idx-strength-grid { grid-template-columns: 1fr; }
 }
+/* ================================================================
+   2026-12 디자인 개편 (Phase 1): 딥 네이비 헤더/푸터 + 신규 로고
+   ※ 기존 헤더(약 141px) → 신규(약 81px). body 음수 margin 으로
+     페이지별 인라인 상단 여백(160/200px 등)을 그대로 유지한다.
+   ================================================================ */
+:root { --cnd-navy: #1B2230; --cnd-navy-2: #2A3342; --cnd-navy-line: #3A4557; --cnd-orange: #FE7101; }
+body { margin-top: -56px; }
+header {
+  background: var(--cnd-navy);
+  -webkit-backdrop-filter: none; backdrop-filter: none;
+  border-bottom: 1px solid var(--cnd-navy-line);
+}
+.nav { padding: 0 32px; height: 80px; gap: 28px; }
+.brand { flex: 0 0 auto; }
+.brand-logo { height: 40px; width: auto; max-width: none; display: block; }
+.brand-logo-compact { display: none; }
+.nav-links { gap: 24px; flex-wrap: nowrap; }
+.nav-links a { white-space: nowrap; }
+.nav-links a { font-size: 16px; color: #cfd6df; font-weight: 500; }
+.nav-links a:hover { color: #fff; }
+.nav-links a.page-active { color: #fff; font-weight: 700; }
+.nav-links a::after { bottom: -14px; background: var(--cnd-orange); }
+.lang-toggle { background: transparent; border-color: var(--cnd-navy-line); }
+.lang-toggle button { color: #b8c0cc; }
+.lang-toggle button.active { background: #F2F2F2; color: var(--cnd-navy); }
+.menu-toggle { background: transparent; border-color: var(--cnd-navy-line); }
+.menu-toggle svg { stroke: #F2F2F2; }
+.mobile-subnav a { background: var(--cnd-navy-2); color: #d5dae0; }
+.mobile-subnav a.pill-active { background: rgba(254,113,1,.2); color: #ffb877; border-color: var(--cnd-orange); }
+footer { background: var(--cnd-navy); }
+.footer-row { border-bottom-color: var(--cnd-navy-line); flex-direction: column; align-items: center; }
+.footer-brand { display: block; text-align: center; }
+.brand-logo-dark { height: 46px; width: auto; display: inline-block; }
+.footer-col h5 { color: #ffb877; }
+@media (max-width: 1100px) { .nav-links { gap: 16px; } .nav-links a { font-size: 15px; } .brand-logo { height: 36px; } }
+@media (max-width: 920px) {
+  body { margin-top: -36px; }
+  .nav { height: 60px; padding: 0 16px; }
+  .brand-logo-full { display: none; }
+  .brand-logo-compact { display: block; height: 28px; }
+  .mobile-subnav { padding: 0 16px 10px; }
+  .mobile-subnav a { padding: 6px 14px; }
+  .brand-logo-dark { height: 40px; }
+}
+
+/* ================================================================
+   2026-12 디자인 개편 Phase 2: 본문 톤 통일 (페이지별 스타일은 그대로)
+   - 따뜻한 베이지 계열 → 중성 회색/흰색
+   - Pretendard 우선, 카드 모서리 10px, 장식 배경 제거
+   - 주황 버튼은 짙은 글자(대비 확보)
+   ================================================================ */
+:root {
+  --charcoal:   #171A1D;
+  --charcoal-2: #262B31;
+  --gray-900:   #3A4046;
+  --gray-700:   #5C636B;
+  --gray-600:   #6A7179;
+  --gray-500:   #8A9097;
+  --gray-300:   #C5CAD0;
+  --gray-200:   #E0E3E7;
+  --gray-100:   #EEF0F2;
+  --bg:         #FFFFFF;
+  --bg-warm:    #F4F5F7;
+  --bg-soft:    #F8F9FA;
+  --orange-tint:#FFF5E8;
+  --radius:     10px;
+  --shadow-sm: 0 1px 2px rgba(23,26,29,0.04), 0 2px 6px rgba(23,26,29,0.04);
+  --shadow-md: 0 4px 12px rgba(23,26,29,0.06), 0 12px 28px rgba(23,26,29,0.06);
+  --shadow-lg: 0 8px 24px rgba(23,26,29,0.08), 0 24px 60px rgba(23,26,29,0.08);
+}
+body { font-family: 'Pretendard', 'Manrope', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Malgun Gothic', sans-serif; }
+.display { font-family: 'Pretendard', 'Manrope', 'Noto Sans KR', sans-serif; }
+.bg-grid, .bg-orange-glow { display: none; }
+.btn-primary { color: #171A1D; }
+.btn-primary:hover { background: var(--accent-deep); border-color: var(--accent-deep); color: #fff; }
+.page-hero { background: #fff; }
+.sec-dark, .cta-band { background: var(--cnd-navy); }

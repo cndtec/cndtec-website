@@ -568,3 +568,16 @@ SEO 적용사항:
 - 2026-10-12: 용접부 Toe·절곡면 페이지 카테고리 field→stress(잔류응력측정)로 이동, 타이틀 재작성(용접부 잔류응력 측정 - Toe 부위 잔류응력 해석 케이스 / 잔류응력 측정 - 강관 절곡면 측정 케이스), 키워드·og·rss·카드 아이콘 갱신.
 - 2026-10-23: 신규 기술자료 resources/mts3000-hole-drilling-system.html (홀드릴링 잔류응력 측정 시스템 MTS3000-RESTAN 소개; 시스템 구성·기계부·고속 드릴링/커터·ASTM E837 절차·소프트웨어·적용 소재·플라스틱 전용 버전·1-SINT/SLIDE5 배관 내부용·적용 분야, prefix mtp-, 이미지 assets/images/mts3000-system/mts-01~22, 카테고리 stress). 자료 출처: SINT Technology 제공 PPT·Case History·SLIDE5 PDF. index(residual-stress 카드 다음)·sitemap·rss 등록.
 - 2026-11-08: 신규 기술자료 3종 (카테고리 strain, prefix htg-, 공용 CSS) — resources/high-temperature-strain-gauge.html(고온용 SG 종류: TML QF·ZF·EF·HZF·CEF, HBK Y·C·LS31, Kyowa 참고, 온도대별 선정), high-temperature-strain-gauge-bonding.html(고온 부착 12단계·접착제 경화표·유의사항, 이미지는 현장계측용역 고온스트레인게이지/고온스트레인게이지_부착.jpg 재사용), weldable-strain-gauge.html(용접형 TML AW 시리즈·HBK LS31·Kyowa KH/KHC  LWK, W-50RC 스폿용접 절차, 측정법). 3페이지 상호 링크, index(strain-gauge-bonding 카드 다음)·sitemap·rss 등록. 신규 이미지 없음.
+
+---
+## 2026-12 디자인 개편 Phase 1 (로컬 적용, 미푸시)
+- 공통 헤더/푸터: 딥 네이비 `#1B2230`. 스타일은 `css/style.css` 맨 아래 "디자인 개편" 블록(v=7)에서 오버라이드. 헤더 높이 141px→81px 로 줄었으므로 `body{margin-top:-56px}`(모바일 -36px)로 기존 페이지별 인라인 상단 여백을 보정한다. 헤더 높이를 바꾸면 이 값도 같이 조정할 것.
+- 로고: `assets/images/cnd-logo-dark.svg`(헤더·푸터, 어두운 배경) / `-compact.svg`(모바일, 한글 상호 없음) / `cnd-logo-light*.svg`(밝은 배경용). JSON-LD 의 logo 는 기존 `cnd-logo.png` 유지.
+- `index.html`: 본문을 신규 랜딩으로 교체(클래스는 `lp-` 접두, CSS 는 `.lp` 스코프). 헤더/푸터/스크립트/JSON-LD/FAQ 는 기존 것 유지. 재생성 도구는 `디자인협업_자료/landing_preview/_build/` (landing_v4.py, build_index.py 참고).
+- 회사 정보 정리: "주식회사"·`foundingYear`·`numberOfEmployees` 삭제, 대표 직함 "대표", "25년"은 "25년 이상 경력 엔지니어" 표기로 통일(회사 업력 아님).
+- 적용 전 백업: `디자인협업_자료/백업/적용전_html_css_js_*.zip`
+
+## 2026-12 디자인 개편 Phase 2 (로컬 적용, 미푸시)
+- style.css v8: 본문 색상 중립 톤(웜→뉴트럴), Pretendard 폰트, 배경 장식(.bg-grid/.bg-orange-glow) 숨김, `.sec-dark/.cta-band` 딥 네이비(#1B2230), 주황 버튼 글자색 #171A1D.
+- 정사각 로고: `디자인협업_자료/로고_정사각/` (구글비즈니스 720px, 블로그 프로필 161/400px).
+- 실브라우저/모바일 햄버거/EN 토글 확인은 사용자 PC에서 필요.
