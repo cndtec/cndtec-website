@@ -1,0 +1,23 @@
+# 씨앤디테크 (CND TECH)
+
+> 경기도 화성에 있는 시험·계측 토탈 솔루션 기업. 잔류응력 측정(ASTM E837 홀드릴링), 스트레인게이지, DAQ·데이터로거, 로드셀·토크센서, 진동·소음, 텔레메트리, 커스텀 센서 제작과 현장 계측 용역을 제공합니다. 25년 이상 경력 엔지니어의 현장 경험을 바탕으로 합니다.
+
+- 웹사이트: https://www.cndtec.co.kr/
+- 전화: 031-680-1225
+- 이메일: wgjeon@cndtec.co.kr
+- 취급 브랜드: HBM(HBK), TML, SINT, Gantner, Data Translation, MMF, SIMEX, BD Sensors
+
+## 사업분야·제품
+- [제품·사업분야](https://www.cndtec.co.kr/products.html): DAQ·데이터로거, 스트레인게이지, 잔류응력 측정, 센서, 커스텀 센서, 텔레메트리, 진동·소음, 현장 계측 용역
+- [잔류응력 측정 (ASTM E837)](https://www.cndtec.co.kr/resources/residual-stress.html)
+- [PCB 스트레인 측정 (IPC/JEDEC-9704A)](https://www.cndtec.co.kr/resources/pcb-stress.html)
+- [스트레인게이지](https://www.cndtec.co.kr/resources/strain-gauge.html)
+- [DAQ 데이터수집장치](https://www.cndtec.co.kr/resources/daq-system.html)
+- [텔레메트리 시스템](https://www.cndtec.co.kr/resources/telemetry.html)
+- [축력 볼트 센서 제작](https://www.cndtec.co.kr/resources/bolt-tension.html)
+
+## 기술자료·회사
+- [기술자료 전체](https://www.cndtec.co.kr/resources/)
+- [프로젝트](https://www.cndtec.co.kr/projects.html)
+- [회사소개](https://www.cndtec.co.kr/about.html)
+- [문의하기](https://www.cndtec.co.kr/contact.html)
