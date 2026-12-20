@@ -863,3 +863,10 @@ body { font-family: 'Pretendard', 'Manrope', 'Noto Sans KR', -apple-system, Blin
 .btn-primary:hover { background: var(--accent-deep); border-color: var(--accent-deep); color: #fff; }
 .page-hero { background: #fff; }
 .sec-dark, .cta-band { background: var(--cnd-navy); }
+
+/* Phase 2b: 페이지 상단 태그/브레드크럼 정리 (랜딩 eyebrow 스타일과 통일) */
+.page-hero-tag { background: none !important; border: 0 !important; padding: 0 !important; border-radius: 0; gap: 10px; margin-bottom: 18px; display: flex; align-items: center; }
+.page-hero-tag .dot { width: 28px; height: 2px; border-radius: 0; background: var(--cnd-orange); box-shadow: none; }
+.page-hero-tag .mono { font-family: 'Manrope','Pretendard',sans-serif; font-size: 13px; font-weight: 800; letter-spacing: .09em; color: #a45500; text-transform: uppercase; }
+.breadcrumb, .breadcrumb * { font-family: 'Pretendard','Noto Sans KR',sans-serif; letter-spacing: 0; }
+.breadcrumb { font-size: 14px; color: var(--gray-600); }
