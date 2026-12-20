@@ -282,7 +282,7 @@ cndtec-website/
 
 ```html
 <div class="footer-meta">
-  <span>© 2026 CNDTECH (씨앤디테크) · 경기도 화성시 동탄영천동 131 코너원스마트타워 1018호 · TEL 031-680-1225 · wgjeon@cndtec.co.kr</span>
+  <span>© 2026 CNDTECH (씨앤디테크) · 경기도 화성시 동탄영천로 131 코너원스마트타워 1018호 · TEL 031-680-1225 · wgjeon@cndtec.co.kr</span>
 </div>
 ```
 
