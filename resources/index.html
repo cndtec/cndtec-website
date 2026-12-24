@@ -30,6 +30,14 @@ body, .container, p, h1, h2, h3, h4, h5, span, div, li, td, th, button, a {
 .res-cat-heading:first-of-type { margin-top:0; }
 .res-card.res-hide { display:none !important; }
 @media (max-width: 700px) { .res-filter-bar { gap:9px; } .res-filter-btn { font-size:13px; padding:9px 16px; } .res-cat-heading { font-size:17px; } }
+
+.res-type{display:inline-block;padding:2px 8px;margin-right:6px;border-radius:999px;font-size:10px;font-weight:700;color:#fff;letter-spacing:0;vertical-align:1px;}
+.res-type.t-p{background:#1B2230;}.res-type.t-g{background:#2E6B4F;}.res-type.t-c{background:#B5541C;}.res-type.t-d{background:#4B5FA8;}.res-type.t-s{background:#6B4E9B;}
+.res-card.res-hide-type{display:none !important;}
+.res-type-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:-24px 0 36px;}
+.res-type-bar .lbl{font-size:13px;font-weight:700;color:var(--text-mute);margin-right:4px;}
+.res-type-btn{font-family:'Pretendard',sans-serif;font-size:13px;font-weight:600;padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:var(--white);color:var(--text-dim);cursor:pointer;}
+.res-type-btn.active{background:var(--accent);border-color:var(--accent);color:#fff;}
 </style>
 <script type="application/ld+json">
 {
@@ -137,273 +145,274 @@ body, .container, p, h1, h2, h3, h4, h5, span, div, li, td, th, button, a {
       <button class="res-filter-btn" data-filter="field">현장 계측 사례</button>
     </div>
 
+    <div class="res-type-bar" aria-label="자료 유형 필터">
+      <span class="lbl">자료 유형</span>
+      <button class="res-type-btn active" data-type="all">전체</button>
+      <button class="res-type-btn" data-type="P">제품·시스템</button>
+      <button class="res-type-btn" data-type="G">원리·선정 가이드</button>
+      <button class="res-type-btn" data-type="C">측정 사례</button>
+      <button class="res-type-btn" data-type="D">샘플 데이터</button>
+      <button class="res-type-btn" data-type="S">규격·기준</button>
+    </div>
+
     <div style="display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:24px;">
 
       <h3 id="sensor" class="res-cat-heading" data-cat-heading="sensor">센서 <a href="category/sensors.html" style="font-size:14px; font-weight:600; letter-spacing:0; text-transform:none; margin-left:12px; color:var(--text-dim); text-decoration:none;">카테고리 페이지 →</a></h3>
 
-      <a href="tachometer-sensor.html" data-cat="sensor" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="tachometer-sensor.html" data-type="P" data-cat="sensor" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON  RPM센서.png" alt="비접촉식 RPM 측정센서 타코미터 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
         <div style="display:none; width:96px; height:96px; border-radius:16px; margin-bottom:18px; background:var(--orange-tint); align-items:center; justify-content:center; flex-shrink:0;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></div>
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">옵티컬·레이저·적외선·유도형</div>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-p">제품·시스템</span> 옵티컬·레이저·적외선·유도형</div>
         <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">비접촉식 RPM 측정센서 (타코미터)</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">회전체에 접촉하지 않고 회전속도를 측정하는 타코미터용 센서 전 방식 — LED·레이저·방수형·유도형·적외선·고온형까지 방식별 사양 비교.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="ir-temperature-sensor.html" data-cat="sensor" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="ir-temperature-sensor.html" data-type="P" data-cat="sensor" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 온도측정.png" alt="비접촉식 적외선 온도센서 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
         <div style="display:none; width:96px; height:96px; border-radius:16px; margin-bottom:18px; background:var(--orange-tint); border:1px solid var(--orange-line); align-items:center; justify-content:center; flex-shrink:0;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z"/><line x1="9" y1="9" x2="12" y2="9"/></svg></div>
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">RS485·아날로그·USB · 온도</div>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-p">제품·시스템</span> RS485·아날로그·USB · 온도</div>
         <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">비접촉식 적외선(IR) 온도센서</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">비접촉식 IR 온도센서 방식별 소개 — RS485·아날로그(0-10V, 4-20mA) 출력형과 USB 인터페이스형 사양 비교, 디지털 인디게이터 연동 사례.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="pressure-sensor.html" data-cat="sensor" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="pressure-sensor.html" data-type="P" data-cat="sensor" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 압력측정.png" alt="BD센서 압력센서 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">BD SENSORS · 압력·수위</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">BD SENSORS 압력센서</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-p">제품·시스템</span> BD SENSORS · 압력·수위</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">BD SENSORS 압력센서 — 압력 트랜스미터·차압 트랜스미터·디지털 압력계</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">독일 BD SENSORS 압력센서 전 라인업 — 압력 트랜스미터, 차압 트랜스미터, 디지털 압력계 3대 제품군에 수위레벨·압력스위치까지. 모델별 사양 비교 및 적용 사례.</p>
-        <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
-      </a>
-
-      <a href="mmf-accelerometer.html" data-cat="sensor" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
-        <img src="../assets/images/LINE ICON 진동측정.png" alt="MMF 가속도센서 진동센서 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
-        <div style="display:none; width:96px; height:96px; border-radius:16px; margin-bottom:18px; background:var(--orange-tint); align-items:center; justify-content:center; flex-shrink:0;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg></div>
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">MMF · 범용·소형·3축·산업용</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">MMF 가속도센서 (진동센서)</h2>
-        <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">독일 MMF 가속도센서 전 제품군 — 범용·소형·고감도·3축·산업용 가속도센서부터 4-20mA 전류루프 트랜스듀서, 포스 트랜스듀서까지. 모델별 사양 비교 및 선정 가이드.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
       <h3 id="stress" class="res-cat-heading" data-cat-heading="stress">잔류응력 측정 <a href="category/residual-stress-measurement.html" style="font-size:14px; font-weight:600; letter-spacing:0; text-transform:none; margin-left:12px; color:var(--text-dim); text-decoration:none;">카테고리 페이지 →</a></h3>
 
-      <a href="mts3000-hole-drilling-system.html" data-cat="stress" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="mts3000-hole-drilling-system.html" data-type="P" data-cat="stress" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 잔류응력측정.png" alt="잔류응력측정 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">MTS3000 · SINT Technology</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">홀드릴링 잔류응력 측정 시스템 MTS3000 - ASTM E837</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-p">제품·시스템</span> MTS3000 · SINT Technology</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">MTS3000 홀드릴링 잔류응력 측정 시스템 (ASTM E837)</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">SINT Technology의 홀드릴링 잔류응력 측정 시스템 MTS3000-RESTAN 소개. 400,000rpm 고속 터빈 드릴링, ASTM E837 해석, 플라스틱 전용 버전, 배관 내부 측정용 1-SINT/SLIDE5 구성과 적용 분야를 정리했습니다.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
-      <a href="what-is-residual-stress.html" data-cat="stress" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="what-is-residual-stress.html" data-type="G" data-cat="stress" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 잔류응력측정.png" alt="잔류응력이란 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">기초 개념 · 영상 포함</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">잔류응력이란? (What is Residual Stress?)</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-g">원리·선정 가이드</span> 기초 개념 · 영상 포함</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">잔류응력이란? 정의·발생 원인·측정 방법 (What is Residual Stress?)</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">잔류응력의 정의, 발생 원인, 구조물에 미치는 영향, 측정 방법 비교(HDM·XRD·초음파). 영상 해설 포함.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="residual-stress.html" data-cat="stress" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="residual-stress.html" data-type="G" data-cat="stress" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 잔류응력측정.png" alt="잔류응력측정 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">ASTM E837</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">잔류응력측정 (Residual Stress Analysis)</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-g">원리·선정 가이드</span> ASTM E837</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">홀드릴링 잔류응력 측정법 (ASTM E837) 원리·절차</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">ASTM E837 국제규격의 홀드릴링 잔류응력 측정 원리, 방법, 적용 사례 및 해석 해설.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
 
-      <a href="plastic-residual-stress.html" data-cat="stress" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="plastic-residual-stress.html" data-type="G" data-cat="stress" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 잔류응력측정.png" alt="플라스틱 복합재료 잔류응력 측정 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">PLASTIC · COMPOSITE</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">플라스틱·사출물·복합재료 잔류응력 측정</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-g">원리·선정 가이드</span> PLASTIC · COMPOSITE</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">플라스틱·사출물·복합재료 잔류응력 측정 가이드</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">ABS·PC·HDPE·PP·PA·POM·테프론(PTFE)·CFRP·GFRP 등 고분자·복합소재 잔류응력 측정. MTS3000-Restan 고분자 전용 모드, 더미게이지 기술, ASTM E837 성적서.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="bent-pipe-residual-stress.html" data-cat="stress" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="bent-pipe-residual-stress.html" data-type="C" data-cat="stress" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 잔류응력측정.png" alt="절곡면 잔류응력 측정 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;" >
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">잔류응력 측정 · 절곡면 · ASTM E837</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">잔류응력 측정 — 강관 절곡면 측정 케이스 (절곡 가공부 홀드릴링, ASTM E837)</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-c">측정 사례</span> 잔류응력 측정 · 절곡면 · ASTM E837</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">강관 절곡면 잔류응력 측정 사례 (홀드릴링, ASTM E837)</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">강관을 U형으로 절곡한 시편 4종과 가공 전 원통 레퍼런스 시편, 총 5개 시편 9포인트에 잔류응력측정용 스트레인게이지를 부착하고 ASTM E837 홀드릴링으로 절곡면 잔류응력을 측정한 현장 계측 사례.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
 
-      <a href="weld-toe-residual-stress.html" data-cat="stress" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="weld-toe-residual-stress.html" data-type="C" data-cat="stress" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 잔류응력측정.png" alt="용접부 Toe 잔류응력 측정 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;" >
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">잔류응력 측정 · 용접부 · ASTM E837</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">용접부 잔류응력 측정 — Toe 부위 잔류응력 해석 케이스 (후판 홀드릴링, ASTM E837)</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-c">측정 사례</span> 잔류응력 측정 · 용접부 · ASTM E837</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">용접부 Toe 잔류응력 측정 사례 (후판 홀드릴링, ASTM E837)</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">두께 100mm급 후판 용접 시편의 비드 인접 Toe 위치(양측 4개소)에 스트레인게이지 로제트를 부착하고 ASTM E837 홀드릴링으로 잔류응력을 측정한 현장 계측 사례.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
 
-      <a href="cosmetic-container-residual-stress.html" data-cat="stress" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="cosmetic-container-residual-stress.html" data-type="C" data-cat="stress" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 잔류응력측정.png" alt="화장품 용기 잔류응력 분석 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">PLASTIC · 분석 사례</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">플라스틱 잔류응력 측정 — 화장품 용기 잔류응력 분석 사례 (SAN, 사출·항온 조건별 비교)</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-c">측정 사례</span> PLASTIC · 분석 사례</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">화장품 용기(SAN) 플라스틱 잔류응력 분석 사례 — 사출·항온 조건별 비교</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">SAN 82TR 화장품 용기 3품목의 바닥면 게이트부를 홀드릴링으로 측정하고, 사출 조건·항온 테스트 이력·자연 냉각 조건에 따른 잔류응력 차이를 편광 필터 관찰 데이터와 함께 비교한 분석 사례.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="heat-treatment-residual-stress.html" data-cat="stress" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="heat-treatment-residual-stress.html" data-type="G" data-cat="stress" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 잔류응력측정.png" alt="열처리 부품 잔류응력 측정 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">HEAT TREATMENT · ASTM E837</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">열처리 부품 잔류응력 측정</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-g">원리·선정 가이드</span> HEAT TREATMENT · ASTM E837</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">열처리 부품 잔류응력 측정 — 퀜칭·템퍼링 조건 비교</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">퀜칭·템퍼링·침탄·질화 공정 후 잔류응력 분포 측정·분석. 치수변형·균열·SCC 원인 규명, 공정 조건별 비교 분석, ASTM E837 성적서 제공.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="peening-residual-stress.html" data-cat="stress" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="peening-residual-stress.html" data-type="G" data-cat="stress" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 잔류응력측정.png" alt="피닝 공정별 잔류응력 측정 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">PEENING · ASTM E837</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">피닝 공정별 잔류응력 측정</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-g">원리·선정 가이드</span> PEENING · ASTM E837</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">피닝 공정별 잔류응력 측정 (레이저 피닝·쇼트피닝)</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">레이저 피닝·쇼트피닝 후 압축 잔류응력 분포 정량 평가. 피닝 횟수·강도·열처리 이력별 깊이 분포 비교. ASTM E837 성적서 제공.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="mts3000-ringcore.html" data-cat="stress" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="mts3000-ringcore.html" data-type="G" data-cat="stress" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 잔류응력측정.png" alt="링코어(Ring Core) 잔류응력 측정 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">RING CORE · MTS3000</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">링코어(Ring Core) 잔류응력 측정</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-g">원리·선정 가이드</span> RING CORE · MTS3000</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">링코어(Ring Core) 잔류응력 측정법 — 원리·장비·홀드릴링 비교</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">환형 홈 가공으로 최대 약 5 mm 깊이까지 측정. 홀드릴링 대비 3~4배 감도, 대형 단조·주조품 적용. 장비 구성과 해석 소프트웨어 소개.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="shot-peened-aluminum-residual-stress.html" data-cat="stress" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="shot-peened-aluminum-residual-stress.html" data-type="D" data-cat="stress" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 잔류응력측정.png" alt="쇼트피닝 알루미늄 잔류응력 샘플 데이터 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">SHOT PEENING · AL 5186</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">쇼트피닝 알루미늄 잔류응력 샘플 데이터</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-d">샘플 데이터</span> SHOT PEENING · AL 5186</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">쇼트피닝 알루미늄 잔류응력 샘플 데이터 (EN AW 5186)</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">EN AW 5186 H111 쇼트피닝 시편의 깊이별 압축 잔류응력. 압축 피크 −182 MPa, 압축층 약 0.4 mm. 해석 시 주의점 정리.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="aluminum-weld-residual-stress.html" data-cat="stress" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="aluminum-weld-residual-stress.html" data-type="D" data-cat="stress" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 잔류응력측정.png" alt="알루미늄 용접부 잔류응력 샘플 데이터 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">ALUMINUM WELD · E837</div>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-d">샘플 데이터</span> ALUMINUM WELD · E837</div>
         <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">알루미늄 용접부 잔류응력 샘플 데이터</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">6 mm 알루미늄 용접 시편의 홀드릴링 깊이별 응력 분포. 표면 인장에서 압축 피크로 바뀌는 형태와 위치별 측정의 중요성.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="titanium-stress-relief-residual-stress.html" data-cat="stress" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="titanium-stress-relief-residual-stress.html" data-type="D" data-cat="stress" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 잔류응력측정.png" alt="응력제거 열처리 티타늄 잔류응력 샘플 데이터 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">STRESS RELIEF · TITANIUM</div>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-d">샘플 데이터</span> STRESS RELIEF · TITANIUM</div>
         <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">응력제거 열처리 티타늄 잔류응력 샘플 데이터</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">열처리 후 응력이 불확도(±8 MPa) 수준으로 낮은 티타늄 시편. 낮은 응력 측정값과 불확도를 읽는 방법.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="polymer-residual-stress-sample.html" data-cat="stress" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="polymer-residual-stress-sample.html" data-type="D" data-cat="stress" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 잔류응력측정.png" alt="폴리머 소재 잔류응력 샘플 데이터와 해석 한계 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">POLYMER · LOW MODULUS</div>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-d">샘플 데이터</span> POLYMER · LOW MODULUS</div>
         <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">폴리머 소재 잔류응력 샘플 데이터와 해석 한계</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">변형률은 크지만 응력은 작게 환산되는 폴리머 샘플. 점탄성 소재에서 홀드릴링을 적용할 때의 한계.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="deep-rolled-forging-residual-stress.html" data-cat="stress" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="deep-rolled-forging-residual-stress.html" data-type="D" data-cat="stress" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 잔류응력측정.png" alt="딥롤링 단조품 잔류응력 샘플 데이터 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">DEEP ROLLING · A182 F22</div>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-d">샘플 데이터</span> DEEP ROLLING · A182 F22</div>
         <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">딥롤링 단조품 잔류응력 샘플 데이터</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">딥롤링한 A182 F22 단조 강재의 깊이 1 mm까지 이어지는 강한 압축 잔류응력과 σx·σy 이방성.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="welding-residual-stress.html" data-cat="stress" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="welding-residual-stress.html" data-type="G" data-cat="stress" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 잔류응력측정.png" alt="용접부 잔류응력 측정 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">WELDING · ASTM E837</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">용접부 잔류응력 측정</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-g">원리·선정 가이드</span> WELDING · ASTM E837</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">용접부 잔류응력 측정 — 발생 원인과 ASTM E837 분석</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">용접 시 발생하는 잔류응력 원인 3가지와 ASTM E837 측정 방법. 용접부·모재 다중 포인트 비교 측정, 깊이별 응력 분포 분석, 성적서 발급.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="pipe-residual-stress.html" data-cat="stress" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="pipe-residual-stress.html" data-type="C" data-cat="stress" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 잔류응력측정.png" alt="강관 파이프 잔류응력 측정 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">PIPE · ASTM E837-13</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">강관(파이프) 잔류응력 측정</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-c">측정 사례</span> PIPE · ASTM E837-13</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">강관(파이프) 잔류응력 측정 사례 — 다중 위치·조건별 비교</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">강관 축관(Expanding) 공정 조건별 용접부·모재 잔류응력 변화 실측. 16채널 다중 포인트 측정, CALC1/2/3 3중 해석 사례.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
       <h3 id="strain" class="res-cat-heading" data-cat-heading="strain">스트레인게이지 · 힘 측정 <a href="category/strain-gauge-force-measurement.html" style="font-size:14px; font-weight:600; letter-spacing:0; text-transform:none; margin-left:12px; color:var(--text-dim); text-decoration:none;">카테고리 페이지 →</a></h3>
 
-      <a href="strain-gauge.html" data-cat="strain" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="strain-gauge.html" data-type="G" data-cat="strain" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 스트레인게이지.png" alt="스트레인게이지 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">HBM · TML</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">스트레인게이지 (Strain Gauge)</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-g">원리·선정 가이드</span> HBM · TML</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">스트레인게이지 원리·종류·선정 가이드</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">스트레인게이지 원리, 선정, 부착, 결선 방법, 브릿지 회로 구성, HBM, TML 제품 가이드.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="strain-gauge-bonding.html" data-cat="strain" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="strain-gauge-bonding.html" data-type="G" data-cat="strain" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 스트레인게이지.png" alt="스트레인게이지 부착 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">STEP-BY-STEP GUIDE</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">스트레인게이지 부착 방법 (Strain Gauge Installation)</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-g">원리·선정 가이드</span> STEP-BY-STEP GUIDE</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">스트레인게이지 부착법 — 10단계 설치 가이드</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">스트레인게이지 부착·설치 방법 — 표면 연마, 세척, 위치 마킹, 접착제 도포, 압착, 보호 처리까지 그림으로 보는 10단계 스트레인게이지 부착 가이드.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="high-temperature-strain-gauge.html" data-cat="strain" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="high-temperature-strain-gauge.html" data-type="P" data-cat="strain" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 스트레인게이지.png" alt="고온용 스트레인게이지 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">HIGH TEMPERATURE · TML · HBK</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">고온용 스트레인게이지 (High-Temperature Strain Gauge)</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-p">제품·시스템</span> HIGH TEMPERATURE · TML · HBK</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">고온용 스트레인게이지 — HBK·TML 제품 비교</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">TML QF·ZF·EF·HZF와 HBK Y·C 시리즈·LS31 고온용 스트레인게이지의 사용온도, 온도보상, 접착제 조합 비교와 온도대별 선정 기준.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="high-temperature-strain-gauge-bonding.html" data-cat="strain" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="high-temperature-strain-gauge-bonding.html" data-type="G" data-cat="strain" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 스트레인게이지.png" alt="고온용 스트레인게이지 부착법 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">INSTALLATION · POST-CURE</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">고온용 스트레인게이지 부착법 (High-Temperature Installation)</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-g">원리·선정 가이드</span> INSTALLATION · POST-CURE</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">고온용 스트레인게이지 부착법 — 접착제·경화·유의사항</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">고온 접착제(NP-50B·C-1·X280·EP 계열) 경화·후경화, 고온 결선·코팅, 열 안정화까지 고온용 스트레인게이지 부착 12단계와 유의사항.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="weldable-strain-gauge.html" data-cat="strain" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="weldable-strain-gauge.html" data-type="P" data-cat="strain" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 스트레인게이지.png" alt="용접형 스트레인게이지 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">WELDABLE · SPOT WELDING · ~800℃</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">용접형 스트레인게이지 (Weldable Strain Gauge)</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-p">제품·시스템</span> WELDABLE · SPOT WELDING · ~800℃</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">용접형 스트레인게이지 — 종류·부착법·측정법</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">TML AWM·AWH·AWHU·AWMD·AW-6, HBK LS31 등 용접형 스트레인게이지의 종류, 스폿용접 부착 절차, 브리지 구성별 측정 방법.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="bolt-tension.html" data-cat="strain" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="bolt-tension.html" data-type="P" data-cat="strain" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 커스텀센서.png" alt="축력 볼트 센서 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">FULL-BRIDGE · INSERT · LOAD WASHER</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">축력 측정 볼트 센서 제작</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-p">제품·시스템</span> FULL-BRIDGE · INSERT · LOAD WASHER</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">축력 측정 볼트 센서 제작 — 스트레인게이지 볼트 센서</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">축력 측정, 하중 모니터링용 볼트 센서 제작 소개</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="custom-sensor.html" data-cat="strain" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="custom-sensor.html" data-type="P" data-cat="strain" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 커스텀센서.png" alt="커스텀 센서 제작 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">CUSTOM MADE</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">커스텀 센서 제작</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-p">제품·시스템</span> CUSTOM MADE</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">스트레인게이지 기반 커스텀 센서 제작 (볼트 축력·토크·로드셀)</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">풀브릿지 스트레인게이지 기반 볼트 축력 센서, 토크 측정 센서, 로드셀 맞춤 설계·제작·교정까지 일괄 제공. 1개 소량부터 양산까지 25년 이상 경력 엔지니어가 대응.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="pcb-stress.html" data-cat="strain" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="pcb-stress.html" data-type="G" data-cat="strain" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON  PCB STRAIN.png" alt="PCB 응력 측정 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">IPC/JEDEC-9704A</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">PCB 스트레인·응력 측정 (IPC/JEDEC-9704A)</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-g">원리·선정 가이드</span> IPC/JEDEC-9704A</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">PCB 스트레인·응력 측정 가이드 (IPC/JEDEC-9704A)</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">IPC/JEDEC-9704A 기반 BGA 솔더 조인트·MLCC 파손 방지. HBK RF91 3축 로젯 게이지 부착부터 DAQ(HBM QuantumX) 측정, Pass/Fail 분석 리포트까지 토탈 솔루션.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="press-load-monitoring.html" data-cat="strain" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="press-load-monitoring.html" data-type="P" data-cat="strain" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 스트레인게이지.png" alt="프레스 로드 모니터링 시스템 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
         <div style="display:none; width:96px; height:96px; border-radius:16px; margin-bottom:18px; background:var(--orange-tint); align-items:center; justify-content:center; flex-shrink:0;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 2h10l1 6-6 6-6-6 1-6z"/><path d="M12 14v8M8 22h8"/></svg></div>
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">PRESS LOAD MONITORING · 상태진단</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">프레스 로드 모니터링 시스템 (Tonnage Monitoring System)</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-p">제품·시스템</span> PRESS LOAD MONITORING · 상태진단</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">프레스 로드 모니터링(Tonnage Monitor) 시스템</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">직접식·션트방식 하중측정 비교, 스트레인게이지·압전 센서 선택 기준, 교정 절차, 진동·온도 동시 계측을 통한 베어링·냉각계통 예방진단까지 소개.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
       <h3 id="torque" class="res-cat-heading" data-cat-heading="torque">토크 · 축마력 · 비틀림진동 <a href="category/torque-shaft-power.html" style="font-size:14px; font-weight:600; letter-spacing:0; text-transform:none; margin-left:12px; color:var(--text-dim); text-decoration:none;">카테고리 페이지 →</a></h3>
 
-      <a href="torque-measurement.html" data-cat="torque" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="torque-measurement.html" data-type="G" data-cat="torque" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON TELEMETRY SYSTEM.png" alt="토크 측정 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">TORQUE MEASUREMENT · 5가지 방식</div>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-g">원리·선정 가이드</span> TORQUE MEASUREMENT · 5가지 방식</div>
         <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">토크 측정 방법 5가지 비교 — 토크센서 선정 기준</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">SAW·EMD·광학·토크센서·스트레인게이지 무선까지 5가지 토크 측정 방식 비교, Shaft·Flange형 토크센서 구조·선정 기준.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="torsional-vibration.html" data-cat="torque" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="torsional-vibration.html" data-type="G" data-cat="torque" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON TELEMETRY SYSTEM.png" alt="비틀림 진동 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">SHAFT POWER · TORSIONAL VIBRATION</div>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-g">원리·선정 가이드</span> SHAFT POWER · TORSIONAL VIBRATION</div>
         <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">축마력·비틀림 진동(Torsional Vibration) 측정·분석 가이드</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">텔레메터리 시스템을 이용한 축마력(Shaft Power) 계측과 비틀림 진동 측정·분석을 통합 설명. 3가지 운전 모드, Waterfall/Campbell 분석, API 684 분리여유 판정.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
@@ -411,224 +420,224 @@ body, .container, p, h1, h2, h3, h4, h5, span, div, li, td, th, button, a {
 
       <h3 id="vibration" class="res-cat-heading" data-cat-heading="vibration">소음·진동 측정 <a href="category/noise-vibration-measurement.html" style="font-size:14px; font-weight:600; letter-spacing:0; text-transform:none; margin-left:12px; color:var(--text-dim); text-decoration:none;">카테고리 페이지 →</a></h3>
 
-      <a href="vibration.html" data-cat="vibration" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="vibration.html" data-type="P" data-cat="vibration" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON DAQ.png" alt="휴대용 진동측정기 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">ISO 10816 · VDI 3832 · FFT</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">휴대용 진동측정 시스템 VM 비교 — VM22·VM25·VM31</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-p">제품·시스템</span> ISO 10816 · VDI 3832 · FFT</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">MMF 휴대용 진동측정기 VM22·VM25·VM31 비교</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">MMF VM 25 휴대용 진동측정기. 가속도·속도·변위 3대 파라미터 비교, ISO 10816 기계 상태 Zone 판정 기준, VDI 3832 베어링 진단, FFT 주파수 분석 방법.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="vibration-sensor.html" data-cat="vibration" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="vibration-sensor.html" data-type="G" data-cat="vibration" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 진동측정.png" alt="피에조 가속도센서 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">PIEZOELECTRIC · IEPE(ICP®) · MOUNTING</div>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-g">원리·선정 가이드</span> PIEZOELECTRIC · IEPE(ICP®) · MOUNTING</div>
         <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">진동센서(가속도계) 원리·종류·선정·설치 가이드</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">피에조일렉트릭 원리, 전하출력형·IEPE(ICP®) 신호 방식 차이, 압전형·압저항형·MEMS 등 진동센서 종류, 선정 기준과 측정 방식, 스터드·마그네틱·접착제·프로브 설치 방법별 성능 비교.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="mmf-accelerometer.html" data-cat="vibration" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="mmf-accelerometer.html" data-type="P" data-cat="vibration" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 진동측정.png" alt="MMF 가속도센서 진동센서 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
         <div style="display:none; width:96px; height:96px; border-radius:16px; margin-bottom:18px; background:var(--orange-tint); align-items:center; justify-content:center; flex-shrink:0;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg></div>
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">MMF · 범용·소형·3축·산업용</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">MMF 가속도센서 (진동센서)</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-p">제품·시스템</span> MMF · 범용·소형·3축·산업용</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">MMF 가속도센서(진동센서) 전 제품군 — 모델별 사양 비교</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">독일 MMF 가속도센서 전 제품군 — 범용·소형·고감도·3축·산업용 가속도센서부터 4-20mA 전류루프 트랜스듀서, 포스 트랜스듀서까지. 모델별 사양 비교 및 선정 가이드.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="mmf-signal-conditioner.html" data-cat="vibration" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="mmf-signal-conditioner.html" data-type="P" data-cat="vibration" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 진동측정.png" alt="MMF 차지앰프 신호처리 앰프 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
         <div style="display:none; width:96px; height:96px; border-radius:16px; margin-bottom:18px; background:var(--orange-tint); align-items:center; justify-content:center; flex-shrink:0;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="9" width="18" height="6" rx="1"/><path d="M7 9V6M12 9V4M17 9V7"/></svg></div>
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">MMF · CHARGE·IEPE 앰프</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">진동·차지 앰프 (IEPE/차지 앰프)</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-p">제품·시스템</span> MMF · CHARGE·IEPE 앰프</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">MMF 진동·차지 앰프 (IEPE/차지 신호조절기) 전 제품군</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">독일 MMF 신호처리 앰프 전 제품군 — IEPE 공급 모듈부터 1·3·8채널 차지/IEPE 증폭기, 진동 상시감시 모듈, 필터·적분기 액세서리까지. 모델별 사양 비교.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="mmf-m312b-vibrometra-usb.html" data-cat="vibration" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="mmf-m312b-vibrometra-usb.html" data-type="P" data-cat="vibration" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 진동측정.png" alt="MMF M312B USB 진동 측정 인터페이스 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
         <div style="display:none; width:96px; height:96px; border-radius:16px; margin-bottom:18px; background:var(--orange-tint); align-items:center; justify-content:center; flex-shrink:0;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="9" width="18" height="6" rx="1"/><path d="M7 9V6M12 9V4M17 9V7"/></svg></div>
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">MMF · M312B · VIBROMETRA USB</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">MMF M312B USB 진동 측정 인터페이스</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-p">제품·시스템</span> MMF · M312B · VIBROMETRA USB</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">MMF M312B USB 진동 측정 인터페이스 (VibroMetra, IEPE 2채널)</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">IEPE 2채널·24bit·0.1~40,000 Hz USB 인터페이스. VibroMetra 모듈(FFT·밸런싱·건물/인체 진동·VC)별 용도와 추천 센서 구성, M312B 수량 계산 정리.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="vm100.html" data-cat="vibration" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="vm100.html" data-type="P" data-cat="vibration" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 진동측정.png" alt="MMF VM100 9채널 진동측정 시스템 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">9CH · FFT · THIRD-OCTAVE · 인체진동</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">다채널 진동측정기 — 베어링진단·발란싱·인체진동 측정</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-p">제품·시스템</span> 9CH · FFT · THIRD-OCTAVE · 인체진동</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">MMF VM100 휴대용 다채널 진동측정 시스템 — 베어링진단·발란싱·인체진동</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">9채널 터치스크린 다채널 진동측정기. FFT 주파수 분석, Third-Octave·VC/Nano, 인체진동(ISO 5349/2631), 발란싱(1/2면), 베어링 진단, 런업/코스트다운 분석. 독일 MMF VM100.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="vibration-calibrator.html" data-cat="vibration" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="vibration-calibrator.html" data-type="P" data-cat="vibration" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 진동측정.png" alt="진동 센서 교정기 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
         <div style="display:none; width:96px; height:96px; border-radius:16px; margin-bottom:18px; background:var(--orange-tint); align-items:center; justify-content:center; flex-shrink:0;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg></div>
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">VC20·VC21·VC120 · 현장교정</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">진동 센서 교정기 — 가속도계·속도계 현장 캘리브레이션</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-p">제품·시스템</span> VC20·VC21·VC120 · 현장교정</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">MMF 진동센서 교정기 VC20·VC21·VC120 — 가속도계 현장 캘리브레이션</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">고정주파수 VC20, 다중주파수 VC21, 근접센서 겸용 VC21D, 광대역 주파수응답 VC120까지 독일 MMF 진동 교정기 라인업과 선정 기준.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="rotor-balancing.html" data-cat="vibration" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="rotor-balancing.html" data-type="G" data-cat="vibration" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 진동측정.png" alt="로터 발란싱 측정 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
         <div style="display:none; width:96px; height:96px; border-radius:16px; margin-bottom:18px; background:var(--orange-tint); align-items:center; justify-content:center; flex-shrink:0;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg></div>
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">BALANCING · VM100 · 1PLANE/2PLANE</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">회전기계 로터 발란싱 측정 - VM100</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-g">원리·선정 가이드</span> BALANCING · VM100 · 1PLANE/2PLANE</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">VM100 로터 발란싱 측정 — 현장 불균형 진단 (1면·2면)</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">MMF VM100 내장 발란싱 기능으로 현장에서 로터 불균형을 측정·보정. Static·Couple·Dynamic 불균형 3유형, 극좌표 표시 및 보정값 자동 계산, VM100B-BAL 키트 구성 소개.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="building-vibration-monitoring.html" data-cat="vibration" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="building-vibration-monitoring.html" data-type="P" data-cat="vibration" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 진동측정.png" alt="건축물 빌딩 진동 모니터링 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
         <div style="display:none; width:96px; height:96px; border-radius:16px; margin-bottom:18px; background:var(--orange-tint); align-items:center; justify-content:center; flex-shrink:0;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V9l8-5 8 5v12"/><path d="M9 21v-6h6v6"/><path d="M9 12h.01M15 12h.01M9 8h.01M15 8h.01"/></svg></div>
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">MMF VM40C · DIN 4150-3 · IoT 원격 모니터링</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">건축물(빌딩) 진동 모니터링 시스템</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-p">제품·시스템</span> MMF VM40C · DIN 4150-3 · IoT 원격 모니터링</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">MMF VM40C 건축물 진동 모니터링 시스템 (DIN 4150-3)</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">건물 진동 상시 모니터링이 필요한 이유, DIN 4150-3·BS 7385 등 국제 표준, 독일 MMF VM40C 진동 모니터(3축 가속도계, IoT 원격 감시, SMS 알람) 소개.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="ship-vibration-iso20283.html" data-cat="vibration" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="ship-vibration-iso20283.html" data-type="P" data-cat="vibration" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 진동측정.png" alt="선박 진동 측정 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
         <div style="display:none; width:96px; height:96px; border-radius:16px; margin-bottom:18px; background:var(--orange-tint); align-items:center; justify-content:center; flex-shrink:0;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20a4 4 0 0 0 4-1 4 4 0 0 1 4 1 4 4 0 0 0 4-1 4 4 0 0 1 4 1"/><path d="M4 14l1-6h6l3 6"/><path d="M9 8V4h3l2 4"/></svg></div>
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">ISO 20283-5 · VM31 · 거주성 진동</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">선박 진동 측정 시스템 (ISO 20283-5)</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-p">제품·시스템</span> ISO 20283-5 · VM31 · 거주성 진동</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">VM31 선박 진동 측정 시스템 (ISO 20283-5 거주구역 진동)</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">여객선·상선 거주구역 진동 측정·평가 국제표준 ISO 20283-5(구 ISO 6954). 측정 방법, 균일 조건, 평가 기준, MMF VM31 휴대용 진동측정기와 3축 가속도센서 조합 소개.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="microphone-sound-level-meter.html" data-cat="vibration" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="microphone-sound-level-meter.html" data-type="G" data-cat="vibration" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 마이크로폰.svg" alt="마이크로폰 소음계 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
         <div style="display:none; width:96px; height:96px; border-radius:16px; margin-bottom:18px; background:var(--orange-tint); align-items:center; justify-content:center; flex-shrink:0;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg></div>
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">MICROPHONE · SOUND LEVEL METER · DT9837</div>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-g">원리·선정 가이드</span> MICROPHONE · SOUND LEVEL METER · DT9837</div>
         <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">마이크로폰·소음계 원리·종류·선정 가이드</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">콘덴서형 마이크로폰 원리, 지향성·크기·출력방식에 따른 종류, 소음계 Class 1/2 구분, 선정 기준과 현장 측정 방법·유의사항, DT9837 DAQ 연동까지 정리했습니다.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="vibration-evaluation-standards.html" data-cat="vibration" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="vibration-evaluation-standards.html" data-type="S" data-cat="vibration" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 진동측정.png" alt="진동 평가 기준 규격 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
         <div style="display:none; width:96px; height:96px; border-radius:16px; margin-bottom:18px; background:var(--orange-tint); align-items:center; justify-content:center; flex-shrink:0;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">VC CURVE · ISO 10816/20816 · ISO 2631/5349</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">진동 평가 기준·규격</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-s">규격·기준</span> VC CURVE · ISO 10816/20816 · ISO 2631/5349</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">진동 평가 기준·규격 — ISO 10816/20816·VC 곡선·ISO 2631/5349</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">기계(ISO 10816/20816), 정밀시설(VC 곡선 VC-A~VC-E), 인체(ISO 2631·ISO 5349), 선박(ISO 20283) — 무엇을 평가하느냐에 따라 달라지는 진동 규격을 목적별로 정리하고 선택 가이드를 제공합니다.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
       <h3 id="daq" class="res-cat-heading" data-cat-heading="daq">DAQ · 계측 시스템 <a href="category/daq-telemetry-systems.html" style="font-size:14px; font-weight:600; letter-spacing:0; text-transform:none; margin-left:12px; color:var(--text-dim); text-decoration:none;">카테고리 페이지 →</a></h3>
 
-      <a href="telemetry.html" data-cat="daq" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="telemetry.html" data-type="P" data-cat="daq" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON TELEMETRY SYSTEM.png" alt="텔레메터리 시스템 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">WIRELESS DAQ</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">텔레메터리 시스템 (Telemetry System)</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-p">제품·시스템</span> WIRELESS DAQ</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">회전체 무선 텔레메터리 시스템 — 토크·응력·축마력 측정</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">무선 계측 시스템 구성, 회전체·이동체 계측 적용, 데이터 수집·전송 방식 및 구축 사례.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="daq-system.html" data-cat="daq" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="daq-system.html" data-type="G" data-cat="daq" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON DAQ.png" alt="DAQ 데이터 수집장치 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">DATA ACQUISITION</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">데이터수집장치(DAQ) 종류·선정 방법</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-g">원리·선정 가이드</span> DATA ACQUISITION</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">데이터수집장치(DAQ) 종류·선정 가이드</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">DAQ 3가지 유형(데이터로거·DAQ장치·모듈식) 비교, ADC 분해능 해설, HBM QuantumX·Gantner Q.Series X·GTDL 제품 선택 가이드.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="hbk-mx1615-strain-daq.html" data-cat="daq" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="hbk-mx1615-strain-daq.html" data-type="P" data-cat="daq" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON DAQ.png" alt="HBK MX1615 스트레인게이지 전용 DAQ (16채널) 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">HBK QUANTUMX · MX1615</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">HBK MX1615 스트레인게이지 전용 DAQ (16채널)</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-p">제품·시스템</span> HBK QUANTUMX · MX1615</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">HBK QuantumX MX1615 스트레인게이지 전용 DAQ (16채널)</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">QuantumX MX1615 16채널 브리지 앰프. 쿼터·하프·풀브리지, 120/350Ω 내장 완결저항, 채널당 20 kS/s, 32채널 확장. 데모 장비 실물 사진 포함.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="gtdl.html" data-cat="daq" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="gtdl.html" data-type="P" data-cat="daq" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON DAQ.png" alt="GTDL DAQ 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">GTDL-350 · GTDL-360</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">GTDL DAQ System</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-p">제품·시스템</span> GTDL-350 · GTDL-360</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">GTDL 데이터수집장치(DAQ) 시스템 — 128채널·1000 Hz·모듈형</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">최대 128채널 동기 수집, 채널당 1,000Hz 고속 샘플링, 브리지 회로 내장 모듈형 DAQ. GTDL-350/360 사양 비교, MultiScan·Multiload 소프트웨어 소개.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="dt9837-daq.html" data-cat="daq" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="dt9837-daq.html" data-type="P" data-cat="daq" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON DAQ.png" alt="DT9837 DT9857E 진동 데이터수집장치 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
         <div style="display:none; width:96px; height:96px; border-radius:16px; margin-bottom:18px; background:var(--orange-tint); align-items:center; justify-content:center; flex-shrink:0;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="9" width="4" height="9"/><rect x="10" y="5" width="4" height="13"/><rect x="17" y="12" width="4" height="6"/></svg></div>
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">DT9837 · DT9857E · UP TO 64CH</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">소음·진동 측정 장비 - USB 타입 DAQ (DT9837·DT9857E)</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-p">제품·시스템</span> DT9837 · DT9857E · UP TO 64CH</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">DT9837·DT9857E USB 타입 DAQ — 소음·진동 측정 장비</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">4채널 USB 기본형 DT9837과 8·16채널부터 마스터/슬레이브로 최대 64채널까지 확장되는 DT9857E 비교. IEPE 센서 입력, 타코미터 동기화, QuickDAQ 소프트웨어 소개.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="multicon-controller.html" data-cat="daq" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="multicon-controller.html" data-type="P" data-cat="daq" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON DAQ.png" alt="SIMEX MultiCon 산업용 컨트롤러 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
         <div style="display:none; width:96px; height:96px; border-radius:16px; margin-bottom:18px; background:var(--orange-tint); align-items:center; justify-content:center; flex-shrink:0;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6v6H9z"/><path d="M9 2v2M15 2v2M9 20v2M15 20v2M2 9h2M2 15h2M20 9h2M20 15h2"/></svg></div>
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">SIMEX MULTICON · SCADA</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">산업용 컨트롤러 SIMEX MultiCon</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-p">제품·시스템</span> SIMEX MULTICON · SCADA</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">SIMEX MultiCon 산업용 컨트롤러 — 계측·HMI·SCADA 통합</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">계측기+컨트롤러+HMI+SCADA가 하나로 통합된 SIMEX MultiCon CMC-141 소개. 최대 41개 입출력 모듈·90개 논리채널, 전압·전류·압력·온도·변위·Force 등 다신호 계측.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
       <h3 id="field" class="res-cat-heading" data-cat-heading="field">현장 계측 사례 <a href="category/field-measurement-cases.html" style="font-size:14px; font-weight:600; letter-spacing:0; text-transform:none; margin-left:12px; color:var(--text-dim); text-decoration:none;">카테고리 페이지 →</a></h3>
 
-      <a href="pzt-tube-gauge.html" data-cat="field" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="pzt-tube-gauge.html" data-type="C" data-cat="field" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 현장계측.png" alt="현장 계측 스트레인게이지 부착 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
         <div style="display:none; width:96px; height:96px; border-radius:16px; margin-bottom:18px; background:var(--orange-tint); align-items:center; justify-content:center; flex-shrink:0;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg></div>
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">현장 계측 사례 · FIELD CASE</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">PZT 튜브 스트레인게이지 부착 현장 계측</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-c">측정 사례</span> FIELD CASE</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">PZT 튜브 스트레인게이지 부착 — 고전압 절연 현장 계측 사례</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">외경 6mm 피에조 튜브 스캐너(PiezoDrive TB4006-N)에 초소형 게이지 4장 부착 + ±260V 고전압 절연 설계 + 51μm 미세 변위 측정 성공 사례. 스트레인게이지 부착·측정 출장 지원 서비스 안내.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="windturbine-stress.html" data-cat="field" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="windturbine-stress.html" data-type="C" data-cat="field" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 현장계측.png" alt="풍력터빈 스트레인게이지 풀브릿지 응력 측정 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
         <div style="display:none; width:96px; height:96px; border-radius:16px; margin-bottom:18px; background:var(--orange-tint); align-items:center; justify-content:center; flex-shrink:0;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 9V2M12 22v-7M9 12H2M22 12h-7M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4l1.4-1.4M17 7l1.4-1.4"/></svg></div>
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">현장 계측 사례 · FULL BRIDGE</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">풀브릿지 구성 응력 측정 — 풍력터빈 시험 모형</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-c">측정 사례</span> FULL BRIDGE</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">풍력터빈 시험 모형 풀브릿지 응력 측정 시스템 제작·납품 사례</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">풍력터빈 시험 모형에 스트레인게이지 부착·풀브릿지 구성·이동식 스트레인 측정 시스템 제작·납품 일괄 지원 사례. 제품 센서화·응력 측정·측정 지원 서비스.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="field-service.html" data-cat="field" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="field-service.html" data-type="C" data-cat="field" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 현장계측.png" alt="현장 계측 용역 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
         <div style="display:none; width:96px; height:96px; border-radius:16px; margin-bottom:18px; background:var(--orange-tint); align-items:center; justify-content:center; flex-shrink:0;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 9V2M12 22v-7M9 12H2M22 12h-7M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4l1.4-1.4M17 7l1.4-1.4"/></svg></div>
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">FIELD SERVICE · HIGH-TEMP</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">현장 계측 용역 — 고온 환경 스트레인게이지 측정</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-c">측정 사례</span> FIELD SERVICE · HIGH-TEMP</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">고온 환경 스트레인게이지 부착·측정 — 현장 계측 용역</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">발전소·플랜트 등 고온 설비 현장 응력 측정. 내열 접착제·특수 케이블·온도 보상 등 고온용 스트레인게이지 시공 노하우와 시험 설계부터 분석 보고서까지 원스톱 현장 계측 용역 소개.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="battery-case-strain.html" data-cat="field" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="battery-case-strain.html" data-type="C" data-cat="field" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 스트레인게이지.png" alt="배터리 케이스 스트레인게이지 부착 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
         <div style="display:none; width:96px; height:96px; border-radius:16px; margin-bottom:18px; background:var(--orange-tint); align-items:center; justify-content:center; flex-shrink:0;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="7" width="12" height="14" rx="1"/><path d="M9 7V4h6v3"/><path d="M9 12h6M9 16h6"/></svg></div>
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">현장 계측 사례 · EV BATTERY</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">차량용 배터리 케이스 스트레인게이지 부착 — 충전 팽창 응력 측정</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-c">측정 사례</span> EV BATTERY</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">차량용 배터리 케이스 스트레인게이지 부착 — 충전 팽창 응력 측정 사례</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">배터리 셀·케이스에 스트레인게이지를 부착해 충전 시 발생하는 팽창 변형을 측정한 현장 계측 사례. DAQ 시스템 연동 신호 확인부터 데이터 취득까지 지원.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="laptop-pcb-strain.html" data-cat="field" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="laptop-pcb-strain.html" data-type="C" data-cat="field" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON  PCB STRAIN.png" alt="노트북 PCB 스트레인 측정 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
         <div style="display:none; width:96px; height:96px; border-radius:16px; margin-bottom:18px; background:var(--orange-tint); align-items:center; justify-content:center; flex-shrink:0;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="1"/><path d="M2 20h20"/></svg></div>
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">현장 계측 사례 · 노트북 PCB · 3축 로제트</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">현장 측정 사례 - 노트북 PCB 스트레인 측정 (스크류 체결·힌지·DROP)</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-c">측정 사례</span> 노트북 PCB · 3축 로제트</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">노트북 PCB 스트레인 측정 사례 (스크류 체결·힌지·DROP)</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">노트북 메인보드 PCB에 3축 로제트 스트레인게이지를 부착하고, 스크류 체결·체결 후 유지·힌지 굽힘·DROP 조건에서 스트레인(변형률)을 측정한 현장 사례.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="car-undercover-strain.html" data-cat="field" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="car-undercover-strain.html" data-type="C" data-cat="field" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 현장계측.png" alt="자동차 언더커버 스트레인게이지 부착 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
         <div style="display:none; width:96px; height:96px; border-radius:16px; margin-bottom:18px; background:var(--orange-tint); align-items:center; justify-content:center; flex-shrink:0;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="9" rx="1"/><path d="M6 11V8a6 6 0 0 1 12 0v3"/></svg></div>
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">현장 계측 사례 · 3축 로젯 · 3D 스캐닝</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">스트레인게이지 부착·측정 지원 - 자동차 언더커버 변형 측정</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-c">측정 사례</span> 3축 로젯 · 3D 스캐닝</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">자동차 언더커버 변형 측정 사례 — 3축 로제트·3D 스캐닝</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">자동차 언더커버에 3축 로젯 스트레인게이지를 부착해 단계별 하중 시험 중 변형을 측정하고, 3D 스캐너(트래커)로 처짐 변위를 동시 비교. 사출 재질·두께별 스트레인 비교 시험 포함.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="wheelchair-crash-test.html" data-cat="field" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
+      <a href="wheelchair-crash-test.html" data-type="C" data-cat="field" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in">
         <img src="../assets/images/LINE ICON 현장계측.png" alt="휠체어 충돌시험 스트레인게이지 계측 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
         <div style="display:none; width:96px; height:96px; border-radius:16px; margin-bottom:18px; background:var(--orange-tint); align-items:center; justify-content:center; flex-shrink:0;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 9V2M12 22v-7M9 12H2M22 12h-7M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4l1.4-1.4M17 7l1.4-1.4"/></svg></div>
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">현장 계측 사례 · HBM QUANTUMX · 동적 충돌시험</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">스트레인게이지 측정 사례 — 휠체어 동적 충돌시험 고속 샘플링 계측</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-c">측정 사례</span> HBM QUANTUMX · 동적 충돌시험</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">휠체어 동적 충돌시험 고속 샘플링 계측 사례</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">수동·전동 휠체어 프레임에 다중 포인트 스트레인게이지를 부착하고 HBM QuantumX DAQ로 32채널 이상 동시 계측, 공인시험기관의 동적 충돌(슬레드) 시험에서 19.2kHz 고속 샘플링으로 프레임 변형률을 실시간 측정한 현장 계측 사례.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
@@ -718,12 +727,26 @@ if (resInitialHash && Array.from(resHeadings).some(h => h.dataset.catHeading ===
     const q=input.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
     let shown=0;
     cards.forEach((c,i)=>{ const ok=q.every(w=>idx[i].includes(w)); c.classList.toggle('res-hide',!ok); if(ok){shown++; c.classList.add('visible');} });
-    heads.forEach(h=>{ const cat=h.dataset.catHeading; const any=cards.some(c=>c.dataset.cat===cat && !c.classList.contains('res-hide')); h.style.display=any?'':'none'; });
+    heads.forEach(h=>{ const cat=h.dataset.catHeading; const any=cards.some(c=>c.dataset.cat===cat && !c.classList.contains('res-hide') && !c.classList.contains('res-hide-type')); h.style.display=any?'':'none'; });
     if(q.length){ msg.style.display='block'; msg.textContent= shown? ('검색 결과 '+shown+'건') : '일치하는 기술자료가 없습니다. 다른 검색어로 시도하거나 문의 페이지로 연락해 주세요.'; }
     else { msg.style.display='none'; }
   };
   input.addEventListener('input',run);
   const qs=new URLSearchParams(location.search).get('q'); if(qs){ input.value=qs; run(); }
+})();
+
+
+// 자료 유형 필터
+(function(){
+  const btns=document.querySelectorAll('.res-type-btn'); if(!btns.length) return;
+  const cards=Array.from(document.querySelectorAll('.res-card'));
+  const heads=Array.from(document.querySelectorAll('.res-cat-heading'));
+  btns.forEach(b=>b.addEventListener('click',()=>{
+    btns.forEach(x=>x.classList.remove('active')); b.classList.add('active');
+    const t=b.dataset.type;
+    cards.forEach(c=>c.classList.toggle('res-hide-type', t!=='all' && c.dataset.type!==t));
+    heads.forEach(h=>{const cat=h.dataset.catHeading; const any=cards.some(c=>c.dataset.cat===cat && !c.classList.contains('res-hide') && !c.classList.contains('res-hide-type')); h.style.display=any?'':'none';});
+  }));
 })();
 
 // Fade-in

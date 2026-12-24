@@ -31,6 +31,14 @@ body, .container, p, h1, h2, h3, h4, h5, span, div, li, td, th, button, a {
 .res-cat-heading:first-of-type { margin-top:0; }
 .res-card.res-hide { display:none !important; }
 @media (max-width: 700px) { .res-filter-bar { gap:9px; } .res-filter-btn { font-size:13px; padding:9px 16px; } .res-cat-heading { font-size:17px; } }
+
+.res-type{display:inline-block;padding:2px 8px;margin-right:6px;border-radius:999px;font-size:10px;font-weight:700;color:#fff;letter-spacing:0;vertical-align:1px;}
+.res-type.t-p{background:#1B2230;}.res-type.t-g{background:#2E6B4F;}.res-type.t-c{background:#B5541C;}.res-type.t-d{background:#4B5FA8;}.res-type.t-s{background:#6B4E9B;}
+.res-card.res-hide-type{display:none !important;}
+.res-type-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:-24px 0 36px;}
+.res-type-bar .lbl{font-size:13px;font-weight:700;color:var(--text-mute);margin-right:4px;}
+.res-type-btn{font-family:'Pretendard',sans-serif;font-size:13px;font-weight:600;padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:var(--white);color:var(--text-dim);cursor:pointer;}
+.res-type-btn.active{background:var(--accent);border-color:var(--accent);color:#fff;}
 </style>
 </style>
 <script type="application/ld+json">
@@ -184,34 +192,34 @@ body, .container, p, h1, h2, h3, h4, h5, span, div, li, td, th, button, a {
 <section style="padding-bottom:60px;">
   <div class="container">
     <div style="display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:24px;">
-<a href="/resources/tachometer-sensor.html" data-cat="sensor" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
+<a href="/resources/tachometer-sensor.html" data-type="P" data-cat="sensor" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
         <img src="/assets/images/LINE ICON  RPM센서.png" alt="비접촉식 RPM 측정센서 타코미터 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
         <div style="display:none; width:96px; height:96px; border-radius:16px; margin-bottom:18px; background:var(--orange-tint); align-items:center; justify-content:center; flex-shrink:0;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></div>
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">옵티컬·레이저·적외선·유도형</div>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-p">제품·시스템</span> 옵티컬·레이저·적외선·유도형</div>
         <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">비접촉식 RPM 측정센서 (타코미터)</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">회전체에 접촉하지 않고 회전속도를 측정하는 타코미터용 센서 전 방식 — LED·레이저·방수형·유도형·적외선·고온형까지 방식별 사양 비교.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
-<a href="/resources/ir-temperature-sensor.html" data-cat="sensor" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
+<a href="/resources/ir-temperature-sensor.html" data-type="P" data-cat="sensor" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
         <img src="/assets/images/LINE ICON 온도측정.png" alt="비접촉식 적외선 온도센서 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
         <div style="display:none; width:96px; height:96px; border-radius:16px; margin-bottom:18px; background:var(--orange-tint); border:1px solid var(--orange-line); align-items:center; justify-content:center; flex-shrink:0;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z"/><line x1="9" y1="9" x2="12" y2="9"/></svg></div>
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">RS485·아날로그·USB · 온도</div>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-p">제품·시스템</span> RS485·아날로그·USB · 온도</div>
         <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">비접촉식 적외선(IR) 온도센서</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">비접촉식 IR 온도센서 방식별 소개 — RS485·아날로그(0-10V, 4-20mA) 출력형과 USB 인터페이스형 사양 비교, 디지털 인디게이터 연동 사례.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
-<a href="/resources/pressure-sensor.html" data-cat="sensor" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
+<a href="/resources/pressure-sensor.html" data-type="P" data-cat="sensor" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
         <img src="/assets/images/LINE ICON 압력측정.png" alt="BD센서 압력센서 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">BD SENSORS · 압력·수위</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">BD SENSORS 압력센서</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-p">제품·시스템</span> BD SENSORS · 압력·수위</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">BD SENSORS 압력센서 — 압력 트랜스미터·차압 트랜스미터·디지털 압력계</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">독일 BD SENSORS 압력센서 전 라인업 — 압력 트랜스미터, 차압 트랜스미터, 디지털 압력계 3대 제품군에 수위레벨·압력스위치까지. 모델별 사양 비교 및 적용 사례.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
-<a href="/resources/mmf-accelerometer.html" data-cat="sensor" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
+<a href="/resources/mmf-accelerometer.html" data-type="P" data-cat="sensor" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
         <img src="/assets/images/LINE ICON 진동측정.png" alt="MMF 가속도센서 진동센서 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
         <div style="display:none; width:96px; height:96px; border-radius:16px; margin-bottom:18px; background:var(--orange-tint); align-items:center; justify-content:center; flex-shrink:0;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg></div>
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">MMF · 범용·소형·3축·산업용</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">MMF 가속도센서 (진동센서)</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-p">제품·시스템</span> MMF · 범용·소형·3축·산업용</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">MMF 가속도센서(진동센서) 전 제품군 — 모델별 사양 비교</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">독일 MMF 가속도센서 전 제품군 — 범용·소형·고감도·3축·산업용 가속도센서부터 4-20mA 전류루프 트랜스듀서, 포스 트랜스듀서까지. 모델별 사양 비교 및 선정 가이드.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>

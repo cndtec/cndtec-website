@@ -31,6 +31,14 @@ body, .container, p, h1, h2, h3, h4, h5, span, div, li, td, th, button, a {
 .res-cat-heading:first-of-type { margin-top:0; }
 .res-card.res-hide { display:none !important; }
 @media (max-width: 700px) { .res-filter-bar { gap:9px; } .res-filter-btn { font-size:13px; padding:9px 16px; } .res-cat-heading { font-size:17px; } }
+
+.res-type{display:inline-block;padding:2px 8px;margin-right:6px;border-radius:999px;font-size:10px;font-weight:700;color:#fff;letter-spacing:0;vertical-align:1px;}
+.res-type.t-p{background:#1B2230;}.res-type.t-g{background:#2E6B4F;}.res-type.t-c{background:#B5541C;}.res-type.t-d{background:#4B5FA8;}.res-type.t-s{background:#6B4E9B;}
+.res-card.res-hide-type{display:none !important;}
+.res-type-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:-24px 0 36px;}
+.res-type-bar .lbl{font-size:13px;font-weight:700;color:var(--text-mute);margin-right:4px;}
+.res-type-btn{font-family:'Pretendard',sans-serif;font-size:13px;font-weight:600;padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:var(--white);color:var(--text-dim);cursor:pointer;}
+.res-type-btn.active{background:var(--accent);border-color:var(--accent);color:#fff;}
 </style>
 </style>
 <script type="application/ld+json">
@@ -196,48 +204,48 @@ body, .container, p, h1, h2, h3, h4, h5, span, div, li, td, th, button, a {
 <section style="padding-bottom:60px;">
   <div class="container">
     <div style="display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:24px;">
-<a href="/resources/telemetry.html" data-cat="daq" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
+<a href="/resources/telemetry.html" data-type="P" data-cat="daq" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
         <img src="/assets/images/LINE ICON TELEMETRY SYSTEM.png" alt="텔레메터리 시스템 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">WIRELESS DAQ</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">텔레메터리 시스템 (Telemetry System)</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-p">제품·시스템</span> WIRELESS DAQ</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">회전체 무선 텔레메터리 시스템 — 토크·응력·축마력 측정</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">무선 계측 시스템 구성, 회전체·이동체 계측 적용, 데이터 수집·전송 방식 및 구축 사례.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
-<a href="/resources/daq-system.html" data-cat="daq" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
+<a href="/resources/daq-system.html" data-type="G" data-cat="daq" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
         <img src="/assets/images/LINE ICON DAQ.png" alt="DAQ 데이터 수집장치 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">DATA ACQUISITION</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">데이터수집장치(DAQ) 종류·선정 방법</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-g">원리·선정 가이드</span> DATA ACQUISITION</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">데이터수집장치(DAQ) 종류·선정 가이드</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">DAQ 3가지 유형(데이터로거·DAQ장치·모듈식) 비교, ADC 분해능 해설, HBM QuantumX·Gantner Q.Series X·GTDL 제품 선택 가이드.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
 
-      <a href="/resources/hbk-mx1615-strain-daq.html" data-cat="daq" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
+      <a href="/resources/hbk-mx1615-strain-daq.html" data-type="P" data-cat="daq" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
         <img src="/assets/images/LINE ICON DAQ.png" alt="HBK MX1615 스트레인게이지 전용 DAQ (16채널) 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">HBK QUANTUMX · MX1615</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">HBK MX1615 스트레인게이지 전용 DAQ (16채널)</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-p">제품·시스템</span> HBK QUANTUMX · MX1615</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">HBK QuantumX MX1615 스트레인게이지 전용 DAQ (16채널)</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">QuantumX MX1615 16채널 브리지 앰프. 쿼터·하프·풀브리지, 120/350Ω 내장 완결저항, 채널당 20 kS/s, 32채널 확장. 데모 장비 실물 사진 포함.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
-<a href="/resources/gtdl.html" data-cat="daq" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
+<a href="/resources/gtdl.html" data-type="P" data-cat="daq" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
         <img src="/assets/images/LINE ICON DAQ.png" alt="GTDL DAQ 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">GTDL-350 · GTDL-360</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">GTDL DAQ System</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-p">제품·시스템</span> GTDL-350 · GTDL-360</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">GTDL 데이터수집장치(DAQ) 시스템 — 128채널·1000 Hz·모듈형</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">최대 128채널 동기 수집, 채널당 1,000Hz 고속 샘플링, 브리지 회로 내장 모듈형 DAQ. GTDL-350/360 사양 비교, MultiScan·Multiload 소프트웨어 소개.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
-<a href="/resources/dt9837-daq.html" data-cat="daq" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
+<a href="/resources/dt9837-daq.html" data-type="P" data-cat="daq" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
         <img src="/assets/images/LINE ICON DAQ.png" alt="DT9837 DT9857E 진동 데이터수집장치 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
         <div style="display:none; width:96px; height:96px; border-radius:16px; margin-bottom:18px; background:var(--orange-tint); align-items:center; justify-content:center; flex-shrink:0;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="9" width="4" height="9"/><rect x="10" y="5" width="4" height="13"/><rect x="17" y="12" width="4" height="6"/></svg></div>
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">DT9837 · DT9857E · UP TO 64CH</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">소음·진동 측정 장비 - USB 타입 DAQ (DT9837·DT9857E)</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-p">제품·시스템</span> DT9837 · DT9857E · UP TO 64CH</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">DT9837·DT9857E USB 타입 DAQ — 소음·진동 측정 장비</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">4채널 USB 기본형 DT9837과 8·16채널부터 마스터/슬레이브로 최대 64채널까지 확장되는 DT9857E 비교. IEPE 센서 입력, 타코미터 동기화, QuickDAQ 소프트웨어 소개.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
-<a href="/resources/multicon-controller.html" data-cat="daq" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
+<a href="/resources/multicon-controller.html" data-type="P" data-cat="daq" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
         <img src="/assets/images/LINE ICON DAQ.png" alt="SIMEX MultiCon 산업용 컨트롤러 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
         <div style="display:none; width:96px; height:96px; border-radius:16px; margin-bottom:18px; background:var(--orange-tint); align-items:center; justify-content:center; flex-shrink:0;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6v6H9z"/><path d="M9 2v2M15 2v2M9 20v2M15 20v2M2 9h2M2 15h2M20 9h2M20 15h2"/></svg></div>
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">SIMEX MULTICON · SCADA</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">산업용 컨트롤러 SIMEX MultiCon</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-p">제품·시스템</span> SIMEX MULTICON · SCADA</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">SIMEX MultiCon 산업용 컨트롤러 — 계측·HMI·SCADA 통합</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">계측기+컨트롤러+HMI+SCADA가 하나로 통합된 SIMEX MultiCon CMC-141 소개. 최대 41개 입출력 모듈·90개 논리채널, 전압·전류·압력·온도·변위·Force 등 다신호 계측.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>

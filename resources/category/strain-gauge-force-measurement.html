@@ -31,6 +31,14 @@ body, .container, p, h1, h2, h3, h4, h5, span, div, li, td, th, button, a {
 .res-cat-heading:first-of-type { margin-top:0; }
 .res-card.res-hide { display:none !important; }
 @media (max-width: 700px) { .res-filter-bar { gap:9px; } .res-filter-btn { font-size:13px; padding:9px 16px; } .res-cat-heading { font-size:17px; } }
+
+.res-type{display:inline-block;padding:2px 8px;margin-right:6px;border-radius:999px;font-size:10px;font-weight:700;color:#fff;letter-spacing:0;vertical-align:1px;}
+.res-type.t-p{background:#1B2230;}.res-type.t-g{background:#2E6B4F;}.res-type.t-c{background:#B5541C;}.res-type.t-d{background:#4B5FA8;}.res-type.t-s{background:#6B4E9B;}
+.res-card.res-hide-type{display:none !important;}
+.res-type-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:-24px 0 36px;}
+.res-type-bar .lbl{font-size:13px;font-weight:700;color:var(--text-mute);margin-right:4px;}
+.res-type-btn{font-family:'Pretendard',sans-serif;font-size:13px;font-weight:600;padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:var(--white);color:var(--text-dim);cursor:pointer;}
+.res-type-btn.active{background:var(--accent);border-color:var(--accent);color:#fff;}
 </style>
 </style>
 <script type="application/ld+json">
@@ -214,67 +222,67 @@ body, .container, p, h1, h2, h3, h4, h5, span, div, li, td, th, button, a {
 <section style="padding-bottom:60px;">
   <div class="container">
     <div style="display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:24px;">
-<a href="/resources/strain-gauge.html" data-cat="strain" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
+<a href="/resources/strain-gauge.html" data-type="G" data-cat="strain" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
         <img src="/assets/images/LINE ICON 스트레인게이지.png" alt="스트레인게이지 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">HBM · TML</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">스트레인게이지 (Strain Gauge)</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-g">원리·선정 가이드</span> HBM · TML</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">스트레인게이지 원리·종류·선정 가이드</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">스트레인게이지 원리, 선정, 부착, 결선 방법, 브릿지 회로 구성, HBM, TML 제품 가이드.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
-<a href="/resources/strain-gauge-bonding.html" data-cat="strain" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
+<a href="/resources/strain-gauge-bonding.html" data-type="G" data-cat="strain" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
         <img src="/assets/images/LINE ICON 스트레인게이지.png" alt="스트레인게이지 부착 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">STEP-BY-STEP GUIDE</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">스트레인게이지 부착 방법 (Strain Gauge Installation)</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-g">원리·선정 가이드</span> STEP-BY-STEP GUIDE</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">스트레인게이지 부착법 — 10단계 설치 가이드</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">스트레인게이지 부착·설치 방법 — 표면 연마, 세척, 위치 마킹, 접착제 도포, 압착, 보호 처리까지 그림으로 보는 10단계 스트레인게이지 부착 가이드.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
-<a href="/resources/high-temperature-strain-gauge.html" data-cat="strain" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
+<a href="/resources/high-temperature-strain-gauge.html" data-type="P" data-cat="strain" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
         <img src="/assets/images/LINE ICON 스트레인게이지.png" alt="고온용 스트레인게이지 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">HIGH TEMPERATURE · TML · HBK</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">고온용 스트레인게이지 (High-Temperature Strain Gauge)</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-p">제품·시스템</span> HIGH TEMPERATURE · TML · HBK</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">고온용 스트레인게이지 — HBK·TML 제품 비교</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">TML QF·ZF·EF·HZF와 HBK Y·C 시리즈·LS31 고온용 스트레인게이지의 사용온도, 온도보상, 접착제 조합 비교와 온도대별 선정 기준.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
-<a href="/resources/high-temperature-strain-gauge-bonding.html" data-cat="strain" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
+<a href="/resources/high-temperature-strain-gauge-bonding.html" data-type="G" data-cat="strain" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
         <img src="/assets/images/LINE ICON 스트레인게이지.png" alt="고온용 스트레인게이지 부착법 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">INSTALLATION · POST-CURE</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">고온용 스트레인게이지 부착법 (High-Temperature Installation)</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-g">원리·선정 가이드</span> INSTALLATION · POST-CURE</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">고온용 스트레인게이지 부착법 — 접착제·경화·유의사항</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">고온 접착제(NP-50B·C-1·X280·EP 계열) 경화·후경화, 고온 결선·코팅, 열 안정화까지 고온용 스트레인게이지 부착 12단계와 유의사항.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
-<a href="/resources/weldable-strain-gauge.html" data-cat="strain" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
+<a href="/resources/weldable-strain-gauge.html" data-type="P" data-cat="strain" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
         <img src="/assets/images/LINE ICON 스트레인게이지.png" alt="용접형 스트레인게이지 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">WELDABLE · SPOT WELDING · ~800℃</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">용접형 스트레인게이지 (Weldable Strain Gauge)</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-p">제품·시스템</span> WELDABLE · SPOT WELDING · ~800℃</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">용접형 스트레인게이지 — 종류·부착법·측정법</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">TML AWM·AWH·AWHU·AWMD·AW-6, HBK LS31 등 용접형 스트레인게이지의 종류, 스폿용접 부착 절차, 브리지 구성별 측정 방법.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
-<a href="/resources/bolt-tension.html" data-cat="strain" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
+<a href="/resources/bolt-tension.html" data-type="P" data-cat="strain" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
         <img src="/assets/images/LINE ICON 커스텀센서.png" alt="축력 볼트 센서 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">FULL-BRIDGE · INSERT · LOAD WASHER</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">축력 측정 볼트 센서 제작</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-p">제품·시스템</span> FULL-BRIDGE · INSERT · LOAD WASHER</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">축력 측정 볼트 센서 제작 — 스트레인게이지 볼트 센서</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">축력 측정, 하중 모니터링용 볼트 센서 제작 소개</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
-<a href="/resources/custom-sensor.html" data-cat="strain" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
+<a href="/resources/custom-sensor.html" data-type="P" data-cat="strain" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
         <img src="/assets/images/LINE ICON 커스텀센서.png" alt="커스텀 센서 제작 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">CUSTOM MADE</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">커스텀 센서 제작</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-p">제품·시스템</span> CUSTOM MADE</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">스트레인게이지 기반 커스텀 센서 제작 (볼트 축력·토크·로드셀)</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">풀브릿지 스트레인게이지 기반 볼트 축력 센서, 토크 측정 센서, 로드셀 맞춤 설계·제작·교정까지 일괄 제공. 1개 소량부터 양산까지 25년 이상 경력 엔지니어가 대응.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
-<a href="/resources/pcb-stress.html" data-cat="strain" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
+<a href="/resources/pcb-stress.html" data-type="G" data-cat="strain" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
         <img src="/assets/images/LINE ICON  PCB STRAIN.png" alt="PCB 응력 측정 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">IPC/JEDEC-9704A</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">PCB 스트레인·응력 측정 (IPC/JEDEC-9704A)</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-g">원리·선정 가이드</span> IPC/JEDEC-9704A</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">PCB 스트레인·응력 측정 가이드 (IPC/JEDEC-9704A)</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">IPC/JEDEC-9704A 기반 BGA 솔더 조인트·MLCC 파손 방지. HBK RF91 3축 로젯 게이지 부착부터 DAQ(HBM QuantumX) 측정, Pass/Fail 분석 리포트까지 토탈 솔루션.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
-<a href="/resources/press-load-monitoring.html" data-cat="strain" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
+<a href="/resources/press-load-monitoring.html" data-type="P" data-cat="strain" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
         <img src="/assets/images/LINE ICON 스트레인게이지.png" alt="프레스 로드 모니터링 시스템 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
         <div style="display:none; width:96px; height:96px; border-radius:16px; margin-bottom:18px; background:var(--orange-tint); align-items:center; justify-content:center; flex-shrink:0;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 2h10l1 6-6 6-6-6 1-6z"/><path d="M12 14v8M8 22h8"/></svg></div>
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">PRESS LOAD MONITORING · 상태진단</div>
-        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">프레스 로드 모니터링 시스템 (Tonnage Monitoring System)</h2>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-p">제품·시스템</span> PRESS LOAD MONITORING · 상태진단</div>
+        <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">프레스 로드 모니터링(Tonnage Monitor) 시스템</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">직접식·션트방식 하중측정 비교, 스트레인게이지·압전 센서 선택 기준, 교정 절차, 진동·온도 동시 계측을 통한 베어링·냉각계통 예방진단까지 소개.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>

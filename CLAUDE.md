@@ -603,3 +603,8 @@ SEO 적용사항:
 - 신규 `resources/mmf-m312b-vibrometra-usb.html`. 사양·VibroMetra 라이선스 옵션 출처: MMF 공개 제품 페이지(mmf.de/en/product/m312b). 데이터시트 PDF는 미사용. 제품 사진은 다운로드 불가로 미포함.
 - 등록: resources/index.html, category/noise-vibration-measurement.html(ItemList 12), sitemap, rss, llms.txt. FAQ 6개.
 - M312B 페이지 재작성: 사용자 제공 공식 PDF 5종(M312B/VM-REC/VM-OCT/KS48C 데이터시트, MMF 2026/27 단축 카탈로그) 기준. 모듈별 추천 구성·센서 비교·M312B 수량 표 추가, FAQ 9개. mmf-accelerometer.html KS48C 하한 주파수를 데이터시트 값 0.07 Hz로 정정.
+
+## 2026-12-25 기술자료 목록 개편 (로컬, 미푸시)
+- resources/index.html + category 허브 7개: 카드 제목에 제품종류/브랜드 명시, 카드 상단에 자료 유형 배지(제품·시스템/원리·선정 가이드/측정 사례/샘플 데이터/규격·기준) 추가, index에 자료 유형 필터 추가. data-type 속성 사용.
+- index 센서 그룹의 MMF 가속도센서 중복 카드 제거(소음·진동 그룹에 유지).
+- vm100.html, rotor-balancing.html, gtdl.html title/og/headline/H1 제품종류 명시.

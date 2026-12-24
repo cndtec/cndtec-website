@@ -31,6 +31,14 @@ body, .container, p, h1, h2, h3, h4, h5, span, div, li, td, th, button, a {
 .res-cat-heading:first-of-type { margin-top:0; }
 .res-card.res-hide { display:none !important; }
 @media (max-width: 700px) { .res-filter-bar { gap:9px; } .res-filter-btn { font-size:13px; padding:9px 16px; } .res-cat-heading { font-size:17px; } }
+
+.res-type{display:inline-block;padding:2px 8px;margin-right:6px;border-radius:999px;font-size:10px;font-weight:700;color:#fff;letter-spacing:0;vertical-align:1px;}
+.res-type.t-p{background:#1B2230;}.res-type.t-g{background:#2E6B4F;}.res-type.t-c{background:#B5541C;}.res-type.t-d{background:#4B5FA8;}.res-type.t-s{background:#6B4E9B;}
+.res-card.res-hide-type{display:none !important;}
+.res-type-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:-24px 0 36px;}
+.res-type-bar .lbl{font-size:13px;font-weight:700;color:var(--text-mute);margin-right:4px;}
+.res-type-btn{font-family:'Pretendard',sans-serif;font-size:13px;font-weight:600;padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:var(--white);color:var(--text-dim);cursor:pointer;}
+.res-type-btn.active{background:var(--accent);border-color:var(--accent);color:#fff;}
 </style>
 </style>
 <script type="application/ld+json">
@@ -172,16 +180,16 @@ body, .container, p, h1, h2, h3, h4, h5, span, div, li, td, th, button, a {
 <section style="padding-bottom:60px;">
   <div class="container">
     <div style="display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:24px;">
-<a href="/resources/torque-measurement.html" data-cat="torque" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
+<a href="/resources/torque-measurement.html" data-type="G" data-cat="torque" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
         <img src="/assets/images/LINE ICON TELEMETRY SYSTEM.png" alt="토크 측정 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">TORQUE MEASUREMENT · 5가지 방식</div>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-g">원리·선정 가이드</span> TORQUE MEASUREMENT · 5가지 방식</div>
         <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">토크 측정 방법 5가지 비교 — 토크센서 선정 기준</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">SAW·EMD·광학·토크센서·스트레인게이지 무선까지 5가지 토크 측정 방식 비교, Shaft·Flange형 토크센서 구조·선정 기준.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
       </a>
-<a href="/resources/torsional-vibration.html" data-cat="torque" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
+<a href="/resources/torsional-vibration.html" data-type="G" data-cat="torque" style="text-decoration:none; display:block; padding:36px; background:var(--white); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow-sm); transition:all 0.3s;" class="res-card fade-in visible">
         <img src="/assets/images/LINE ICON TELEMETRY SYSTEM.png" alt="비틀림 진동 아이콘" style="width:96px; height:96px; border-radius:16px; margin-bottom:18px; display:block;">
-        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;">SHAFT POWER · TORSIONAL VIBRATION</div>
+        <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px;"><span class="res-type t-g">원리·선정 가이드</span> SHAFT POWER · TORSIONAL VIBRATION</div>
         <h2 style="font-size:22px; font-weight:700; color:var(--charcoal); margin-bottom:10px;">축마력·비틀림 진동(Torsional Vibration) 측정·분석 가이드</h2>
         <p style="font-size:14px; color:var(--text-dim); line-height:1.75; margin-bottom:20px;">텔레메터리 시스템을 이용한 축마력(Shaft Power) 계측과 비틀림 진동 측정·분석을 통합 설명. 3가지 운전 모드, Waterfall/Campbell 분석, API 684 분리여유 판정.</p>
         <span style="font-size:13px; color:var(--accent-deep); font-weight:600;">자세히 보기 →</span>
