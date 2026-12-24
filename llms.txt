@@ -19,6 +19,7 @@
 - [PCB 스트레인 측정 (IPC/JEDEC-9704A)](https://www.cndtec.co.kr/resources/pcb-stress.html)
 - [스트레인게이지](https://www.cndtec.co.kr/resources/strain-gauge.html)
 - [DAQ 데이터수집장치](https://www.cndtec.co.kr/resources/daq-system.html)
+- [HBK MX1615 스트레인게이지 전용 DAQ](https://www.cndtec.co.kr/resources/hbk-mx1615-strain-daq.html)
 - [텔레메트리 시스템](https://www.cndtec.co.kr/resources/telemetry.html)
 - [축력 볼트 센서 제작](https://www.cndtec.co.kr/resources/bolt-tension.html)
 

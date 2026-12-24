@@ -593,3 +593,8 @@ SEO 적용사항:
 ## 2026-12-24 기술자료 디자인 통일 (로컬 적용, 미푸시)
 - `css/resource-unify.css?v=1` 신규: resources/*.html(55) + resources/category/*.html(7) `</head>` 직전에 로드. 홈 톤(eyebrow, 섹션 제목, 7px 카드, 홈식 FAQ +/−, 회색 CTA 박스)으로 페이지별 접두어(rs-/sg-/pcb-/pr-) 스타일을 속성 선택자로 덮어씀.
 - 새 기술자료 페이지 템플릿에는 이 링크를 포함할 것.
+
+## 2026-12-24 HBK MX1615 스트레인 전용 DAQ 페이지 (로컬, 미푸시)
+- 신규 `resources/hbk-mx1615-strain-daq.html` (사진 10장 `assets/images/mx1615/`). 사양 출처: HBK 공개 MX1615B 제품 페이지(데이터시트 PDF는 robots 차단으로 미사용).
+- 고객 정보 보호: 제3사 라벨·명판·기판 문구는 블러, 노트북 바탕화면 사진은 우측 크롭. 캡션에 고객명·결과값 없음.
+- 등록: index, daq-telemetry-systems 허브(ItemList 6), sitemap, rss, llms.txt.
