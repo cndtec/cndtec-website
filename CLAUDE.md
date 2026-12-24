@@ -612,3 +612,7 @@ SEO 적용사항:
 ## 2026-12-25 목록 카드 줄맞춤 + 히어로 잔류응력 사진 (로컬, 미푸시)
 - resources/index.html·category 허브: 카드 배지 1줄(말줄임), 제목 2줄 기준 높이, 설명 4줄 고정, 더보기 링크 하단 정렬.
 - assets/images/hero/residual-stress.jpg: mts-field-01 원본에서 MTS3000 전체가 보이도록 재합성(1400x600, 좌우상하 블러 확장). index.html lp-t1 object-position 50% 50%.
+
+## 2026-12-25 현장 사례 3종 추가
+- resources/appliance-control-pcb-strain.html, traffic-signal-pole-strain.html, strain-gauge-bolt-fabrication.html 신규(업체명·고객 수치 비공개, 사진의 라벨·메모·표지판·명판 블러). 목록(index)·field 허브·sitemap·rss·llms.txt 등록.
+- 이미지: assets/images/pcb-appliance-strain/, traffic-signal-strain/, strain-gauge-bolt/.

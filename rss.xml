@@ -5,8 +5,29 @@
 <link>https://www.cndtec.co.kr/resources/index.html</link>
 <description>잔류응력·스트레인게이지·진동·토크·DAQ 등 계측 기술자료 업데이트 피드</description>
 <language>ko</language>
-<lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0900</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0900</lastBuildDate>
 <atom:link href="https://www.cndtec.co.kr/rss.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>스트레인게이지 축력 볼트 제작 사례 (헤드 중공 가공·배선·실링)</title>
+<link>https://www.cndtec.co.kr/resources/strain-gauge-bolt-fabrication.html</link>
+<guid isPermaLink="true">https://www.cndtec.co.kr/resources/strain-gauge-bolt-fabrication.html</guid>
+<pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+<description>육각 볼트 헤드 중공 가공, 게이지 부착, 배선, 케이블 인출부 실링, 교정까지 축력 센서 볼트의 제작 과정을 사진으로 정리한 사례.</description>
+</item>
+<item>
+<title>신호등 지주·암 구조물 스트레인 측정 사례</title>
+<link>https://www.cndtec.co.kr/resources/traffic-signal-pole-strain.html</link>
+<guid isPermaLink="true">https://www.cndtec.co.kr/resources/traffic-signal-pole-strain.html</guid>
+<pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+<description>신호등 지주와 암 접합부 부근에 스트레인게이지를 붙이고 옥외 계측 함체로 신호를 모은 현장 사례. 게이지 보호, 배선, 온도·노이즈 확인 사항 정리.</description>
+</item>
+<item>
+<title>가전 제어 패널 PCB 조립 단계별 스트레인 측정 사례</title>
+<link>https://www.cndtec.co.kr/resources/appliance-control-pcb-strain.html</link>
+<guid isPermaLink="true">https://www.cndtec.co.kr/resources/appliance-control-pcb-strain.html</guid>
+<pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+<description>가전 제어 패널 PCB에 3축 로제트 게이지 3점을 붙여 조립 단계별 변형률을 300 Hz로 측정한 사례. 주변형률 계산, 직접·잔류 변형률 판정 방법 정리.</description>
+</item>
 <item>
 <title>MMF M312B VibroMetra USB 센서 인터페이스 사양과 모듈별 추천 구성</title>
 <link>https://www.cndtec.co.kr/resources/mmf-m312b-vibrometra-usb.html</link>

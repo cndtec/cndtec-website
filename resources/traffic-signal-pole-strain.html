@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>현장 측정 사례 - 신호등 지주·암 구조물 스트레인게이지 부착과 계측 | 씨앤디테크</title>
+<meta name="description" content="신호등 지주와 암(Arm) 구조물에 스트레인게이지를 붙이고 계측 함체로 신호를 모은 옥외 현장 사례입니다. 부착 위치, 보호, 배선, 함체 구성과 확인할 점을 정리했습니다." />
+<link rel="canonical" href="https://www.cndtec.co.kr/resources/traffic-signal-pole-strain.html" />
+<meta property="og:title" content="현장 측정 사례 - 신호등 지주·암 구조물 스트레인게이지 부착과 계측 | 씨앤디테크" />
+<meta property="og:description" content="신호등 지주와 암(Arm) 구조물에 스트레인게이지를 붙이고 계측 함체로 신호를 모은 옥외 현장 사례입니다. 부착 위치, 보호, 배선, 함체 구성과 확인할 점을 정리했습니다." />
+<meta property="og:type" content="article" />
+<meta property="og:image" content="https://www.cndtec.co.kr/assets/images/cnd-logo-400.png" />
+<meta property="og:image:width" content="400" />
+<meta property="og:image:alt" content="CND TECH 씨앤디테크 로고" />
+<meta property="og:url" content="https://www.cndtec.co.kr/resources/traffic-signal-pole-strain.html" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+<link rel="stylesheet" href="../css/style.css?v=9">
+<style>
+body, .container, p, h1, h2, h3, h4, h5, span, div, li, td, th, button, a {
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Malgun Gothic', sans-serif;
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "신호등 지주·암 구조물 스트레인 측정 사례: 옥외 구조물 스트레인게이지 부착과 계측 함체",
+  "description": "신호등 지주와 암(Arm) 구조물에 스트레인게이지를 붙이고 계측 함체로 신호를 모은 옥외 현장 사례입니다. 부착 위치, 보호, 배선, 함체 구성과 확인할 점을 정리했습니다.",
+  "author": {
+    "@type": "Organization",
+    "name": "씨앤디테크",
+    "url": "https://www.cndtec.co.kr"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "씨앤디테크",
+    "url": "https://www.cndtec.co.kr"
+  },
+  "datePublished": "2026-12-25",
+  "dateModified": "2026-12-25",
+  "inLanguage": "ko",
+  "keywords": "신호등 구조물 스트레인 측정, 지주 응력 측정, 옥외 스트레인게이지, 구조물 건전성 모니터링, 현장 계측, 스트레인게이지 방수 보호, 계측 함체, 씨앤디테크"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "신호등 지주에 스트레인게이지를 붙이는 이유는 무엇인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "바람이나 교통, 장비 하중이 구조물에 주는 실제 변형률을 알기 위해서입니다. 구조 해석 결과를 검증하고, 응력 집중이 생기기 쉬운 접합부의 건전성을 평가하거나 장기 모니터링 기준 데이터를 얻는 데 씁니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "옥외 설치에서 가장 신경 쓸 부분은 무엇인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "표면 처리와 접착, 그리고 게이지와 접속부의 방습·방수 보호입니다. 습기가 들어가면 출력이 드리프트하거나 절연 저항이 떨어집니다. 리드선은 일정 간격으로 고정해 바람에 흔들리지 않게 합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "온도 변화가 측정값에 영향을 주나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "영향을 줍니다. 일사와 외기로 표면 온도가 크게 변하면 게이지 저항과 재료의 열팽창이 출력에 섞입니다. 온도 보상 게이지나 하프·풀 브리지 구성, 온도 동시 기록으로 영향을 줄이거나 분리합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "측정 신호는 어떻게 인출하고 기록하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "리드선을 지주를 따라 함체까지 모읍니다. 함체에서는 단자대로 정리해 DAQ나 데이터로거로 보내고, 전원과 서지 보호를 함께 구성합니다. 장기 계측은 원격 전송이나 전원 구성을 별도로 설계합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "몇 개의 게이지를 어디에 붙이나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "구조 형상과 하중 방향, 확인하려는 목적에 따라 정합니다. 접합부 부근과 지주 하부처럼 하중 경로를 대표하는 위치를 우선하며, 방향을 모르는 위치는 로제트를 씁니다. 사전 구조 해석이 있으면 위치 선정에 활용합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "다른 구조물에도 같은 방식으로 측정할 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "가능합니다. 가로등, 표지판, 교량, 철탑, 풍력 타워 같은 강구조물에도 같은 원리를 적용합니다. 구조물에 따라 게이지 종류와 보호, 배선 방법, 안전 절차가 달라지므로 현장 조건을 확인한 뒤 구성합니다."
+      }
+    }
+  ]
+}
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B25Y10FQK1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B25Y10FQK1');
+</script>
+<style>
+/* ── 페이지 전용 스타일 ── */
+.rs-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 32px 0;
+}
+@media (max-width: 640px) {
+  .rs-stat-grid { grid-template-columns: 1fr; }
+}
+.rs-stat-card {
+  padding: 24px 20px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  text-align: center;
+}
+.rs-stat-card .stat-val {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1;
+  margin-bottom: 6px;
+}
+.rs-stat-card .stat-label {
+  font-size: 12px;
+  color: var(--text-mute);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+.rs-section { margin: 56px 0; }
+.rs-section-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--charcoal);
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--line);
+}
+.rs-section-title span {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 11px;
+  color: var(--accent);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  display: block;
+  margin-bottom: 4px;
+}
+.rs-step-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin: 24px 0;
+}
+@media (max-width: 640px) {
+  .rs-step-grid { grid-template-columns: 1fr; }
+}
+.rs-step {
+  padding: 24px 20px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  position: relative;
+}
+.rs-step .step-num {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: 0.08em;
+  margin-bottom: 8px;
+}
+.rs-step h4 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--charcoal);
+  margin-bottom: 8px;
+}
+.rs-step p {
+  font-size: 13px;
+  color: var(--text-dim);
+  line-height: 1.65;
+  margin: 0;
+}
+.rs-img-wrap {
+  margin: 24px 0;
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--line);
+}
+.rs-img-wrap img {
+  width: 100%;
+  display: block;
+}
+.rs-img-caption {
+  font-size: 12px;
+  color: var(--text-mute);
+  text-align: center;
+  padding: 10px 16px;
+  background: var(--bg-card);
+  border-top: 1px solid var(--line);
+}
+.rs-img-duo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin: 24px 0;
+}
+@media (max-width: 640px) {
+  .rs-img-duo { grid-template-columns: 1fr; }
+}
+.rs-feature-list {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.rs-feature-list li {
+  padding: 12px 16px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  font-size: 14px;
+  color: var(--text-dim);
+  line-height: 1.6;
+}
+.rs-feature-list li strong {
+  color: var(--charcoal);
+  font-weight: 600;
+}
+.rs-spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  font-size: 14px;
+}
+.rs-spec-table th, .rs-spec-table td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+}
+.rs-spec-table th {
+  background: var(--bg-card);
+  font-weight: 600;
+  color: var(--charcoal);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  width: 36%;
+}
+.rs-spec-table td {
+  color: var(--text-dim);
+  font-family: 'Pretendard', sans-serif;
+  font-size: 13px;
+}
+.rs-app-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px 0;
+}
+.rs-app-tag {
+  padding: 8px 16px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 13px;
+  color: var(--text-dim);
+  font-weight: 500;
+}
+.rs-service-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin: 20px 0;
+}
+@media (max-width: 640px) {
+  .rs-service-grid { grid-template-columns: 1fr; }
+}
+.rs-service-card {
+  padding: 28px 24px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.rs-faq { margin: 20px 0; }
+.rs-faq-item {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--line);
+}
+.rs-faq-item:last-child { border-bottom: none; }
+.rs-faq-q {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--charcoal);
+  margin-bottom: 10px;
+  display: flex;
+  gap: 10px;
+}
+.rs-faq-q::before {
+  content: "Q";
+  font-family: 'Pretendard', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--accent);
+  background: var(--orange-tint);
+  padding: 2px 6px;
+  border-radius: 4px;
+  flex-shrink: 0;
+  margin-top: 2px;
+  letter-spacing: 0;
+}
+.rs-faq-a {
+  font-size: 14px;
+  color: var(--text-dim);
+  line-height: 1.75;
+  padding-left: 30px;
+}
+.rs-reason-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 24px 0;
+}
+@media (max-width: 640px) {
+  .rs-reason-grid { grid-template-columns: 1fr; }
+}
+.rs-reason-card {
+  padding: 24px 20px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--accent);
+  border-radius: var(--radius);
+}
+.rs-reason-card .reason-num {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1;
+  margin-bottom: 10px;
+}
+.rs-reason-card h4 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--charcoal);
+  margin-bottom: 8px;
+}
+.rs-reason-card p {
+  font-size: 13px;
+  color: var(--text-dim);
+  line-height: 1.65;
+  margin: 0;
+}
+
+.sx-note{margin:24px 0;padding:18px 20px;background:var(--orange-tint);border:1px solid var(--orange-line);border-radius:var(--radius);font-size:13.5px;color:var(--text-dim);line-height:1.75;}
+.sx-note strong{color:var(--charcoal);}
+.sx-data{width:100%;border-collapse:collapse;margin:16px 0;font-size:13px;}
+.sx-data th,.sx-data td{padding:10px 12px;text-align:right;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums;}
+.sx-data th{background:var(--bg-card);font-weight:600;color:var(--charcoal);font-size:12px;}
+.sx-data th:first-child,.sx-data td:first-child{text-align:left;}
+.sx-data td{color:var(--text-dim);}
+.sx-scroll{overflow-x:auto;}
+.sx-faq{display:flex;flex-direction:column;gap:8px;margin:20px 0;}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://www.cndtec.co.kr/"}, {"@type": "ListItem", "position": 2, "name": "기술자료", "item": "https://www.cndtec.co.kr/resources/"}, {"@type": "ListItem", "position": 3, "name": "현장 계측 사례", "item": "https://www.cndtec.co.kr/resources/category/field-measurement-cases.html"}, {"@type": "ListItem", "position": 4, "name": "신호등 지주·암 구조물 스트레인 측정 사례: 옥외 구조물 스트레인게이지 부착과 계측 함체", "item": "https://www.cndtec.co.kr/resources/traffic-signal-pole-strain.html"}]}
+</script>
+<link rel="stylesheet" href="../css/resource-unify.css?v=1">
+</head>
+<body>
+<div class="bg-grid"></div>
+<div class="bg-orange-glow"></div>
+
+<header>
+  <div class="nav">
+    <a href="../index.html" class="brand">
+      <img src="../assets/images/cnd-logo-dark.svg" alt="CND TECH 씨앤디테크" class="brand-logo brand-logo-full" width="229" height="40"><img src="../assets/images/cnd-logo-dark-compact.svg" alt="" aria-hidden="true" class="brand-logo brand-logo-compact" width="180" height="30">
+      <span style="display:none; align-items:center; gap:6px; font-family:'Pretendard',sans-serif; font-weight:700; font-size:18px; color:var(--charcoal)"><span style="color:var(--accent)">CND</span> TECH</span>
+    </a>
+    <nav class="nav-links">
+      <a href="../about.html" data-ko="회사소개" data-en="About">회사소개</a>
+      <a href="../products.html" data-ko="사업분야·제품" data-en="Products">사업분야·제품</a>
+      <a href="../projects.html" data-ko="주요실적" data-en="Projects">주요실적</a>
+      <a href="index.html" class="page-active" data-ko="기술자료" data-en="Resources">기술자료</a>
+      <a href="../index.html#blog" data-ko="블로그" data-en="Blog">블로그</a>
+      <a href="../contact.html" data-ko="문의" data-en="Contact">문의</a>
+    </nav>
+    <div class="nav-cta">
+      <div class="lang-toggle">
+        <button class="lang-btn active" data-lang="ko">KO</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <a href="../contact.html" class="btn btn-primary" data-ko="문의하기" data-en="Contact Us">문의하기 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+      <button class="menu-toggle" id="menuBtn" aria-label="메뉴"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+    </div>
+  </div>
+<nav class="mobile-subnav" aria-label="모바일 카테고리 메뉴">
+  <a href="../about.html">회사소개</a>
+  <a href="../products.html">사업분야·제품</a>
+  <a href="../projects.html">주요실적</a>
+  <a href="index.html" class="pill-active">기술자료</a>
+  <a href="../index.html#blog">블로그</a>
+  <a href="../contact.html">문의</a>
+</nav>
+</header>
+<div class="mobile-nav" id="mobileNav">
+  <div class="mobile-nav-panel">
+    <button class="mobile-nav-close" id="navClose"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+    <a href="../about.html">회사소개</a><a href="../products.html">사업분야·제품</a><a href="../projects.html">주요실적</a><a href="index.html">기술자료</a><a href="../index.html#blog">블로그</a><a href="../contact.html">문의</a>
+    <div class="nav-divider"></div>
+    <a href="../contact.html" class="btn btn-primary" style="justify-content:center; margin-top:8px">문의하기</a>
+  </div>
+</div>
+
+<main style="max-width:860px; margin:0 auto; padding:100px 24px 80px;">
+
+  <nav style="font-size:13px; color:var(--text-mute); margin-bottom:32px;">
+    <a href="../index.html" style="color:var(--text-mute); text-decoration:none;">홈</a>
+    <span style="margin:0 8px;">›</span>
+    <a href="index.html" style="color:var(--text-mute); text-decoration:none;">기술자료</a>
+    <span style="margin:0 8px;">›</span>
+    <span style="color:var(--charcoal);">신호등 지주·암 구조물 스트레인 측정</span>
+  </nav>
+
+  <div style="margin-bottom:48px;">
+    <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px; letter-spacing:0.06em;">STRUCTURE · TRAFFIC SIGNAL POLE · STRAIN GAUGE · FIELD MONITORING</div>
+    <h1 style="font-size:clamp(28px,5vw,42px); font-weight:800; color:var(--charcoal); line-height:1.2; margin-bottom:20px;">신호등 지주·암 구조물<br><span style="color:var(--accent);">스트레인 측정 사례</span></h1>
+    <p style="font-size:17px; color:var(--text-dim); line-height:1.75; max-width:700px;">신호등 지주와 암은 바람, 차량 진동, 신호등 장비 하중을 받는 옥외 구조물입니다. 이 사례는 지주와 암의 접합부 부근에 스트레인게이지를 붙이고, 도로변 지주에 계측 함체를 설치해 신호를 모으는 현장 작업을 정리한 것입니다. 높은 곳에서의 작업과 옥외 환경 보호가 핵심입니다.</p>
+  </div>
+
+  <div class="rs-stat-grid">
+    <div class="rs-stat-card">
+      <div class="stat-val">옥외 설치</div>
+      <div class="stat-label">바람, 비, 일사에 견디는<br>게이지 보호와 배선</div>
+    </div>
+    <div class="rs-stat-card">
+      <div class="stat-val">접합부 부근</div>
+      <div class="stat-label">지주·암 접합 구간 등<br>응력 집중 가능 위치</div>
+    </div>
+    <div class="rs-stat-card">
+      <div class="stat-val">현장 계측 함체</div>
+      <div class="stat-label">전원, 서지 보호,<br>신호 인출을 한곳에 구성</div>
+    </div>
+  </div>
+
+  <div class="rs-section">
+    <h2 class="rs-section-title"><span>OVERVIEW</span>측정 개요</h2>
+    <div class="sx-note"><strong>무엇을 확인하나요?</strong> 바람이나 교통에 의한 반복 하중, 신호 장비 하중이 지주와 암 접합부 부근에 얼마나 큰 변형률을 일으키는지 실측합니다. 구조 해석 결과를 검증하거나 장기 모니터링의 기준 데이터를 확보하는 용도로 쓰입니다.</div>
+    <p style="font-size:15px; color:var(--text-dim); line-height:1.8; margin-bottom:18px;">옥외 구조물은 접근 자체가 어렵습니다. 고소 작업차를 이용해 지주와 암에 게이지를 붙이고, 리드선을 지주 표면을 따라 아래로 내려 함체까지 연결합니다. 작업 전에는 교통 통제와 안전 조치를 먼저 확인합니다.</p>
+    <div class="rs-img-wrap">
+      <img src="../assets/images/traffic-signal-strain/gauge-closeup.jpg" alt="Strain gauge bonded on a steel traffic signal pole surface with lead wires taped along the surface" loading="lazy">
+      <div class="rs-img-caption">지주 표면에 부착한 스트레인게이지와 고정한 리드선</div>
+    </div>
+  </div>
+  <div class="rs-section">
+    <h2 class="rs-section-title"><span>GAUGE</span>게이지 부착과 보호</h2>
+    <ul class="rs-feature-list">
+      <li><strong>위치 선정</strong> — 응력이 모이기 쉬운 지주·암 접합 구간 부근과 지주 하부처럼 하중 경로를 대표하는 위치를 고릅니다. 하중 방향을 알면 단축 게이지를, 모르면 로제트를 검토합니다.</li>
+      <li><strong>표면 처리</strong> — 도장과 녹, 오염을 걷어내 금속 면을 노출하고 세척한 뒤 접착합니다. 옥외는 습기와 온도 때문에 접착제 선택과 경화 관리가 중요합니다.</li>
+      <li><strong>보호</strong> — 게이지 위에 방습·방수 코팅과 기계적 보호재를 덮고, 리드선은 일정 간격으로 테이프로 고정합니다. 사진의 거즈와 테이프, 접합부 위 보호 커버가 그 예입니다.</li>
+      <li><strong>표시</strong> — 게이지 번호는 펜으로 표시해 두어 케이블과 채널을 대응시킵니다.</li>
+    </ul>
+    <div class="rs-img-duo">
+    <div class="rs-img-wrap" style="margin:0;">
+      <img src="../assets/images/traffic-signal-strain/pole-gauge.jpg" alt="Strain gauge on the lower part of a traffic signal pole with lead wires taped down toward the base" loading="lazy">
+      <div class="rs-img-caption">지주 하부에 부착한 게이지(식별 문구는 가림)</div>
+    </div>
+    <div class="rs-img-wrap" style="margin:0;">
+      <img src="../assets/images/traffic-signal-strain/arm-gauge.jpg" alt="Strain gauge on the horizontal arm of a traffic signal pole with lead wires taped along the arm" loading="lazy">
+      <div class="rs-img-caption">수평 암 위의 게이지와 고정한 리드선</div>
+    </div>
+    </div>
+    <div class="rs-img-duo">
+    <div class="rs-img-wrap" style="margin:0;">
+      <img src="../assets/images/traffic-signal-strain/arm-gauge-wide.jpg" alt="Strain gauge on a steel arm near the bracket joint with tape-secured lead wire" loading="lazy">
+      <div class="rs-img-caption">접합부 부근 암에 부착한 게이지</div>
+    </div>
+    <div class="rs-img-wrap" style="margin:0;">
+      <img src="../assets/images/traffic-signal-strain/arm-protected.jpg" alt="Protective cover installed over the strain gauge near the arm and pole joint" loading="lazy">
+      <div class="rs-img-caption">게이지 위에 덮은 보호 커버(접합부 부근)</div>
+    </div>
+    </div>
+  </div>
+  <div class="rs-section">
+    <h2 class="rs-section-title"><span>WIRING</span>배선과 계측 함체</h2>
+    <p style="font-size:15px; color:var(--text-dim); line-height:1.8; margin-bottom:18px;">게이지를 붙인 위치에서 나온 리드선은 지주를 따라 함체까지 모읍니다. 현장에서는 케이블 중간을 단자대나 커넥터로 잇는 경우가 있어, 접속부의 방수와 접촉 상태를 꼼꼼히 확인합니다. 함체에는 신호 인출 단자, 전원, 서지 보호 소자와 보조 전원(배터리) 등을 필요에 맞게 넣습니다.</p>
+    <div class="rs-img-duo">
+    <div class="rs-img-wrap" style="margin:0;">
+      <img src="../assets/images/traffic-signal-strain/wire-connector.jpg" alt="Close-up of a hand holding push-in wire connectors while joining a multi-color cable" loading="lazy">
+      <div class="rs-img-caption">푸시인 커넥터로 케이블을 잇는 작업</div>
+    </div>
+    <div class="rs-img-wrap" style="margin:0;">
+      <img src="../assets/images/traffic-signal-strain/terminal-box.jpg" alt="Opened junction box with terminal blocks, surge protection modules, power supply and backup battery" loading="lazy">
+      <div class="rs-img-caption">단자대, 서지 보호 소자, 전원 장치가 들어 있는 함체 내부</div>
+    </div>
+    </div>
+    <div class="rs-img-duo">
+    <div class="rs-img-wrap" style="margin:0;">
+      <img src="../assets/images/traffic-signal-strain/controller-box.jpg" alt="Opened outdoor enclosure mounted on a pole with power supply, circuit breakers and signal wiring" loading="lazy">
+      <div class="rs-img-caption">지주에 설치한 함체 내부: 전원, 차단기, 신호 배선</div>
+    </div>
+    <div class="rs-img-wrap" style="margin:0;">
+      <img src="../assets/images/traffic-signal-strain/sensor-box-mounted.jpg" alt="Closed outdoor enclosure mounted on a traffic signal pole with banding straps" loading="lazy">
+      <div class="rs-img-caption">지주에 밴딩으로 고정한 옥외 함체(명판·표지판은 가림)</div>
+    </div>
+    </div>
+  </div>
+  <div class="rs-section">
+    <h2 class="rs-section-title"><span>CHECK</span>현장 측정 시 확인할 점</h2>
+    <ul class="rs-feature-list">
+      <li><strong>온도 영향</strong> — 옥외 구조물은 일사와 외기 때문에 표면 온도가 크게 변하고 이는 게이지 출력에 영향을 줍니다. 온도 보상 게이지나 브리지 구성으로 영향을 줄이고, 온도를 함께 기록하면 해석이 쉽습니다.</li>
+      <li><strong>케이블 길이와 노이즈</strong> — 도로변은 전기 노이즈가 많고 케이블이 길어집니다. 차폐 케이블, 접지, 4선식 또는 6선식 결선을 검토합니다.</li>
+      <li><strong>방수와 장기 신뢰성</strong> — 장기 모니터링이라면 게이지 보호와 접속부 방수, 함체의 방수 등급, 서지 보호가 안정성을 좌우합니다.</li>
+      <li><strong>안전</strong> — 고소 작업과 도로변 작업이므로 작업 계획, 통제, 보호구 착용이 우선입니다.</li>
+    </ul>
+    <div class="sx-note"><strong>자료 성격</strong> — 현장 사진을 바탕으로 측정 구성과 절차를 정리한 기술 설명 자료입니다. 측정 대상과 고객 정보, 구체적인 측정값과 결과는 비공개이므로 싣지 않았고, 사진 속 식별 정보는 가렸습니다.</div>
+  </div>
+
+  <div class="rs-section">
+    <h2 class="rs-section-title"><span>FAQ</span>자주 묻는 질문</h2>
+    <div class="sx-faq">
+      <details class="faq-item">
+        <summary class="faq-q"><span>신호등 지주에 스트레인게이지를 붙이는 이유는 무엇인가요?</span>
+          <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="faq-a"><p>바람이나 교통, 장비 하중이 구조물에 주는 실제 변형률을 알기 위해서입니다. 구조 해석 결과를 검증하고, 응력 집중이 생기기 쉬운 접합부의 건전성을 평가하거나 장기 모니터링 기준 데이터를 얻는 데 씁니다.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q"><span>옥외 설치에서 가장 신경 쓸 부분은 무엇인가요?</span>
+          <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="faq-a"><p>표면 처리와 접착, 그리고 게이지와 접속부의 방습·방수 보호입니다. 습기가 들어가면 출력이 드리프트하거나 절연 저항이 떨어집니다. 리드선은 일정 간격으로 고정해 바람에 흔들리지 않게 합니다.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q"><span>온도 변화가 측정값에 영향을 주나요?</span>
+          <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="faq-a"><p>영향을 줍니다. 일사와 외기로 표면 온도가 크게 변하면 게이지 저항과 재료의 열팽창이 출력에 섞입니다. 온도 보상 게이지나 하프·풀 브리지 구성, 온도 동시 기록으로 영향을 줄이거나 분리합니다.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q"><span>측정 신호는 어떻게 인출하고 기록하나요?</span>
+          <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="faq-a"><p>리드선을 지주를 따라 함체까지 모읍니다. 함체에서는 단자대로 정리해 DAQ나 데이터로거로 보내고, 전원과 서지 보호를 함께 구성합니다. 장기 계측은 원격 전송이나 전원 구성을 별도로 설계합니다.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q"><span>몇 개의 게이지를 어디에 붙이나요?</span>
+          <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="faq-a"><p>구조 형상과 하중 방향, 확인하려는 목적에 따라 정합니다. 접합부 부근과 지주 하부처럼 하중 경로를 대표하는 위치를 우선하며, 방향을 모르는 위치는 로제트를 씁니다. 사전 구조 해석이 있으면 위치 선정에 활용합니다.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q"><span>다른 구조물에도 같은 방식으로 측정할 수 있나요?</span>
+          <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="faq-a"><p>가능합니다. 가로등, 표지판, 교량, 철탑, 풍력 타워 같은 강구조물에도 같은 원리를 적용합니다. 구조물에 따라 게이지 종류와 보호, 배선 방법, 안전 절차가 달라지므로 현장 조건을 확인한 뒤 구성합니다.</p></div>
+      </details>
+    </div>
+  </div>
+
+  <p style="font-size:14px; color:var(--text-mute); margin-bottom:16px;">관련 기술 자료 더 보기:</p>
+  <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom:48px;">
+    <a href="windturbine-stress.html" style="padding:8px 16px; background:var(--bg-card); border:1px solid var(--line); border-radius:999px; font-size:13px; color:var(--text-dim); text-decoration:none;">→ 풍력터빈 응력 측정</a>
+    <a href="strain-gauge-bonding.html" style="padding:8px 16px; background:var(--bg-card); border:1px solid var(--line); border-radius:999px; font-size:13px; color:var(--text-dim); text-decoration:none;">→ 스트레인게이지 부착</a>
+    <a href="strain-gauge.html" style="padding:8px 16px; background:var(--bg-card); border:1px solid var(--line); border-radius:999px; font-size:13px; color:var(--text-dim); text-decoration:none;">→ 스트레인게이지</a>
+    <a href="weldable-strain-gauge.html" style="padding:8px 16px; background:var(--bg-card); border:1px solid var(--line); border-radius:999px; font-size:13px; color:var(--text-dim); text-decoration:none;">→ 용접형 스트레인게이지</a>
+    <a href="telemetry.html" style="padding:8px 16px; background:var(--bg-card); border:1px solid var(--line); border-radius:999px; font-size:13px; color:var(--text-dim); text-decoration:none;">→ 텔레메트리 시스템</a>
+    <a href="daq-system.html" style="padding:8px 16px; background:var(--bg-card); border:1px solid var(--line); border-radius:999px; font-size:13px; color:var(--text-dim); text-decoration:none;">→ DAQ 데이터 수집 시스템</a>
+    <a href="field-service.html" style="padding:8px 16px; background:var(--bg-card); border:1px solid var(--line); border-radius:999px; font-size:13px; color:var(--text-dim); text-decoration:none;">→ 현장 계측 서비스</a>
+    
+  </div>
+
+  <div style="padding:48px 40px; background:linear-gradient(135deg,var(--orange-tint) 0%,var(--white) 60%); border:1px solid var(--orange-line); border-radius:var(--radius); text-align:center;">
+    <div style="font-family:'Pretendard',sans-serif; font-size:11px; font-weight:700; color:var(--accent); letter-spacing:0.1em; margin-bottom:12px;">CONTACT US</div>
+    <h3 style="font-size:24px; font-weight:800; color:var(--charcoal); margin-bottom:12px;">구조물 스트레인 계측 문의</h3>
+    <p style="font-size:15px; color:var(--text-dim); margin-bottom:28px; max-width:520px; margin-left:auto; margin-right:auto;">옥외 구조물의 스트레인 측정과 장기 모니터링이 필요하시면 문의해 주세요. 현장 조건에 맞는 게이지, 보호, 계측 함체 구성을 함께 검토합니다.</p>
+    <div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap;">
+      <a href="../contact.html" class="btn btn-primary">문의하기 →</a>
+      <a href="tel:031-680-1225" class="btn btn-secondary" style="display:inline-flex; align-items:center; gap:6px;">031-680-1225</a>
+    </div>
+    <p style="font-size:13px; color:var(--text-mute); margin:18px 0 0;">wgjeon@cndtec.co.kr</p>
+  </div>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-row">
+      <div class="footer-brand">
+        <img src="../assets/images/cnd-logo-dark.svg" alt="CND TECH 씨앤디테크" class="brand-logo-dark" width="260" height="46">
+        <span style="display:none; font-family:'Pretendard',sans-serif; font-weight:700; font-size:16px; color:#fff">CND TECH</span>
+        <p>시험·계측 토탈 솔루션. 25년 이상 경력 엔지니어의 현장 경험으로, 측정의 정확도를 책임집니다.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col"><h5>COMPANY</h5><ul><li><a href="../about.html">회사소개</a></li><li><a href="../products.html">사업분야</a></li><li><a href="../projects.html">주요실적</a></li></ul></div>
+        <div class="footer-col"><h5>RESOURCES</h5><ul><li><a href="residual-stress.html">잔류응력 측정</a></li><li><a href="peening-residual-stress.html">피닝 잔류응력 측정</a></li><li><a href="welding-residual-stress.html">용접 잔류응력 측정</a></li><li><a href="heat-treatment-residual-stress.html">열처리 잔류응력 측정</a></li></ul></div>
+        <div class="footer-col"><h5>CONTACT</h5><ul><li><a href="tel:031-680-1225">031-680-1225</a></li><li><a href="mailto:wgjeon@cndtec.co.kr">wgjeon@cndtec.co.kr</a></li><li><a href="https://candj.tistory.com/" target="_blank" rel="noopener">Tistory Blog</a></li></ul></div>
+      </div>
+    </div>
+    <div class="footer-meta"><span>© 2026 CNDTECH (씨앤디테크) · 경기도 화성시 동탄영천로 131 코너원스마트타워 1018호 · TEL 031-680-1225 · wgjeon@cndtec.co.kr</span></div>
+  </div>
+</footer>
+
+<script>
+// 언어 토글
+const langBtns = document.querySelectorAll('.lang-btn');
+const setLang = (lang) => {
+  document.documentElement.setAttribute('lang', lang);
+  document.querySelectorAll('[data-ko]').forEach(el => { const t = el.getAttribute('data-' + lang); if (t) el.innerHTML = t; });
+  langBtns.forEach(b => b.classList.toggle('active', b.dataset.lang === lang));
+  try { localStorage.setItem('cndtec-lang', lang); } catch(e) {}
+};
+langBtns.forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+try { const saved = localStorage.getItem('cndtec-lang'); if (saved) setLang(saved); } catch(e) {}
+
+// 모바일 메뉴
+const menuBtn = document.getElementById('menuBtn');
+const mobileNav = document.getElementById('mobileNav');
+const navClose = document.getElementById('navClose');
+if (menuBtn && mobileNav) {
+  menuBtn.addEventListener('click', () => mobileNav.classList.add('open'));
+  navClose && navClose.addEventListener('click', () => mobileNav.classList.remove('open'));
+  mobileNav.addEventListener('click', e => { if (e.target === mobileNav) mobileNav.classList.remove('open'); });
+}
+
+// Fade-in observer
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+}, { threshold: 0.08 });
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+</script>
+<script src="../js/main.js"></script>
+</body>
+</html>

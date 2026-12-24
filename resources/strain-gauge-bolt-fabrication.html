@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>현장 측정 사례 - 스트레인게이지 축력 볼트 제작 과정 (볼트 헤드 중공 가공·배선·실링) | 씨앤디테크</title>
+<meta name="description" content="육각 볼트에 스트레인게이지를 내장해 축력을 측정하는 센서 볼트의 제작 과정을 사진으로 정리했습니다. 헤드 중공 가공, 배선, 케이블 인출부 실링, 교정까지 단계별로 설명합니다." />
+<link rel="canonical" href="https://www.cndtec.co.kr/resources/strain-gauge-bolt-fabrication.html" />
+<meta property="og:title" content="현장 측정 사례 - 스트레인게이지 축력 볼트 제작 과정 (볼트 헤드 중공 가공·배선·실링) | 씨앤디테크" />
+<meta property="og:description" content="육각 볼트에 스트레인게이지를 내장해 축력을 측정하는 센서 볼트의 제작 과정을 사진으로 정리했습니다. 헤드 중공 가공, 배선, 케이블 인출부 실링, 교정까지 단계별로 설명합니다." />
+<meta property="og:type" content="article" />
+<meta property="og:image" content="https://www.cndtec.co.kr/assets/images/cnd-logo-400.png" />
+<meta property="og:image:width" content="400" />
+<meta property="og:image:alt" content="CND TECH 씨앤디테크 로고" />
+<meta property="og:url" content="https://www.cndtec.co.kr/resources/strain-gauge-bolt-fabrication.html" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+<link rel="stylesheet" href="../css/style.css?v=9">
+<style>
+body, .container, p, h1, h2, h3, h4, h5, span, div, li, td, th, button, a {
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Malgun Gothic', sans-serif;
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "스트레인게이지 축력 볼트 제작 사례: 헤드 중공 가공, 게이지 부착, 배선·실링 과정",
+  "description": "육각 볼트에 스트레인게이지를 내장해 축력을 측정하는 센서 볼트의 제작 과정을 사진으로 정리했습니다. 헤드 중공 가공, 배선, 케이블 인출부 실링, 교정까지 단계별로 설명합니다.",
+  "author": {
+    "@type": "Organization",
+    "name": "씨앤디테크",
+    "url": "https://www.cndtec.co.kr"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "씨앤디테크",
+    "url": "https://www.cndtec.co.kr"
+  },
+  "datePublished": "2026-12-25",
+  "dateModified": "2026-12-25",
+  "inLanguage": "ko",
+  "keywords": "축력 볼트 제작, 스트레인게이지 볼트, 볼트 축력 센서, 볼트 체결력 측정, 볼트 헤드 중공 가공, 스트레인게이지 내장 볼트, 체결력 모니터링, 씨앤디테크"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "스트레인게이지 축력 볼트는 어떻게 축력을 측정하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "볼트에 내장한 스트레인게이지가 볼트의 축 방향 변형률을 측정하고, 교정으로 얻은 하중-출력 관계를 적용해 축력으로 환산합니다. 볼트가 늘어난 만큼 출력이 변하는 원리입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "볼트 헤드에 구멍을 내는 이유는 무엇인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "게이지를 볼트 축 방향 위치에 넣고 배선을 헤드 쪽으로 빼기 위해서입니다. 구멍 안에 넣으면 게이지가 외부 충격과 환경에서 보호되고, 볼트를 조립하는 면에는 변화가 거의 없습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "케이블 인출부를 수지로 실링하는 이유는 무엇인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "게이지와 배선부는 습기와 이물에 약합니다. 수지로 구멍을 채워 방습하고, 리드선이 당겨져도 게이지에 힘이 가지 않도록 고정합니다. 인출부는 센서 볼트에서 불량이 가장 많이 생기는 곳입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "제작한 볼트는 교정이 필요한가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "필요합니다. 인장 시험기 등으로 하중을 단계적으로 가하며 출력을 기록해 감도(하중당 출력)와 직선성을 확인합니다. 볼트마다 편차가 있으므로 개별 교정 데이터를 함께 관리합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "어떤 볼트 규격으로 제작할 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "볼트 지름, 길이, 강도 등급, 필요한 측정 범위에 따라 가능 여부와 게이지 선정이 달라집니다. 사용할 볼트의 규격과 목표 축력 범위, 설치 환경을 알려주시면 제작 가능 여부와 구성을 검토해 드립니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "볼트를 여러 개 만들 때 관리 포인트는 무엇인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "볼트와 케이블에 번호를 붙여 일대일로 관리하고, 완성 후 개별 교정 데이터와 함께 인도합니다. 케이블은 결속해 정리하면 이동과 설치 중 파손을 줄일 수 있습니다."
+      }
+    }
+  ]
+}
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B25Y10FQK1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B25Y10FQK1');
+</script>
+<style>
+/* ── 페이지 전용 스타일 ── */
+.rs-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 32px 0;
+}
+@media (max-width: 640px) {
+  .rs-stat-grid { grid-template-columns: 1fr; }
+}
+.rs-stat-card {
+  padding: 24px 20px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  text-align: center;
+}
+.rs-stat-card .stat-val {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1;
+  margin-bottom: 6px;
+}
+.rs-stat-card .stat-label {
+  font-size: 12px;
+  color: var(--text-mute);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+.rs-section { margin: 56px 0; }
+.rs-section-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--charcoal);
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--line);
+}
+.rs-section-title span {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 11px;
+  color: var(--accent);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  display: block;
+  margin-bottom: 4px;
+}
+.rs-step-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin: 24px 0;
+}
+@media (max-width: 640px) {
+  .rs-step-grid { grid-template-columns: 1fr; }
+}
+.rs-step {
+  padding: 24px 20px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  position: relative;
+}
+.rs-step .step-num {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: 0.08em;
+  margin-bottom: 8px;
+}
+.rs-step h4 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--charcoal);
+  margin-bottom: 8px;
+}
+.rs-step p {
+  font-size: 13px;
+  color: var(--text-dim);
+  line-height: 1.65;
+  margin: 0;
+}
+.rs-img-wrap {
+  margin: 24px 0;
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--line);
+}
+.rs-img-wrap img {
+  width: 100%;
+  display: block;
+}
+.rs-img-caption {
+  font-size: 12px;
+  color: var(--text-mute);
+  text-align: center;
+  padding: 10px 16px;
+  background: var(--bg-card);
+  border-top: 1px solid var(--line);
+}
+.rs-img-duo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin: 24px 0;
+}
+@media (max-width: 640px) {
+  .rs-img-duo { grid-template-columns: 1fr; }
+}
+.rs-feature-list {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.rs-feature-list li {
+  padding: 12px 16px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  font-size: 14px;
+  color: var(--text-dim);
+  line-height: 1.6;
+}
+.rs-feature-list li strong {
+  color: var(--charcoal);
+  font-weight: 600;
+}
+.rs-spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  font-size: 14px;
+}
+.rs-spec-table th, .rs-spec-table td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+}
+.rs-spec-table th {
+  background: var(--bg-card);
+  font-weight: 600;
+  color: var(--charcoal);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  width: 36%;
+}
+.rs-spec-table td {
+  color: var(--text-dim);
+  font-family: 'Pretendard', sans-serif;
+  font-size: 13px;
+}
+.rs-app-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px 0;
+}
+.rs-app-tag {
+  padding: 8px 16px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 13px;
+  color: var(--text-dim);
+  font-weight: 500;
+}
+.rs-service-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin: 20px 0;
+}
+@media (max-width: 640px) {
+  .rs-service-grid { grid-template-columns: 1fr; }
+}
+.rs-service-card {
+  padding: 28px 24px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.rs-faq { margin: 20px 0; }
+.rs-faq-item {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--line);
+}
+.rs-faq-item:last-child { border-bottom: none; }
+.rs-faq-q {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--charcoal);
+  margin-bottom: 10px;
+  display: flex;
+  gap: 10px;
+}
+.rs-faq-q::before {
+  content: "Q";
+  font-family: 'Pretendard', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--accent);
+  background: var(--orange-tint);
+  padding: 2px 6px;
+  border-radius: 4px;
+  flex-shrink: 0;
+  margin-top: 2px;
+  letter-spacing: 0;
+}
+.rs-faq-a {
+  font-size: 14px;
+  color: var(--text-dim);
+  line-height: 1.75;
+  padding-left: 30px;
+}
+.rs-reason-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 24px 0;
+}
+@media (max-width: 640px) {
+  .rs-reason-grid { grid-template-columns: 1fr; }
+}
+.rs-reason-card {
+  padding: 24px 20px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--accent);
+  border-radius: var(--radius);
+}
+.rs-reason-card .reason-num {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1;
+  margin-bottom: 10px;
+}
+.rs-reason-card h4 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--charcoal);
+  margin-bottom: 8px;
+}
+.rs-reason-card p {
+  font-size: 13px;
+  color: var(--text-dim);
+  line-height: 1.65;
+  margin: 0;
+}
+
+.sx-note{margin:24px 0;padding:18px 20px;background:var(--orange-tint);border:1px solid var(--orange-line);border-radius:var(--radius);font-size:13.5px;color:var(--text-dim);line-height:1.75;}
+.sx-note strong{color:var(--charcoal);}
+.sx-data{width:100%;border-collapse:collapse;margin:16px 0;font-size:13px;}
+.sx-data th,.sx-data td{padding:10px 12px;text-align:right;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums;}
+.sx-data th{background:var(--bg-card);font-weight:600;color:var(--charcoal);font-size:12px;}
+.sx-data th:first-child,.sx-data td:first-child{text-align:left;}
+.sx-data td{color:var(--text-dim);}
+.sx-scroll{overflow-x:auto;}
+.sx-faq{display:flex;flex-direction:column;gap:8px;margin:20px 0;}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://www.cndtec.co.kr/"}, {"@type": "ListItem", "position": 2, "name": "기술자료", "item": "https://www.cndtec.co.kr/resources/"}, {"@type": "ListItem", "position": 3, "name": "현장 계측 사례", "item": "https://www.cndtec.co.kr/resources/category/field-measurement-cases.html"}, {"@type": "ListItem", "position": 4, "name": "스트레인게이지 축력 볼트 제작 사례: 헤드 중공 가공, 게이지 부착, 배선·실링 과정", "item": "https://www.cndtec.co.kr/resources/strain-gauge-bolt-fabrication.html"}]}
+</script>
+<link rel="stylesheet" href="../css/resource-unify.css?v=1">
+</head>
+<body>
+<div class="bg-grid"></div>
+<div class="bg-orange-glow"></div>
+
+<header>
+  <div class="nav">
+    <a href="../index.html" class="brand">
+      <img src="../assets/images/cnd-logo-dark.svg" alt="CND TECH 씨앤디테크" class="brand-logo brand-logo-full" width="229" height="40"><img src="../assets/images/cnd-logo-dark-compact.svg" alt="" aria-hidden="true" class="brand-logo brand-logo-compact" width="180" height="30">
+      <span style="display:none; align-items:center; gap:6px; font-family:'Pretendard',sans-serif; font-weight:700; font-size:18px; color:var(--charcoal)"><span style="color:var(--accent)">CND</span> TECH</span>
+    </a>
+    <nav class="nav-links">
+      <a href="../about.html" data-ko="회사소개" data-en="About">회사소개</a>
+      <a href="../products.html" data-ko="사업분야·제품" data-en="Products">사업분야·제품</a>
+      <a href="../projects.html" data-ko="주요실적" data-en="Projects">주요실적</a>
+      <a href="index.html" class="page-active" data-ko="기술자료" data-en="Resources">기술자료</a>
+      <a href="../index.html#blog" data-ko="블로그" data-en="Blog">블로그</a>
+      <a href="../contact.html" data-ko="문의" data-en="Contact">문의</a>
+    </nav>
+    <div class="nav-cta">
+      <div class="lang-toggle">
+        <button class="lang-btn active" data-lang="ko">KO</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <a href="../contact.html" class="btn btn-primary" data-ko="문의하기" data-en="Contact Us">문의하기 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+      <button class="menu-toggle" id="menuBtn" aria-label="메뉴"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+    </div>
+  </div>
+<nav class="mobile-subnav" aria-label="모바일 카테고리 메뉴">
+  <a href="../about.html">회사소개</a>
+  <a href="../products.html">사업분야·제품</a>
+  <a href="../projects.html">주요실적</a>
+  <a href="index.html" class="pill-active">기술자료</a>
+  <a href="../index.html#blog">블로그</a>
+  <a href="../contact.html">문의</a>
+</nav>
+</header>
+<div class="mobile-nav" id="mobileNav">
+  <div class="mobile-nav-panel">
+    <button class="mobile-nav-close" id="navClose"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+    <a href="../about.html">회사소개</a><a href="../products.html">사업분야·제품</a><a href="../projects.html">주요실적</a><a href="index.html">기술자료</a><a href="../index.html#blog">블로그</a><a href="../contact.html">문의</a>
+    <div class="nav-divider"></div>
+    <a href="../contact.html" class="btn btn-primary" style="justify-content:center; margin-top:8px">문의하기</a>
+  </div>
+</div>
+
+<main style="max-width:860px; margin:0 auto; padding:100px 24px 80px;">
+
+  <nav style="font-size:13px; color:var(--text-mute); margin-bottom:32px;">
+    <a href="../index.html" style="color:var(--text-mute); text-decoration:none;">홈</a>
+    <span style="margin:0 8px;">›</span>
+    <a href="index.html" style="color:var(--text-mute); text-decoration:none;">기술자료</a>
+    <span style="margin:0 8px;">›</span>
+    <span style="color:var(--charcoal);">스트레인게이지 축력 볼트 제작</span>
+  </nav>
+
+  <div style="margin-bottom:48px;">
+    <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px; letter-spacing:0.06em;">BOLT FORCE SENSOR · STRAIN GAUGE · FABRICATION</div>
+    <h1 style="font-size:clamp(28px,5vw,42px); font-weight:800; color:var(--charcoal); line-height:1.2; margin-bottom:20px;">스트레인게이지 축력 볼트<br><span style="color:var(--accent);">제작 사례</span></h1>
+    <p style="font-size:17px; color:var(--text-dim); line-height:1.75; max-width:700px;">볼트에 걸리는 체결력(축력)을 직접 재려면 볼트 자체를 센서로 만드는 방법이 있습니다. 육각 볼트 헤드 중심에 작은 구멍을 내고 스트레인게이지를 넣어 배선한 뒤, 케이블 인출부를 수지로 밀봉합니다. 이 자료는 같은 규격의 볼트를 여러 개 제작하는 과정을 사진으로 따라가며 각 단계의 확인 사항을 정리한 것입니다.</p>
+  </div>
+
+  <div class="rs-stat-grid">
+    <div class="rs-stat-card">
+      <div class="stat-val">헤드 중공 가공</div>
+      <div class="stat-label">볼트 헤드 중심에<br>게이지 삽입용 구멍</div>
+    </div>
+    <div class="rs-stat-card">
+      <div class="stat-val">배선·실링</div>
+      <div class="stat-label">리드선 인출부를<br>수지로 밀봉해 보호</div>
+    </div>
+    <div class="rs-stat-card">
+      <div class="stat-val">여러 개 동시 제작</div>
+      <div class="stat-label">같은 규격 볼트를<br>세트로 제작·관리</div>
+    </div>
+  </div>
+
+  <div class="rs-section">
+    <h2 class="rs-section-title"><span>OVERVIEW</span>축력 볼트란</h2>
+    <div class="sx-note"><strong>축력 볼트란?</strong> 체결용 볼트에 스트레인게이지를 내장해, 볼트가 늘어나는 양(축 방향 변형률)으로 체결력을 측정하는 센서입니다. 별도의 로드셀을 넣을 공간이 없는 체결부에서도 실제 체결 상태를 볼 수 있는 것이 장점입니다.</div>
+    <p style="font-size:15px; color:var(--text-dim); line-height:1.8; margin-bottom:18px;">원리와 용도, 선정 관점은 <a href="bolt-tension.html">축력 측정 볼트 센서</a> 자료에 정리되어 있고, 이 자료는 <strong>제작 과정</strong>에 초점을 둡니다. 볼트 규격과 용량, 목표 정확도에 따라 구체적인 가공과 게이지 선정은 달라집니다.</p>
+    <div class="rs-img-wrap">
+      <img src="../assets/images/strain-gauge-bolt/bolts-before-wiring.jpg" alt="Four black hex bolts with a small center hole in the head and thin strain gauge lead wires rising from the holes" loading="lazy">
+      <div class="rs-img-caption">헤드 중심 구멍에서 가는 리드선이 올라온 상태의 볼트 4개(배선 전)</div>
+    </div>
+  </div>
+  <div class="rs-section">
+    <h2 class="rs-section-title"><span>PROCESS</span>제작 단계</h2>
+    <div class="rs-step-grid">
+      <div class="rs-step">
+        <div class="step-num">1</div>
+        <h4>볼트 선정·준비</h4>
+        <p>체결에 쓰는 규격과 강도 등급의 볼트를 준비하고, 사용할 축력 범위에서 항복하지 않는지 확인합니다.</p>
+      </div>
+      <div class="rs-step">
+        <div class="step-num">2</div>
+        <h4>헤드 중공 가공</h4>
+        <p>볼트 헤드 중심에 축 방향으로 작은 구멍을 가공합니다. 구멍 깊이와 지름은 게이지 위치와 볼트 단면을 고려해 정합니다.</p>
+      </div>
+      <div class="rs-step">
+        <div class="step-num">3</div>
+        <h4>게이지 부착</h4>
+        <p>구멍 안 축 방향 위치에 스트레인게이지를 접착합니다. 표면 세척과 접착제 경화 관리가 정확도에 직접 영향을 줍니다.</p>
+      </div>
+      <div class="rs-step">
+        <div class="step-num">4</div>
+        <h4>배선</h4>
+        <p>게이지에서 나온 리드선을 구멍 밖으로 빼고, 필요하면 브리지 구성(온도 보상)에 맞게 결선합니다.</p>
+      </div>
+      <div class="rs-step">
+        <div class="step-num">5</div>
+        <h4>인출부 실링</h4>
+        <p>리드선이 나오는 헤드 쪽 구멍을 수지로 채워 습기와 충격으로부터 보호하고 선을 고정합니다.</p>
+      </div>
+      <div class="rs-step">
+        <div class="step-num">6</div>
+        <h4>케이블 정리·교정</h4>
+        <p>케이블 말단을 정리하고 번호를 붙여 구분합니다. 완성 후 하중-출력 교정으로 감도를 확인합니다.</p>
+      </div>
+    </div>
+  </div>
+  <div class="rs-section">
+    <h2 class="rs-section-title"><span>SEALING</span>케이블 인출부 실링</h2>
+    <p style="font-size:15px; color:var(--text-dim); line-height:1.8; margin-bottom:18px;">볼트 센서에서 가장 약한 곳은 리드선이 나오는 인출부입니다. 이곳에 수분이나 이물이 들어가면 절연이 떨어져 출력이 흔들립니다. 수지로 구멍을 메우고 리드선이 당겨져도 게이지에 힘이 전달되지 않도록 고정해 줍니다. 사진처럼 케이블을 여러 색의 선으로 구분하면 결선 오류를 줄일 수 있습니다.</p>
+    <div class="rs-img-duo">
+    <div class="rs-img-wrap" style="margin:0;">
+      <img src="../assets/images/strain-gauge-bolt/cable-exit-sealed.jpg" alt="Bolt head with lead wires exiting a resin-sealed center hole" loading="lazy">
+      <div class="rs-img-caption">리드선이 나오는 헤드 구멍을 수지로 실링한 모습</div>
+    </div>
+    <div class="rs-img-wrap" style="margin:0;">
+      <img src="../assets/images/strain-gauge-bolt/head-sealed-closeup.jpg" alt="Close-up of a sealed bolt head with the cable leaving the center hole" loading="lazy">
+      <div class="rs-img-caption">실링한 볼트 헤드 근접</div>
+    </div>
+    </div>
+  </div>
+  <div class="rs-section">
+    <h2 class="rs-section-title"><span>SET</span>세트 제작과 관리</h2>
+    <p style="font-size:15px; color:var(--text-dim); line-height:1.8; margin-bottom:18px;">같은 규격의 볼트를 여러 개 만들 때는 번호를 붙여 케이블과 볼트를 일대일로 관리합니다. 케이블은 결속해 말아 두면 이동 중 꼬이거나 당겨지지 않습니다. 완성품은 개별 교정 데이터와 함께 인도합니다.</p>
+    <div class="rs-img-duo">
+    <div class="rs-img-wrap" style="margin:0;">
+      <img src="../assets/images/strain-gauge-bolt/bolts-set.jpg" alt="A set of four finished hex bolts with strain gauge cables coiled beside them" loading="lazy">
+      <div class="rs-img-caption">완성한 볼트 4개와 케이블 묶음</div>
+    </div>
+    <div class="rs-img-wrap" style="margin:0;">
+      <img src="../assets/images/strain-gauge-bolt/bolts-set-closeup.jpg" alt="Four finished hex bolts with colored lead cables arranged for inspection" loading="lazy">
+      <div class="rs-img-caption">완성한 볼트 세트 근접(검수)</div>
+    </div>
+    </div>
+    <div class="rs-img-wrap">
+      <img src="../assets/images/strain-gauge-bolt/bolt-cable-coil.jpg" alt="Single finished hex bolt with a coiled multi-color cable" loading="lazy">
+      <div class="rs-img-caption">볼트 하나와 말아 둔 케이블</div>
+    </div>
+  </div>
+  <div class="rs-section">
+    <h2 class="rs-section-title"><span>CHECK</span>제작·사용 시 확인할 점</h2>
+    <ul class="rs-feature-list">
+      <li><strong>용량과 항복</strong> — 측정 범위는 볼트의 항복 하중보다 충분히 낮아야 합니다. 체결 시 목표 축력과 최대 하중을 사전에 확인합니다.</li>
+      <li><strong>굽힘 영향</strong> — 볼트에 굽힘이 걸리면 한쪽 변형이 커져 축력이 잘못 읽힐 수 있습니다. 게이지를 축 중심에 두거나 대칭 위치에 여러 개 붙이는 방법이 있습니다.</li>
+      <li><strong>온도</strong> — 체결부 온도가 바뀌면 출력이 달라지므로 온도 보상이 가능한 결선을 검토합니다.</li>
+      <li><strong>교정</strong> — 완성한 볼트는 인장 시험기 등으로 하중-출력 관계를 확인한 뒤 사용합니다. 교정 없이 이론 감도만 쓰면 오차가 큽니다.</li>
+    </ul>
+    <div class="sx-note"><strong>자료 성격</strong> — 현장 사진을 바탕으로 측정 구성과 절차를 정리한 기술 설명 자료입니다. 측정 대상과 고객 정보, 구체적인 측정값과 결과는 비공개이므로 싣지 않았고, 사진 속 식별 정보는 가렸습니다.</div>
+  </div>
+
+  <div class="rs-section">
+    <h2 class="rs-section-title"><span>FAQ</span>자주 묻는 질문</h2>
+    <div class="sx-faq">
+      <details class="faq-item">
+        <summary class="faq-q"><span>스트레인게이지 축력 볼트는 어떻게 축력을 측정하나요?</span>
+          <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="faq-a"><p>볼트에 내장한 스트레인게이지가 볼트의 축 방향 변형률을 측정하고, 교정으로 얻은 하중-출력 관계를 적용해 축력으로 환산합니다. 볼트가 늘어난 만큼 출력이 변하는 원리입니다.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q"><span>볼트 헤드에 구멍을 내는 이유는 무엇인가요?</span>
+          <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="faq-a"><p>게이지를 볼트 축 방향 위치에 넣고 배선을 헤드 쪽으로 빼기 위해서입니다. 구멍 안에 넣으면 게이지가 외부 충격과 환경에서 보호되고, 볼트를 조립하는 면에는 변화가 거의 없습니다.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q"><span>케이블 인출부를 수지로 실링하는 이유는 무엇인가요?</span>
+          <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="faq-a"><p>게이지와 배선부는 습기와 이물에 약합니다. 수지로 구멍을 채워 방습하고, 리드선이 당겨져도 게이지에 힘이 가지 않도록 고정합니다. 인출부는 센서 볼트에서 불량이 가장 많이 생기는 곳입니다.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q"><span>제작한 볼트는 교정이 필요한가요?</span>
+          <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="faq-a"><p>필요합니다. 인장 시험기 등으로 하중을 단계적으로 가하며 출력을 기록해 감도(하중당 출력)와 직선성을 확인합니다. 볼트마다 편차가 있으므로 개별 교정 데이터를 함께 관리합니다.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q"><span>어떤 볼트 규격으로 제작할 수 있나요?</span>
+          <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="faq-a"><p>볼트 지름, 길이, 강도 등급, 필요한 측정 범위에 따라 가능 여부와 게이지 선정이 달라집니다. 사용할 볼트의 규격과 목표 축력 범위, 설치 환경을 알려주시면 제작 가능 여부와 구성을 검토해 드립니다.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q"><span>볼트를 여러 개 만들 때 관리 포인트는 무엇인가요?</span>
+          <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="faq-a"><p>볼트와 케이블에 번호를 붙여 일대일로 관리하고, 완성 후 개별 교정 데이터와 함께 인도합니다. 케이블은 결속해 정리하면 이동과 설치 중 파손을 줄일 수 있습니다.</p></div>
+      </details>
+    </div>
+  </div>
+
+  <p style="font-size:14px; color:var(--text-mute); margin-bottom:16px;">관련 기술 자료 더 보기:</p>
+  <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom:48px;">
+    <a href="bolt-tension.html" style="padding:8px 16px; background:var(--bg-card); border:1px solid var(--line); border-radius:999px; font-size:13px; color:var(--text-dim); text-decoration:none;">→ 축력 측정 볼트 센서</a>
+    <a href="custom-sensor.html" style="padding:8px 16px; background:var(--bg-card); border:1px solid var(--line); border-radius:999px; font-size:13px; color:var(--text-dim); text-decoration:none;">→ 커스텀 센서 제작</a>
+    <a href="strain-gauge.html" style="padding:8px 16px; background:var(--bg-card); border:1px solid var(--line); border-radius:999px; font-size:13px; color:var(--text-dim); text-decoration:none;">→ 스트레인게이지</a>
+    <a href="strain-gauge-bonding.html" style="padding:8px 16px; background:var(--bg-card); border:1px solid var(--line); border-radius:999px; font-size:13px; color:var(--text-dim); text-decoration:none;">→ 스트레인게이지 부착</a>
+    <a href="daq-system.html" style="padding:8px 16px; background:var(--bg-card); border:1px solid var(--line); border-radius:999px; font-size:13px; color:var(--text-dim); text-decoration:none;">→ DAQ 데이터 수집 시스템</a>
+    <a href="telemetry.html" style="padding:8px 16px; background:var(--bg-card); border:1px solid var(--line); border-radius:999px; font-size:13px; color:var(--text-dim); text-decoration:none;">→ 텔레메트리 시스템</a>
+    <a href="field-service.html" style="padding:8px 16px; background:var(--bg-card); border:1px solid var(--line); border-radius:999px; font-size:13px; color:var(--text-dim); text-decoration:none;">→ 현장 계측 서비스</a>
+    
+  </div>
+
+  <div style="padding:48px 40px; background:linear-gradient(135deg,var(--orange-tint) 0%,var(--white) 60%); border:1px solid var(--orange-line); border-radius:var(--radius); text-align:center;">
+    <div style="font-family:'Pretendard',sans-serif; font-size:11px; font-weight:700; color:var(--accent); letter-spacing:0.1em; margin-bottom:12px;">CONTACT US</div>
+    <h3 style="font-size:24px; font-weight:800; color:var(--charcoal); margin-bottom:12px;">축력 볼트 센서 제작 문의</h3>
+    <p style="font-size:15px; color:var(--text-dim); margin-bottom:28px; max-width:520px; margin-left:auto; margin-right:auto;">체결력 측정용 센서 볼트가 필요하시면 볼트 규격과 측정 범위를 알려주세요. 제작, 교정, 계측 구성까지 함께 검토해 견적과 함께 안내해 드립니다.</p>
+    <div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap;">
+      <a href="../contact.html" class="btn btn-primary">문의하기 →</a>
+      <a href="tel:031-680-1225" class="btn btn-secondary" style="display:inline-flex; align-items:center; gap:6px;">031-680-1225</a>
+    </div>
+    <p style="font-size:13px; color:var(--text-mute); margin:18px 0 0;">wgjeon@cndtec.co.kr</p>
+  </div>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-row">
+      <div class="footer-brand">
+        <img src="../assets/images/cnd-logo-dark.svg" alt="CND TECH 씨앤디테크" class="brand-logo-dark" width="260" height="46">
+        <span style="display:none; font-family:'Pretendard',sans-serif; font-weight:700; font-size:16px; color:#fff">CND TECH</span>
+        <p>시험·계측 토탈 솔루션. 25년 이상 경력 엔지니어의 현장 경험으로, 측정의 정확도를 책임집니다.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col"><h5>COMPANY</h5><ul><li><a href="../about.html">회사소개</a></li><li><a href="../products.html">사업분야</a></li><li><a href="../projects.html">주요실적</a></li></ul></div>
+        <div class="footer-col"><h5>RESOURCES</h5><ul><li><a href="residual-stress.html">잔류응력 측정</a></li><li><a href="peening-residual-stress.html">피닝 잔류응력 측정</a></li><li><a href="welding-residual-stress.html">용접 잔류응력 측정</a></li><li><a href="heat-treatment-residual-stress.html">열처리 잔류응력 측정</a></li></ul></div>
+        <div class="footer-col"><h5>CONTACT</h5><ul><li><a href="tel:031-680-1225">031-680-1225</a></li><li><a href="mailto:wgjeon@cndtec.co.kr">wgjeon@cndtec.co.kr</a></li><li><a href="https://candj.tistory.com/" target="_blank" rel="noopener">Tistory Blog</a></li></ul></div>
+      </div>
+    </div>
+    <div class="footer-meta"><span>© 2026 CNDTECH (씨앤디테크) · 경기도 화성시 동탄영천로 131 코너원스마트타워 1018호 · TEL 031-680-1225 · wgjeon@cndtec.co.kr</span></div>
+  </div>
+</footer>
+
+<script>
+// 언어 토글
+const langBtns = document.querySelectorAll('.lang-btn');
+const setLang = (lang) => {
+  document.documentElement.setAttribute('lang', lang);
+  document.querySelectorAll('[data-ko]').forEach(el => { const t = el.getAttribute('data-' + lang); if (t) el.innerHTML = t; });
+  langBtns.forEach(b => b.classList.toggle('active', b.dataset.lang === lang));
+  try { localStorage.setItem('cndtec-lang', lang); } catch(e) {}
+};
+langBtns.forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+try { const saved = localStorage.getItem('cndtec-lang'); if (saved) setLang(saved); } catch(e) {}
+
+// 모바일 메뉴
+const menuBtn = document.getElementById('menuBtn');
+const mobileNav = document.getElementById('mobileNav');
+const navClose = document.getElementById('navClose');
+if (menuBtn && mobileNav) {
+  menuBtn.addEventListener('click', () => mobileNav.classList.add('open'));
+  navClose && navClose.addEventListener('click', () => mobileNav.classList.remove('open'));
+  mobileNav.addEventListener('click', e => { if (e.target === mobileNav) mobileNav.classList.remove('open'); });
+}
+
+// Fade-in observer
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+}, { threshold: 0.08 });
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+</script>
+<script src="../js/main.js"></script>
+</body>
+</html>

@@ -480,4 +480,25 @@
     <priority>0.7</priority>
   </url>
 
+  <url>
+    <loc>https://www.cndtec.co.kr/resources/appliance-control-pcb-strain.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://www.cndtec.co.kr/resources/traffic-signal-pole-strain.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://www.cndtec.co.kr/resources/strain-gauge-bolt-fabrication.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
 </urlset>
