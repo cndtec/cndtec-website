@@ -598,3 +598,8 @@ SEO 적용사항:
 - 신규 `resources/hbk-mx1615-strain-daq.html` (사진 10장 `assets/images/mx1615/`). 사양 출처: HBK 공개 MX1615B 제품 페이지(데이터시트 PDF는 robots 차단으로 미사용).
 - 고객 정보 보호: 제3사 라벨·명판·기판 문구는 블러, 노트북 바탕화면 사진은 우측 크롭. 캡션에 고객명·결과값 없음.
 - 등록: index, daq-telemetry-systems 허브(ItemList 6), sitemap, rss, llms.txt.
+
+## 2026-12-24 MMF M312B 기술자료 페이지 (로컬, 미푸시)
+- 신규 `resources/mmf-m312b-vibrometra-usb.html`. 사양·VibroMetra 라이선스 옵션 출처: MMF 공개 제품 페이지(mmf.de/en/product/m312b). 데이터시트 PDF는 미사용. 제품 사진은 다운로드 불가로 미포함.
+- 등록: resources/index.html, category/noise-vibration-measurement.html(ItemList 12), sitemap, rss, llms.txt. FAQ 6개.
+- M312B 페이지 재작성: 사용자 제공 공식 PDF 5종(M312B/VM-REC/VM-OCT/KS48C 데이터시트, MMF 2026/27 단축 카탈로그) 기준. 모듈별 추천 구성·센서 비교·M312B 수량 표 추가, FAQ 9개. mmf-accelerometer.html KS48C 하한 주파수를 데이터시트 값 0.07 Hz로 정정.

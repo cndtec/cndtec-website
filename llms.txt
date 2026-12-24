@@ -20,6 +20,7 @@
 - [스트레인게이지](https://www.cndtec.co.kr/resources/strain-gauge.html)
 - [DAQ 데이터수집장치](https://www.cndtec.co.kr/resources/daq-system.html)
 - [HBK MX1615 스트레인게이지 전용 DAQ](https://www.cndtec.co.kr/resources/hbk-mx1615-strain-daq.html)
+- [MMF M312B USB 진동 측정 인터페이스: 사양과 VibroMetra 모듈별 추천 구성](https://www.cndtec.co.kr/resources/mmf-m312b-vibrometra-usb.html)
 - [텔레메트리 시스템](https://www.cndtec.co.kr/resources/telemetry.html)
 - [축력 볼트 센서 제작](https://www.cndtec.co.kr/resources/bolt-tension.html)
 
