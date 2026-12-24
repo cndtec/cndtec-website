@@ -608,3 +608,7 @@ SEO 적용사항:
 - resources/index.html + category 허브 7개: 카드 제목에 제품종류/브랜드 명시, 카드 상단에 자료 유형 배지(제품·시스템/원리·선정 가이드/측정 사례/샘플 데이터/규격·기준) 추가, index에 자료 유형 필터 추가. data-type 속성 사용.
 - index 센서 그룹의 MMF 가속도센서 중복 카드 제거(소음·진동 그룹에 유지).
 - vm100.html, rotor-balancing.html, gtdl.html title/og/headline/H1 제품종류 명시.
+
+## 2026-12-25 목록 카드 줄맞춤 + 히어로 잔류응력 사진 (로컬, 미푸시)
+- resources/index.html·category 허브: 카드 배지 1줄(말줄임), 제목 2줄 기준 높이, 설명 4줄 고정, 더보기 링크 하단 정렬.
+- assets/images/hero/residual-stress.jpg: mts-field-01 원본에서 MTS3000 전체가 보이도록 재합성(1400x600, 좌우상하 블러 확장). index.html lp-t1 object-position 50% 50%.
