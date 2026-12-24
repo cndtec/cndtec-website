@@ -10,6 +10,12 @@
 ## 사업분야·제품
 - [제품·사업분야](https://www.cndtec.co.kr/products.html): DAQ·데이터로거, 스트레인게이지, 잔류응력 측정, 센서, 커스텀 센서, 텔레메트리, 진동·소음, 현장 계측 용역
 - [잔류응력 측정 (ASTM E837)](https://www.cndtec.co.kr/resources/residual-stress.html)
+- [링코어(Ring Core) 잔류응력 측정](https://www.cndtec.co.kr/resources/mts3000-ringcore.html)
+- [쇼트피닝 알루미늄 잔류응력 샘플 데이터](https://www.cndtec.co.kr/resources/shot-peened-aluminum-residual-stress.html)
+- [알루미늄 용접부 잔류응력 샘플 데이터](https://www.cndtec.co.kr/resources/aluminum-weld-residual-stress.html)
+- [응력제거 열처리 티타늄 잔류응력 샘플 데이터](https://www.cndtec.co.kr/resources/titanium-stress-relief-residual-stress.html)
+- [폴리머 소재 잔류응력 샘플 데이터와 해석 한계](https://www.cndtec.co.kr/resources/polymer-residual-stress-sample.html)
+- [딥롤링 단조품 잔류응력 샘플 데이터](https://www.cndtec.co.kr/resources/deep-rolled-forging-residual-stress.html)
 - [PCB 스트레인 측정 (IPC/JEDEC-9704A)](https://www.cndtec.co.kr/resources/pcb-stress.html)
 - [스트레인게이지](https://www.cndtec.co.kr/resources/strain-gauge.html)
 - [DAQ 데이터수집장치](https://www.cndtec.co.kr/resources/daq-system.html)

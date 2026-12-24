@@ -5,8 +5,50 @@
 <link>https://www.cndtec.co.kr/resources/index.html</link>
 <description>잔류응력·스트레인게이지·진동·토크·DAQ 등 계측 기술자료 업데이트 피드</description>
 <language>ko</language>
-<lastBuildDate>Sun, 08 Nov 2026 00:00:00 +0900</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0900</lastBuildDate>
 <atom:link href="https://www.cndtec.co.kr/rss.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>딥롤링 단조품(ASTM A182 F22) 잔류응력 측정 샘플 데이터</title>
+<link>https://www.cndtec.co.kr/resources/deep-rolled-forging-residual-stress.html</link>
+<guid isPermaLink="true">https://www.cndtec.co.kr/resources/deep-rolled-forging-residual-stress.html</guid>
+<pubDate>Thu, 24 Dec 2026 00:00:00 +0900</pubDate>
+<description>딥롤링(Deep Rolling)한 단조 강재 ASTM A182 F22의 홀드릴링 깊이별 잔류응력 샘플 데이터. 약 1 mm 깊이까지 강한 압축이 유지되는 분포를 정리했습니다.</description>
+</item>
+<item>
+<title>폴리머(플라스틱) 소재 잔류응력 홀드릴링 측정 샘플 데이터와 해석 한계</title>
+<link>https://www.cndtec.co.kr/resources/polymer-residual-stress-sample.html</link>
+<guid isPermaLink="true">https://www.cndtec.co.kr/resources/polymer-residual-stress-sample.html</guid>
+<pubDate>Thu, 24 Dec 2026 00:00:00 +0900</pubDate>
+<description>폴리머 시편에 ASTM E837 홀드릴링을 적용한 샘플 데이터. 변형률은 크지만 응력은 작게 계산되는 이유와 점탄성 소재에서의 해석 한계를 정리했습니다.</description>
+</item>
+<item>
+<title>응력제거 열처리 티타늄 부품 잔류응력 측정 샘플 데이터</title>
+<link>https://www.cndtec.co.kr/resources/titanium-stress-relief-residual-stress.html</link>
+<guid isPermaLink="true">https://www.cndtec.co.kr/resources/titanium-stress-relief-residual-stress.html</guid>
+<pubDate>Thu, 24 Dec 2026 00:00:00 +0900</pubDate>
+<description>응력제거 열처리한 티타늄 시편의 ASTM E837 홀드릴링 깊이별 잔류응력 샘플 데이터. 값이 불확도 수준(±8 MPa)으로 낮은 경우의 해석 방법을 정리했습니다.</description>
+</item>
+<item>
+<title>알루미늄 용접부 잔류응력 측정 샘플 데이터 — 홀드릴링 깊이별 분포</title>
+<link>https://www.cndtec.co.kr/resources/aluminum-weld-residual-stress.html</link>
+<guid isPermaLink="true">https://www.cndtec.co.kr/resources/aluminum-weld-residual-stress.html</guid>
+<pubDate>Thu, 24 Dec 2026 00:00:00 +0900</pubDate>
+<description>6 mm 알루미늄 용접 시편의 ASTM E837 홀드릴링 깊이별 잔류응력 샘플 데이터. 표면 인장에서 압축 피크로 바뀌는 분포와 해석 시 주의점을 정리했습니다.</description>
+</item>
+<item>
+<title>쇼트피닝 알루미늄(EN AW 5186 H111) 잔류응력 측정 샘플 데이터</title>
+<link>https://www.cndtec.co.kr/resources/shot-peened-aluminum-residual-stress.html</link>
+<guid isPermaLink="true">https://www.cndtec.co.kr/resources/shot-peened-aluminum-residual-stress.html</guid>
+<pubDate>Thu, 24 Dec 2026 00:00:00 +0900</pubDate>
+<description>쇼트피닝한 알루미늄 EN AW 5186 H111의 ASTM E837 홀드릴링 깊이별 잔류응력 샘플 데이터. 압축 피크와 압축층 깊이, 해석 시 주의점을 정리했습니다.</description>
+</item>
+<item>
+<title>링코어(Ring Core) 잔류응력 측정법 — MTS3000 RINGCORE 원리와 적용</title>
+<link>https://www.cndtec.co.kr/resources/mts3000-ringcore.html</link>
+<guid isPermaLink="true">https://www.cndtec.co.kr/resources/mts3000-ringcore.html</guid>
+<pubDate>Thu, 24 Dec 2026 00:00:00 +0900</pubDate>
+<description>링코어(Ring Core) 잔류응력 측정법의 원리와 MTS3000 RINGCORE 장비 구성, 홀드릴링과의 차이를 정리했습니다. 최대 약 5 mm 깊이의 대형 단조·주조품 측정에 적합합니다.</description>
+</item>
 <item>
 <title>고온용 스트레인게이지 (High-Temperature Strain Gauge) - HBK·TML 제품 비교</title>
 <link>https://www.cndtec.co.kr/resources/high-temperature-strain-gauge.html</link>

@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>링코어(Ring Core) 잔류응력 측정법 — 원리·장비·홀드릴링 비교 | 씨앤디테크</title>
+<meta name="description" content="링코어(Ring Core) 잔류응력 측정법의 원리와 MTS3000 RINGCORE 장비 구성, 홀드릴링과의 차이를 정리했습니다. 최대 약 5 mm 깊이의 대형 단조·주조품 측정에 적합합니다." />
+<link rel="canonical" href="https://www.cndtec.co.kr/resources/mts3000-ringcore.html" />
+<meta property="og:title" content="링코어(Ring Core) 잔류응력 측정법 — 원리·장비·홀드릴링 비교 | 씨앤디테크" />
+<meta property="og:description" content="링코어(Ring Core) 잔류응력 측정법의 원리와 MTS3000 RINGCORE 장비 구성, 홀드릴링과의 차이를 정리했습니다. 최대 약 5 mm 깊이의 대형 단조·주조품 측정에 적합합니다." />
+<meta property="og:type" content="article" />
+<meta property="og:image" content="https://www.cndtec.co.kr/assets/images/cnd-logo-400.png" />
+<meta property="og:image:width" content="400" />
+<meta property="og:image:alt" content="CND TECH 씨앤디테크 로고" />
+<meta property="og:url" content="https://www.cndtec.co.kr/resources/mts3000-ringcore.html" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+<link rel="stylesheet" href="../css/style.css?v=9">
+<style>
+body, .container, p, h1, h2, h3, h4, h5, span, div, li, td, th, button, a {
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Malgun Gothic', sans-serif;
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "링코어(Ring Core) 잔류응력 측정법 — MTS3000 RINGCORE 원리와 적용",
+  "description": "링코어(Ring Core) 잔류응력 측정법의 원리와 MTS3000 RINGCORE 장비 구성, 홀드릴링과의 차이를 정리했습니다. 최대 약 5 mm 깊이의 대형 단조·주조품 측정에 적합합니다.",
+  "author": {
+    "@type": "Organization",
+    "name": "씨앤디테크",
+    "url": "https://www.cndtec.co.kr"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "씨앤디테크",
+    "url": "https://www.cndtec.co.kr"
+  },
+  "datePublished": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "inLanguage": "ko",
+  "keywords": "링코어, Ring Core, 링코어 잔류응력, MTS3000 RINGCORE, 잔류응력 측정, 홀드릴링 비교, 대형 단조품, SINT"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "링코어법과 홀드릴링법은 무엇이 다른가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "홀드릴링은 작은 홀을 가공해 얕은 영역(약 1~2 mm)의 응력을 구하고, 링코어는 로제트 둘레 환형 홈을 가공해 최대 약 5 mm 깊이까지, 홀드릴링의 3~4배 감도로 측정합니다. 대신 가공 손상이 더 큽니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "링코어 측정은 ASTM E837을 따르나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아닙니다. ASTM E837은 홀드릴링법을 다루며 링코어는 별도의 절차입니다. 링코어 측정은 SINT 시스템 사양과 해당 해석 방법(Differential, Incremental, Integral)에 따릅니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "링코어는 어떤 부품에 쓰나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "주로 대형 단조품과 주조품, 두꺼운 구조물처럼 표면에서 수 mm 깊이까지의 응력 분포가 필요하거나, 홀드릴링 감도가 부족한 부품에 쓰입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "측정 후 부품에는 어떤 흔적이 남나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "내경 14 mm, 외경 18 mm의 환형 홈이 최대 5 mm 깊이로 남습니다. 홀드릴링보다 흔적이 크므로 큰 부품에서 보수 가능한 위치를 선택해야 합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "링코어 시스템은 어떻게 구성되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "기계 가공 장치(밀링 커터·카메라·레이저 정렬), 전자 제어부(스텝 모터), 디지털 변형률 앰프, 그리고 제어·수집용 RSM-RC와 해석용 EVAL-RC 소프트웨어로 구성됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "측정 용역과 장비 도입 중 무엇을 상담할 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "대상 부품의 크기·소재·필요 깊이를 알려 주시면 홀드릴링과 링코어 중 적합한 방법을 검토하고, 장비 도입 상담도 함께 진행합니다."
+      }
+    }
+  ]
+}
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B25Y10FQK1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B25Y10FQK1');
+</script>
+<style>
+/* ── 페이지 전용 스타일 ── */
+.rs-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 32px 0;
+}
+@media (max-width: 640px) {
+  .rs-stat-grid { grid-template-columns: 1fr; }
+}
+.rs-stat-card {
+  padding: 24px 20px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  text-align: center;
+}
+.rs-stat-card .stat-val {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1;
+  margin-bottom: 6px;
+}
+.rs-stat-card .stat-label {
+  font-size: 12px;
+  color: var(--text-mute);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+.rs-section { margin: 56px 0; }
+.rs-section-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--charcoal);
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--line);
+}
+.rs-section-title span {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 11px;
+  color: var(--accent);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  display: block;
+  margin-bottom: 4px;
+}
+.rs-step-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin: 24px 0;
+}
+@media (max-width: 640px) {
+  .rs-step-grid { grid-template-columns: 1fr; }
+}
+.rs-step {
+  padding: 24px 20px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  position: relative;
+}
+.rs-step .step-num {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: 0.08em;
+  margin-bottom: 8px;
+}
+.rs-step h4 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--charcoal);
+  margin-bottom: 8px;
+}
+.rs-step p {
+  font-size: 13px;
+  color: var(--text-dim);
+  line-height: 1.65;
+  margin: 0;
+}
+.rs-img-wrap {
+  margin: 24px 0;
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--line);
+}
+.rs-img-wrap img {
+  width: 100%;
+  display: block;
+}
+.rs-img-caption {
+  font-size: 12px;
+  color: var(--text-mute);
+  text-align: center;
+  padding: 10px 16px;
+  background: var(--bg-card);
+  border-top: 1px solid var(--line);
+}
+.rs-img-duo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin: 24px 0;
+}
+@media (max-width: 640px) {
+  .rs-img-duo { grid-template-columns: 1fr; }
+}
+.rs-feature-list {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.rs-feature-list li {
+  padding: 12px 16px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  font-size: 14px;
+  color: var(--text-dim);
+  line-height: 1.6;
+}
+.rs-feature-list li strong {
+  color: var(--charcoal);
+  font-weight: 600;
+}
+.rs-spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  font-size: 14px;
+}
+.rs-spec-table th, .rs-spec-table td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+}
+.rs-spec-table th {
+  background: var(--bg-card);
+  font-weight: 600;
+  color: var(--charcoal);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  width: 36%;
+}
+.rs-spec-table td {
+  color: var(--text-dim);
+  font-family: 'Pretendard', sans-serif;
+  font-size: 13px;
+}
+.rs-app-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px 0;
+}
+.rs-app-tag {
+  padding: 8px 16px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 13px;
+  color: var(--text-dim);
+  font-weight: 500;
+}
+.rs-service-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin: 20px 0;
+}
+@media (max-width: 640px) {
+  .rs-service-grid { grid-template-columns: 1fr; }
+}
+.rs-service-card {
+  padding: 28px 24px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.rs-faq { margin: 20px 0; }
+.rs-faq-item {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--line);
+}
+.rs-faq-item:last-child { border-bottom: none; }
+.rs-faq-q {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--charcoal);
+  margin-bottom: 10px;
+  display: flex;
+  gap: 10px;
+}
+.rs-faq-q::before {
+  content: "Q";
+  font-family: 'Pretendard', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--accent);
+  background: var(--orange-tint);
+  padding: 2px 6px;
+  border-radius: 4px;
+  flex-shrink: 0;
+  margin-top: 2px;
+  letter-spacing: 0;
+}
+.rs-faq-a {
+  font-size: 14px;
+  color: var(--text-dim);
+  line-height: 1.75;
+  padding-left: 30px;
+}
+.rs-reason-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 24px 0;
+}
+@media (max-width: 640px) {
+  .rs-reason-grid { grid-template-columns: 1fr; }
+}
+.rs-reason-card {
+  padding: 24px 20px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--accent);
+  border-radius: var(--radius);
+}
+.rs-reason-card .reason-num {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1;
+  margin-bottom: 10px;
+}
+.rs-reason-card h4 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--charcoal);
+  margin-bottom: 8px;
+}
+.rs-reason-card p {
+  font-size: 13px;
+  color: var(--text-dim);
+  line-height: 1.65;
+  margin: 0;
+}
+
+.sx-note{margin:24px 0;padding:18px 20px;background:var(--orange-tint);border:1px solid var(--orange-line);border-radius:var(--radius);font-size:13.5px;color:var(--text-dim);line-height:1.75;}
+.sx-note strong{color:var(--charcoal);}
+.sx-data{width:100%;border-collapse:collapse;margin:16px 0;font-size:13px;}
+.sx-data th,.sx-data td{padding:10px 12px;text-align:right;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums;}
+.sx-data th{background:var(--bg-card);font-weight:600;color:var(--charcoal);font-size:12px;}
+.sx-data th:first-child,.sx-data td:first-child{text-align:left;}
+.sx-data td{color:var(--text-dim);}
+.sx-scroll{overflow-x:auto;}
+.sx-faq{display:flex;flex-direction:column;gap:8px;margin:20px 0;}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://www.cndtec.co.kr/"}, {"@type": "ListItem", "position": 2, "name": "기술자료", "item": "https://www.cndtec.co.kr/resources/"}, {"@type": "ListItem", "position": 3, "name": "잔류응력 측정", "item": "https://www.cndtec.co.kr/resources/category/residual-stress-measurement.html"}, {"@type": "ListItem", "position": 4, "name": "링코어(Ring Core) 잔류응력 측정법 — MTS3000 RINGCORE 원리와 적용", "item": "https://www.cndtec.co.kr/resources/mts3000-ringcore.html"}]}
+</script>
+<link rel="stylesheet" href="../css/resource-unify.css?v=1">
+</head>
+<body>
+<div class="bg-grid"></div>
+<div class="bg-orange-glow"></div>
+
+<header>
+  <div class="nav">
+    <a href="../index.html" class="brand">
+      <img src="../assets/images/cnd-logo-dark.svg" alt="CND TECH 씨앤디테크" class="brand-logo brand-logo-full" width="229" height="40"><img src="../assets/images/cnd-logo-dark-compact.svg" alt="" aria-hidden="true" class="brand-logo brand-logo-compact" width="180" height="30">
+      <span style="display:none; align-items:center; gap:6px; font-family:'Pretendard',sans-serif; font-weight:700; font-size:18px; color:var(--charcoal)"><span style="color:var(--accent)">CND</span> TECH</span>
+    </a>
+    <nav class="nav-links">
+      <a href="../about.html" data-ko="회사소개" data-en="About">회사소개</a>
+      <a href="../products.html" data-ko="사업분야·제품" data-en="Products">사업분야·제품</a>
+      <a href="../projects.html" data-ko="주요실적" data-en="Projects">주요실적</a>
+      <a href="index.html" class="page-active" data-ko="기술자료" data-en="Resources">기술자료</a>
+      <a href="../index.html#blog" data-ko="블로그" data-en="Blog">블로그</a>
+      <a href="../contact.html" data-ko="문의" data-en="Contact">문의</a>
+    </nav>
+    <div class="nav-cta">
+      <div class="lang-toggle">
+        <button class="lang-btn active" data-lang="ko">KO</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <a href="../contact.html" class="btn btn-primary" data-ko="문의하기" data-en="Contact Us">문의하기 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+      <button class="menu-toggle" id="menuBtn" aria-label="메뉴"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+    </div>
+  </div>
+<nav class="mobile-subnav" aria-label="모바일 카테고리 메뉴">
+  <a href="../about.html">회사소개</a>
+  <a href="../products.html">사업분야·제품</a>
+  <a href="../projects.html">주요실적</a>
+  <a href="index.html" class="pill-active">기술자료</a>
+  <a href="../index.html#blog">블로그</a>
+  <a href="../contact.html">문의</a>
+</nav>
+</header>
+<div class="mobile-nav" id="mobileNav">
+  <div class="mobile-nav-panel">
+    <button class="mobile-nav-close" id="navClose"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+    <a href="../about.html">회사소개</a><a href="../products.html">사업분야·제품</a><a href="../projects.html">주요실적</a><a href="index.html">기술자료</a><a href="../index.html#blog">블로그</a><a href="../contact.html">문의</a>
+    <div class="nav-divider"></div>
+    <a href="../contact.html" class="btn btn-primary" style="justify-content:center; margin-top:8px">문의하기</a>
+  </div>
+</div>
+
+<main style="max-width:860px; margin:0 auto; padding:100px 24px 80px;">
+
+  <nav style="font-size:13px; color:var(--text-mute); margin-bottom:32px;">
+    <a href="../index.html" style="color:var(--text-mute); text-decoration:none;">홈</a>
+    <span style="margin:0 8px;">›</span>
+    <a href="index.html" style="color:var(--text-mute); text-decoration:none;">기술자료</a>
+    <span style="margin:0 8px;">›</span>
+    <span style="color:var(--charcoal);">링코어 잔류응력 측정</span>
+  </nav>
+
+  <div style="margin-bottom:48px;">
+    <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px; letter-spacing:0.06em;">RING CORE · MTS3000 · SINT</div>
+    <h1 style="font-size:clamp(28px,5vw,42px); font-weight:800; color:var(--charcoal); line-height:1.2; margin-bottom:20px;">링코어(Ring Core) 잔류응력 측정<br><span style="color:var(--accent);">MTS3000 RINGCORE 원리와 적용</span></h1>
+    <p style="font-size:17px; color:var(--text-dim); line-height:1.75; max-width:700px;">링코어법은 특수 로제트 둘레에 환형 홈을 가공해 코어를 응력에서 분리하고, 이때 이완되는 변형률로 잔류응력을 구하는 반파괴 측정법입니다. 홀드릴링보다 감도가 높고 깊이 약 5 mm까지 측정할 수 있어 대형 단조·주조품에 쓰입니다.</p>
+  </div>
+
+  <div class="rs-stat-grid">
+    <div class="rs-stat-card">
+      <div class="stat-val">~5 mm</div>
+      <div class="stat-label">측정 깊이<br>(0.25~5.0 mm)</div>
+    </div>
+    <div class="rs-stat-card">
+      <div class="stat-val">3~4배</div>
+      <div class="stat-label">홀드릴링 대비 감도<br>(SINT 브로셔 기준)</div>
+    </div>
+    <div class="rs-stat-card">
+      <div class="stat-val">Ø14 / Ø18</div>
+      <div class="stat-label">환형 홈 내경 / 외경 [mm]<br>가공 깊이 5 mm</div>
+    </div>
+  </div>
+
+  <div class="rs-section">
+    <h2 class="rs-section-title"><span>PRINCIPLE</span>링코어법의 원리</h2>
+    <p style="font-size:15px; color:var(--text-dim); line-height:1.8; margin-bottom:18px;">시편 표면에 3중 중첩 그리드(three-overlapped-grid) 특수 로제트를 붙이고, 로제트를 둘러싸는 환형 홈을 속이 빈 밀링 커터로 단계적으로 깊게 가공합니다. 홈이 깊어질수록 안쪽 코어가 주변 응력에서 풀려나며 이완 변형률이 생기고, 이를 깊이별로 기록해 해석하면 균일 응력과 깊이에 따라 변하는 비균일 응력을 모두 구할 수 있습니다.</p>
+    <div class="rs-img-duo">
+    <div class="rs-img-wrap" style="margin:0;">
+      <img src="../assets/images/ringcore/ringcore-annular-groove.jpg" alt="Ring core annular groove around rosette" loading="lazy">
+      <div class="rs-img-caption">로제트 둘레의 환형 홈 가공 — 출처: SINT Technology</div>
+    </div>
+    <div class="rs-img-wrap" style="margin:0;">
+      <img src="../assets/images/ringcore/ringcore-geometry-diagram.jpg" alt="Ring core geometry diagram D d h SGR" loading="lazy">
+      <div class="rs-img-caption">링코어 기하 개요 (D, d, 깊이 h, 게이지 SGR) — 출처: SINT Technology</div>
+    </div>
+    </div>
+    <ul class="rs-feature-list">
+      <li><strong>측정 깊이</strong> — 프로파일 깊이 약 5 mm까지(측정 범위 0.25~5.0 mm)로, 홀드릴링보다 깊은 영역의 응력 분포를 볼 수 있습니다.</li>
+      <li><strong>높은 감도</strong> — 홀드릴링 대비 3~4배의 감도를 가져 낮은 응력이나 얇은 신호 구분에 유리합니다.</li>
+      <li><strong>편심 영향 감소</strong> — 홈 가공 중 편심 오차가 서로 보상되어 홀드릴링보다 편심의 영향이 작습니다.</li>
+      <li><strong>반파괴</strong> — 환형 홈(내경 14 mm, 외경 18 mm, 깊이 5 mm)이 남으므로 홀드릴링보다 손상은 크지만 큰 부품에서는 보수 가능한 범위입니다.</li>
+    </ul>
+  </div>
+  <div class="rs-section">
+    <h2 class="rs-section-title"><span>COMPARE</span>홀드릴링과 링코어 비교</h2>
+    <table class="rs-spec-table">
+      <tbody>
+        <tr><th>구분</th><td><strong>홀드릴링</strong> (MTS3000-Restan)</td><td><strong>링코어</strong> (MTS3000 RINGCORE)</td></tr>
+        <tr><th>가공 형상</th><td>작은 홀(직경 약 1.7~1.9 mm)</td><td>환형 홈(내경 Ø14 / 외경 Ø18 mm)</td></tr>
+        <tr><th>측정 깊이</th><td>SINT 샘플 기준 총 1.2~2.0 mm</td><td>약 5 mm</td></tr>
+        <tr><th>감도</th><td>기준</td><td>홀드릴링의 3~4배</td></tr>
+        <tr><th>손상 정도</th><td>매우 작음</td><td>상대적으로 큼</td></tr>
+        <tr><th>적용 규격</th><td>ASTM E837</td><td>E837 적용 범위 밖(별도 절차)</td></tr>
+        <tr><th>주 대상</th><td>일반 부품, 표면처리층, 용접부</td><td>대형 단조·주조품, 두꺼운 부품</td></tr>
+      </tbody>
+    </table>
+    <div class="sx-note"><strong>선택 기준</strong> — 표면에서 1~2 mm 이내의 응력이 필요하고 손상을 최소화해야 하면 홀드릴링, 더 깊은 분포가 필요하거나 큰 단조·주조품에서 높은 감도가 필요하면 링코어가 적합합니다. 링코어는 ASTM E837의 적용 범위가 아니므로 측정 절차와 해석 방법은 SINT 시스템 사양에 따릅니다.</div>
+  </div>
+  <div class="rs-section">
+    <h2 class="rs-section-title"><span>SYSTEM</span>시스템 구성</h2>
+    <div class="rs-img-wrap">
+      <img src="../assets/images/ringcore/ringcore-system-configuration.jpg" alt="MTS3000 RINGCORE system configuration" loading="lazy">
+      <div class="rs-img-caption">기계 가공 장치·전자 제어부·디지털 변형률 앰프·PC 구성 — 출처: SINT Technology</div>
+    </div>
+    <div class="rs-step-grid">
+      <div class="rs-step">
+        <div class="step-num">01 · MECHANICAL</div>
+        <h4>기계 가공 장치</h4>
+        <p>속이 빈 밀링 커터로 환형 홈을 가공하며, 디지털 카메라와 서로 직각인 두 레이저 빔으로 로제트 중심을 정렬합니다.</p>
+      </div>
+      <div class="rs-step">
+        <div class="step-num">02 · ELECTRONIC</div>
+        <h4>전자 제어부</h4>
+        <p>스텝 모터로 이송량을 제어하며 영점 설정을 지원합니다.</p>
+      </div>
+      <div class="rs-step">
+        <div class="step-num">03 · AMPLIFIER</div>
+        <h4>디지털 변형률 앰프</h4>
+        <p>로제트 세 채널의 이완 변형률을 단계별로 수집합니다.</p>
+      </div>
+      <div class="rs-step">
+        <div class="step-num">04 · SOFTWARE</div>
+        <h4>RSM-RC · EVAL-RC</h4>
+        <p>RSM-RC는 장치 제어와 데이터 수집, EVAL-RC는 응력 해석을 담당합니다.</p>
+      </div>
+    </div>
+    <div class="rs-img-duo">
+    <div class="rs-img-wrap" style="margin:0;">
+      <img src="../assets/images/ringcore/ringcore-unit-on-forging.jpg" alt="MTS3000 RINGCORE unit mounted on a forging" loading="lazy">
+      <div class="rs-img-caption">대형 단조품에 장착한 링코어 가공 장치 — 출처: SINT Technology</div>
+    </div>
+    <div class="rs-img-wrap" style="margin:0;">
+      <img src="../assets/images/ringcore/ringcore-laser-centering.jpg" alt="Laser beams for rosette centering on ring core" loading="lazy">
+      <div class="rs-img-caption">두 레이저 빔으로 로제트 중심 정렬 — 출처: SINT Technology</div>
+    </div>
+    </div>
+  </div>
+  <div class="rs-section">
+    <h2 class="rs-section-title"><span>ROSETTE</span>로제트와 설치 도구</h2>
+    <p style="font-size:15px; color:var(--text-dim); line-height:1.8; margin-bottom:18px;">링코어용 로제트는 세 개의 그리드가 겹쳐진 특수 구조이며, 속이 빈 축에 로제트를 장착해 정확한 위치에 붙일 수 있는 로제트 설치 도구(quick installation tool)가 함께 제공됩니다. 영점 깊이 자동 감지 기능도 있어 표면 접촉 시점의 판정 오차를 줄입니다.</p>
+    <div class="rs-img-wrap">
+      <img src="../assets/images/ringcore/ringcore-rosette-holder.jpg" alt="Ring core rosette on installation holder" loading="lazy">
+      <div class="rs-img-caption">로제트 설치 도구에 장착한 링코어 로제트 — 출처: SINT Technology</div>
+    </div>
+  </div>
+  <div class="rs-section">
+    <h2 class="rs-section-title"><span>SOFTWARE</span>해석 소프트웨어</h2>
+    <div class="rs-img-duo">
+      <div class="rs-img-wrap" style="margin:0;"><img src="../assets/images/ringcore/ringcore-rsm-rc-software.jpg" alt="RSM-RC test execution wizard" loading="lazy"><div class="rs-img-caption">RSM-RC — 시험 진행 화면</div></div>
+      <div class="rs-img-wrap" style="margin:0;"><img src="../assets/images/ringcore/ringcore-eval-rc-interpolation.jpg" alt="EVAL-RC strain interpolation setting" loading="lazy"><div class="rs-img-caption">EVAL-RC — 보간 설정</div></div>
+    </div>
+    <ul class="rs-feature-list">
+      <li><strong>Differential · Incremental · Integral</strong> — 세 가지 해석법을 지원하며, 시편 조건에 맞게 선택합니다.</li>
+      <li><strong>주응력·사용자 지정 방향</strong> — 임의 방향의 응력을 계산하고 모어 원(Mohr circle)으로 표시합니다.</li>
+      <li><strong>보정 옵션</strong> — 필렛 근사 보정, 티호노프(Tikhonov) 정칙화 등 해석 설정을 제공합니다.</li>
+    </ul>
+    <div class="rs-img-duo">
+    <div class="rs-img-wrap" style="margin:0;">
+      <img src="../assets/images/ringcore/ringcore-eval-rc-integral.jpg" alt="EVAL-RC integral method stress calculation" loading="lazy">
+      <div class="rs-img-caption">EVAL-RC — 적분법 응력 계산</div>
+    </div>
+    <div class="rs-img-wrap" style="margin:0;">
+      <img src="../assets/images/ringcore/ringcore-eval-rc-mohr.jpg" alt="EVAL-RC Mohr circle and results table" loading="lazy">
+      <div class="rs-img-caption">EVAL-RC — 모어 원과 결과표</div>
+    </div>
+    </div>
+  </div>
+  <div class="rs-section">
+    <h2 class="rs-section-title"><span>APPLICATIONS</span>적용 분야</h2>
+    <div class="rs-app-tags">
+      <span class="rs-app-tag">대형 단조품</span>
+      <span class="rs-app-tag">대형 주조품</span>
+      <span class="rs-app-tag">두꺼운 용접 구조물</span>
+      <span class="rs-app-tag">압력용기·배관 후육부</span>
+      <span class="rs-app-tag">표면처리층보다 깊은 응력 분포</span>
+      <span class="rs-app-tag">홀드릴링 감도가 부족한 저응력 부품</span>
+    </div>
+  </div>
+  <div class="rs-section">
+    <h2 class="rs-section-title"><span>QUALITY</span>제조사 정보</h2>
+    <p style="font-size:15px; color:var(--text-dim); line-height:1.8; margin-bottom:18px;">SINT Technology는 이탈리아의 잔류응력 측정 장비 제조사로, 시험소는 ISO/IEC 17025 인정(ACCREDIA)을, 회사는 ISO 9001 인증을 보유하고 있습니다. 씨앤디테크는 SINT 측정 시스템의 국내 공급과 상담을 지원합니다.</p>
+    <div class="sx-note">이 페이지의 장비 사양과 이미지는 SINT Technology의 MTS3000 RINGCORE 브로셔(Rev 01)를 기준으로 정리했습니다. 구체적인 사양·옵션·납기는 최신 자료로 확인해 드립니다.</div>
+  </div>
+
+  <div class="rs-section">
+    <h2 class="rs-section-title"><span>FAQ</span>자주 묻는 질문</h2>
+    <div class="sx-faq">
+      <details class="faq-item">
+        <summary class="faq-q"><span>링코어법과 홀드릴링법은 무엇이 다른가요?</span>
+          <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="faq-a"><p>홀드릴링은 작은 홀을 가공해 얕은 영역(약 1~2 mm)의 응력을 구하고, 링코어는 로제트 둘레 환형 홈을 가공해 최대 약 5 mm 깊이까지, 홀드릴링의 3~4배 감도로 측정합니다. 대신 가공 손상이 더 큽니다.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q"><span>링코어 측정은 ASTM E837을 따르나요?</span>
+          <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="faq-a"><p>아닙니다. ASTM E837은 홀드릴링법을 다루며 링코어는 별도의 절차입니다. 링코어 측정은 SINT 시스템 사양과 해당 해석 방법(Differential, Incremental, Integral)에 따릅니다.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q"><span>링코어는 어떤 부품에 쓰나요?</span>
+          <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="faq-a"><p>주로 대형 단조품과 주조품, 두꺼운 구조물처럼 표면에서 수 mm 깊이까지의 응력 분포가 필요하거나, 홀드릴링 감도가 부족한 부품에 쓰입니다.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q"><span>측정 후 부품에는 어떤 흔적이 남나요?</span>
+          <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="faq-a"><p>내경 14 mm, 외경 18 mm의 환형 홈이 최대 5 mm 깊이로 남습니다. 홀드릴링보다 흔적이 크므로 큰 부품에서 보수 가능한 위치를 선택해야 합니다.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q"><span>링코어 시스템은 어떻게 구성되나요?</span>
+          <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="faq-a"><p>기계 가공 장치(밀링 커터·카메라·레이저 정렬), 전자 제어부(스텝 모터), 디지털 변형률 앰프, 그리고 제어·수집용 RSM-RC와 해석용 EVAL-RC 소프트웨어로 구성됩니다.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q"><span>측정 용역과 장비 도입 중 무엇을 상담할 수 있나요?</span>
+          <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="faq-a"><p>대상 부품의 크기·소재·필요 깊이를 알려 주시면 홀드릴링과 링코어 중 적합한 방법을 검토하고, 장비 도입 상담도 함께 진행합니다.</p></div>
+      </details>
+    </div>
+  </div>
+
+  <p style="font-size:14px; color:var(--text-mute); margin-bottom:16px;">관련 기술 자료 더 보기:</p>
+  <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom:48px;">
+    <a href="mts3000-hole-drilling-system.html" style="padding:8px 16px; background:var(--bg-card); border:1px solid var(--line); border-radius:999px; font-size:13px; color:var(--text-dim); text-decoration:none;">→ MTS3000 홀드릴링 시스템</a>
+    <a href="residual-stress.html" style="padding:8px 16px; background:var(--bg-card); border:1px solid var(--line); border-radius:999px; font-size:13px; color:var(--text-dim); text-decoration:none;">→ 잔류응력 측정 개요</a>
+    <a href="deep-rolled-forging-residual-stress.html" style="padding:8px 16px; background:var(--bg-card); border:1px solid var(--line); border-radius:999px; font-size:13px; color:var(--text-dim); text-decoration:none;">→ 딥롤링 단조품 샘플</a>
+    <a href="what-is-residual-stress.html" style="padding:8px 16px; background:var(--bg-card); border:1px solid var(--line); border-radius:999px; font-size:13px; color:var(--text-dim); text-decoration:none;">→ 잔류응력이란? 기초 개념</a>
+    
+  </div>
+
+  <div style="padding:48px 40px; background:linear-gradient(135deg,var(--orange-tint) 0%,var(--white) 60%); border:1px solid var(--orange-line); border-radius:var(--radius); text-align:center;">
+    <div style="font-family:'Pretendard',sans-serif; font-size:11px; font-weight:700; color:var(--accent); letter-spacing:0.1em; margin-bottom:12px;">CONTACT US</div>
+    <h3 style="font-size:24px; font-weight:800; color:var(--charcoal); margin-bottom:12px;">링코어 측정·도입 문의</h3>
+    <p style="font-size:15px; color:var(--text-dim); margin-bottom:28px; max-width:520px; margin-left:auto; margin-right:auto;">대형 단조·주조품 등 깊이 5 mm까지의 잔류응력 분포 측정과 MTS3000 RINGCORE 도입 상담을 받으실 수 있습니다.</p>
+    <div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap;">
+      <a href="../contact.html" class="btn btn-primary">문의하기 →</a>
+      <a href="tel:031-680-1225" class="btn btn-secondary" style="display:inline-flex; align-items:center; gap:6px;">031-680-1225</a>
+    </div>
+    <p style="font-size:13px; color:var(--text-mute); margin:18px 0 0;">wgjeon@cndtec.co.kr</p>
+  </div>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-row">
+      <div class="footer-brand">
+        <img src="../assets/images/cnd-logo-dark.svg" alt="CND TECH 씨앤디테크" class="brand-logo-dark" width="260" height="46">
+        <span style="display:none; font-family:'Pretendard',sans-serif; font-weight:700; font-size:16px; color:#fff">CND TECH</span>
+        <p>시험·계측 토탈 솔루션. 25년 이상 경력 엔지니어의 현장 경험으로, 측정의 정확도를 책임집니다.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col"><h5>COMPANY</h5><ul><li><a href="../about.html">회사소개</a></li><li><a href="../products.html">사업분야</a></li><li><a href="../projects.html">주요실적</a></li></ul></div>
+        <div class="footer-col"><h5>RESOURCES</h5><ul><li><a href="residual-stress.html">잔류응력 측정</a></li><li><a href="peening-residual-stress.html">피닝 잔류응력 측정</a></li><li><a href="welding-residual-stress.html">용접 잔류응력 측정</a></li><li><a href="heat-treatment-residual-stress.html">열처리 잔류응력 측정</a></li></ul></div>
+        <div class="footer-col"><h5>CONTACT</h5><ul><li><a href="tel:031-680-1225">031-680-1225</a></li><li><a href="mailto:wgjeon@cndtec.co.kr">wgjeon@cndtec.co.kr</a></li><li><a href="https://candj.tistory.com/" target="_blank" rel="noopener">Tistory Blog</a></li></ul></div>
+      </div>
+    </div>
+    <div class="footer-meta"><span>© 2026 CNDTECH (씨앤디테크) · 경기도 화성시 동탄영천로 131 코너원스마트타워 1018호 · TEL 031-680-1225 · wgjeon@cndtec.co.kr</span></div>
+  </div>
+</footer>
+
+<script>
+// 언어 토글
+const langBtns = document.querySelectorAll('.lang-btn');
+const setLang = (lang) => {
+  document.documentElement.setAttribute('lang', lang);
+  document.querySelectorAll('[data-ko]').forEach(el => { const t = el.getAttribute('data-' + lang); if (t) el.innerHTML = t; });
+  langBtns.forEach(b => b.classList.toggle('active', b.dataset.lang === lang));
+  try { localStorage.setItem('cndtec-lang', lang); } catch(e) {}
+};
+langBtns.forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+try { const saved = localStorage.getItem('cndtec-lang'); if (saved) setLang(saved); } catch(e) {}
+
+// 모바일 메뉴
+const menuBtn = document.getElementById('menuBtn');
+const mobileNav = document.getElementById('mobileNav');
+const navClose = document.getElementById('navClose');
+if (menuBtn && mobileNav) {
+  menuBtn.addEventListener('click', () => mobileNav.classList.add('open'));
+  navClose && navClose.addEventListener('click', () => mobileNav.classList.remove('open'));
+  mobileNav.addEventListener('click', e => { if (e.target === mobileNav) mobileNav.classList.remove('open'); });
+}
+
+// Fade-in observer
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+}, { threshold: 0.08 });
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+</script>
+<script src="../js/main.js"></script>
+</body>
+</html>

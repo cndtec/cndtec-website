@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>알루미늄 용접부 잔류응력 측정 데이터 (홀드릴링 깊이 분포) | 씨앤디테크</title>
+<meta name="description" content="6 mm 알루미늄 용접 시편의 ASTM E837 홀드릴링 깊이별 잔류응력 샘플 데이터. 표면 인장에서 압축 피크로 바뀌는 분포와 해석 시 주의점을 정리했습니다." />
+<link rel="canonical" href="https://www.cndtec.co.kr/resources/aluminum-weld-residual-stress.html" />
+<meta property="og:title" content="알루미늄 용접부 잔류응력 측정 데이터 (홀드릴링 깊이 분포) | 씨앤디테크" />
+<meta property="og:description" content="6 mm 알루미늄 용접 시편의 ASTM E837 홀드릴링 깊이별 잔류응력 샘플 데이터. 표면 인장에서 압축 피크로 바뀌는 분포와 해석 시 주의점을 정리했습니다." />
+<meta property="og:type" content="article" />
+<meta property="og:image" content="https://www.cndtec.co.kr/assets/images/cnd-logo-400.png" />
+<meta property="og:image:width" content="400" />
+<meta property="og:image:alt" content="CND TECH 씨앤디테크 로고" />
+<meta property="og:url" content="https://www.cndtec.co.kr/resources/aluminum-weld-residual-stress.html" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+<link rel="stylesheet" href="../css/style.css?v=9">
+<style>
+body, .container, p, h1, h2, h3, h4, h5, span, div, li, td, th, button, a {
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Malgun Gothic', sans-serif;
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "알루미늄 용접부 잔류응력 측정 샘플 데이터 — 홀드릴링 깊이별 분포",
+  "description": "6 mm 알루미늄 용접 시편의 ASTM E837 홀드릴링 깊이별 잔류응력 샘플 데이터. 표면 인장에서 압축 피크로 바뀌는 분포와 해석 시 주의점을 정리했습니다.",
+  "author": {
+    "@type": "Organization",
+    "name": "씨앤디테크",
+    "url": "https://www.cndtec.co.kr"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "씨앤디테크",
+    "url": "https://www.cndtec.co.kr"
+  },
+  "datePublished": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "inLanguage": "ko",
+  "keywords": "알루미늄 용접 잔류응력, 용접부 잔류응력 측정, 홀드릴링, ASTM E837, 깊이별 잔류응력, 알루미늄 용접"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "용접부 잔류응력은 항상 인장인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아닙니다. 용접선 부근은 인장이 되는 경우가 많지만 열영향부, 모재, 후처리 여부에 따라 압축이 나오기도 합니다. 이 샘플도 측정 위치에서 압축 응력이 우세했습니다. 그래서 위치별 실측이 필요합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "박판(6 mm) 알루미늄도 홀드릴링 측정이 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "가능합니다. 이 샘플은 6 mm 두께에서 총 1.2 mm 깊이까지 40 steps로 천공했습니다. 다만 두께가 얇을수록 홀 깊이가 두께에 비해 커지지 않도록 해석 깊이를 정하고 로제트 크기를 맞추는 것이 중요합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "홀 편심은 결과에 얼마나 영향을 주나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "이 샘플의 편심은 0.050 mm로 보고되었습니다. 편심이 커지면 응력 오차가 커지므로 현미경 기반 센터링으로 편심을 줄이고, 해석 단계에서 편심 보정을 적용합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "표면 바로 아래 인장 값은 신뢰할 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "0.025 mm 값은 영점 설정과 표면 상태의 영향이 크고 +21 MPa가 불확도(±7.9)의 약 3배 정도라 정량값으로 쓰기는 어렵습니다. 곡선 전체의 경향을 중심으로 해석하는 것이 좋습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "용접부 잔류응력 측정은 어떻게 의뢰하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "시편이나 부품 형상, 측정 위치, 소재 정보를 알려 주시면 측정 조건과 해석 방법을 협의해 진행합니다. 시편 수령 측정과 현장 측정 모두 상담 가능합니다."
+      }
+    }
+  ]
+}
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B25Y10FQK1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B25Y10FQK1');
+</script>
+<style>
+/* ── 페이지 전용 스타일 ── */
+.rs-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 32px 0;
+}
+@media (max-width: 640px) {
+  .rs-stat-grid { grid-template-columns: 1fr; }
+}
+.rs-stat-card {
+  padding: 24px 20px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  text-align: center;
+}
+.rs-stat-card .stat-val {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1;
+  margin-bottom: 6px;
+}
+.rs-stat-card .stat-label {
+  font-size: 12px;
+  color: var(--text-mute);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+.rs-section { margin: 56px 0; }
+.rs-section-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--charcoal);
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--line);
+}
+.rs-section-title span {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 11px;
+  color: var(--accent);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  display: block;
+  margin-bottom: 4px;
+}
+.rs-step-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin: 24px 0;
+}
+@media (max-width: 640px) {
+  .rs-step-grid { grid-template-columns: 1fr; }
+}
+.rs-step {
+  padding: 24px 20px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  position: relative;
+}
+.rs-step .step-num {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: 0.08em;
+  margin-bottom: 8px;
+}
+.rs-step h4 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--charcoal);
+  margin-bottom: 8px;
+}
+.rs-step p {
+  font-size: 13px;
+  color: var(--text-dim);
+  line-height: 1.65;
+  margin: 0;
+}
+.rs-img-wrap {
+  margin: 24px 0;
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--line);
+}
+.rs-img-wrap img {
+  width: 100%;
+  display: block;
+}
+.rs-img-caption {
+  font-size: 12px;
+  color: var(--text-mute);
+  text-align: center;
+  padding: 10px 16px;
+  background: var(--bg-card);
+  border-top: 1px solid var(--line);
+}
+.rs-img-duo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin: 24px 0;
+}
+@media (max-width: 640px) {
+  .rs-img-duo { grid-template-columns: 1fr; }
+}
+.rs-feature-list {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.rs-feature-list li {
+  padding: 12px 16px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  font-size: 14px;
+  color: var(--text-dim);
+  line-height: 1.6;
+}
+.rs-feature-list li strong {
+  color: var(--charcoal);
+  font-weight: 600;
+}
+.rs-spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  font-size: 14px;
+}
+.rs-spec-table th, .rs-spec-table td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+}
+.rs-spec-table th {
+  background: var(--bg-card);
+  font-weight: 600;
+  color: var(--charcoal);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  width: 36%;
+}
+.rs-spec-table td {
+  color: var(--text-dim);
+  font-family: 'Pretendard', sans-serif;
+  font-size: 13px;
+}
+.rs-app-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px 0;
+}
+.rs-app-tag {
+  padding: 8px 16px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 13px;
+  color: var(--text-dim);
+  font-weight: 500;
+}
+.rs-service-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin: 20px 0;
+}
+@media (max-width: 640px) {
+  .rs-service-grid { grid-template-columns: 1fr; }
+}
+.rs-service-card {
+  padding: 28px 24px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.rs-faq { margin: 20px 0; }
+.rs-faq-item {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--line);
+}
+.rs-faq-item:last-child { border-bottom: none; }
+.rs-faq-q {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--charcoal);
+  margin-bottom: 10px;
+  display: flex;
+  gap: 10px;
+}
+.rs-faq-q::before {
+  content: "Q";
+  font-family: 'Pretendard', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--accent);
+  background: var(--orange-tint);
+  padding: 2px 6px;
+  border-radius: 4px;
+  flex-shrink: 0;
+  margin-top: 2px;
+  letter-spacing: 0;
+}
+.rs-faq-a {
+  font-size: 14px;
+  color: var(--text-dim);
+  line-height: 1.75;
+  padding-left: 30px;
+}
+.rs-reason-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 24px 0;
+}
+@media (max-width: 640px) {
+  .rs-reason-grid { grid-template-columns: 1fr; }
+}
+.rs-reason-card {
+  padding: 24px 20px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--accent);
+  border-radius: var(--radius);
+}
+.rs-reason-card .reason-num {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1;
+  margin-bottom: 10px;
+}
+.rs-reason-card h4 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--charcoal);
+  margin-bottom: 8px;
+}
+.rs-reason-card p {
+  font-size: 13px;
+  color: var(--text-dim);
+  line-height: 1.65;
+  margin: 0;
+}
+
+.sx-note{margin:24px 0;padding:18px 20px;background:var(--orange-tint);border:1px solid var(--orange-line);border-radius:var(--radius);font-size:13.5px;color:var(--text-dim);line-height:1.75;}
+.sx-note strong{color:var(--charcoal);}
+.sx-data{width:100%;border-collapse:collapse;margin:16px 0;font-size:13px;}
+.sx-data th,.sx-data td{padding:10px 12px;text-align:right;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums;}
+.sx-data th{background:var(--bg-card);font-weight:600;color:var(--charcoal);font-size:12px;}
+.sx-data th:first-child,.sx-data td:first-child{text-align:left;}
+.sx-data td{color:var(--text-dim);}
+.sx-scroll{overflow-x:auto;}
+.sx-faq{display:flex;flex-direction:column;gap:8px;margin:20px 0;}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://www.cndtec.co.kr/"}, {"@type": "ListItem", "position": 2, "name": "기술자료", "item": "https://www.cndtec.co.kr/resources/"}, {"@type": "ListItem", "position": 3, "name": "잔류응력 측정", "item": "https://www.cndtec.co.kr/resources/category/residual-stress-measurement.html"}, {"@type": "ListItem", "position": 4, "name": "알루미늄 용접부 잔류응력 측정 샘플 데이터 — 홀드릴링 깊이별 분포", "item": "https://www.cndtec.co.kr/resources/aluminum-weld-residual-stress.html"}]}
+</script>
+<link rel="stylesheet" href="../css/resource-unify.css?v=1">
+</head>
+<body>
+<div class="bg-grid"></div>
+<div class="bg-orange-glow"></div>
+
+<header>
+  <div class="nav">
+    <a href="../index.html" class="brand">
+      <img src="../assets/images/cnd-logo-dark.svg" alt="CND TECH 씨앤디테크" class="brand-logo brand-logo-full" width="229" height="40"><img src="../assets/images/cnd-logo-dark-compact.svg" alt="" aria-hidden="true" class="brand-logo brand-logo-compact" width="180" height="30">
+      <span style="display:none; align-items:center; gap:6px; font-family:'Pretendard',sans-serif; font-weight:700; font-size:18px; color:var(--charcoal)"><span style="color:var(--accent)">CND</span> TECH</span>
+    </a>
+    <nav class="nav-links">
+      <a href="../about.html" data-ko="회사소개" data-en="About">회사소개</a>
+      <a href="../products.html" data-ko="사업분야·제품" data-en="Products">사업분야·제품</a>
+      <a href="../projects.html" data-ko="주요실적" data-en="Projects">주요실적</a>
+      <a href="index.html" class="page-active" data-ko="기술자료" data-en="Resources">기술자료</a>
+      <a href="../index.html#blog" data-ko="블로그" data-en="Blog">블로그</a>
+      <a href="../contact.html" data-ko="문의" data-en="Contact">문의</a>
+    </nav>
+    <div class="nav-cta">
+      <div class="lang-toggle">
+        <button class="lang-btn active" data-lang="ko">KO</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <a href="../contact.html" class="btn btn-primary" data-ko="문의하기" data-en="Contact Us">문의하기 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+      <button class="menu-toggle" id="menuBtn" aria-label="메뉴"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+    </div>
+  </div>
+<nav class="mobile-subnav" aria-label="모바일 카테고리 메뉴">
+  <a href="../about.html">회사소개</a>
+  <a href="../products.html">사업분야·제품</a>
+  <a href="../projects.html">주요실적</a>
+  <a href="index.html" class="pill-active">기술자료</a>
+  <a href="../index.html#blog">블로그</a>
+  <a href="../contact.html">문의</a>
+</nav>
+</header>
+<div class="mobile-nav" id="mobileNav">
+  <div class="mobile-nav-panel">
+    <button class="mobile-nav-close" id="navClose"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+    <a href="../about.html">회사소개</a><a href="../products.html">사업분야·제품</a><a href="../projects.html">주요실적</a><a href="index.html">기술자료</a><a href="../index.html#blog">블로그</a><a href="../contact.html">문의</a>
+    <div class="nav-divider"></div>
+    <a href="../contact.html" class="btn btn-primary" style="justify-content:center; margin-top:8px">문의하기</a>
+  </div>
+</div>
+
+<main style="max-width:860px; margin:0 auto; padding:100px 24px 80px;">
+
+  <nav style="font-size:13px; color:var(--text-mute); margin-bottom:32px;">
+    <a href="../index.html" style="color:var(--text-mute); text-decoration:none;">홈</a>
+    <span style="margin:0 8px;">›</span>
+    <a href="index.html" style="color:var(--text-mute); text-decoration:none;">기술자료</a>
+    <span style="margin:0 8px;">›</span>
+    <span style="color:var(--charcoal);">알루미늄 용접부 잔류응력</span>
+  </nav>
+
+  <div style="margin-bottom:48px;">
+    <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px; letter-spacing:0.06em;">ALUMINUM WELD · ASTM E837</div>
+    <h1 style="font-size:clamp(28px,5vw,42px); font-weight:800; color:var(--charcoal); line-height:1.2; margin-bottom:20px;">알루미늄 용접부 잔류응력<br><span style="color:var(--accent);">홀드릴링 깊이별 샘플 데이터</span></h1>
+    <p style="font-size:17px; color:var(--text-dim); line-height:1.75; max-width:700px;">6 mm 두께 알루미늄 용접 시편을 홀드릴링으로 점진 가공해 얻은 깊이별 응력 분포입니다. 표면 바로 아래의 인장과 그 아래 압축 구간이 어떻게 이어지는지 보여주는 샘플입니다.</p>
+  </div>
+
+  <div class="rs-stat-grid">
+    <div class="rs-stat-card">
+      <div class="stat-val">−129 MPa</div>
+      <div class="stat-label">최대 압축 σMIN<br>(깊이 0.175 mm)</div>
+    </div>
+    <div class="rs-stat-card">
+      <div class="stat-val">+21~+24 MPa</div>
+      <div class="stat-label">최표층 인장<br>(0.025 mm, ±7.9)</div>
+    </div>
+    <div class="rs-stat-card">
+      <div class="stat-val">−89 / −76</div>
+      <div class="stat-label">균일응력 σx / σy<br>[MPa, ±9]</div>
+    </div>
+  </div>
+
+  <div class="rs-section">
+    <h2 class="rs-section-title"><span>SAMPLE</span>시편 및 측정 조건</h2>
+    <div class="sx-note"><strong>자료 성격</strong> — 이 페이지의 수치는 <strong>SINT Technology 샘플 측정 데이터(참고용)</strong>입니다. 장비 제조사 SINT가 시편으로 측정한 결과를 기술 설명용으로 정리한 것이며, 실제 고객 부품의 측정값이 아닙니다. 같은 소재·공정이라도 시편 상태와 측정 위치에 따라 값은 달라지므로 절대값을 일반화해서는 안 됩니다.측정 위치(용접선 기준 거리)와 용접 조건은 자료에 명시되어 있지 않습니다.</div>
+    <table class="rs-spec-table">
+      <tbody>
+        <tr><th>소재</th><td>알루미늄 용접 시편 (합금 종류 미기재)</td></tr>
+        <tr><th>입력 물성</th><td>E = 71,000 MPa, ν = 0.33 (항복강도 입력 0.0)</td></tr>
+        <tr><th>시편 두께</th><td>6 mm</td></tr>
+        <tr><th>스트레인게이지</th><td>로제트 K-RY61-1.5/120R (직경 5.10 mm)</td></tr>
+        <tr><th>천공</th><td>40 steps, 총 깊이 1.2 mm, 홀 직경 1.76 mm, 편심 0.050 mm</td></tr>
+        <tr><th>측정 시스템</th><td>SINT MTS3000-Restan 홀드릴링 장치</td></tr>
+        <tr><th>앰프</th><td>HBM QuantumX MX440</td></tr>
+        <tr><th>깊이 확인</th><td>Mitutoyo 2046SB 다이얼 게이지</td></tr>
+        <tr><th>해석 규격</th><td>ASTM E837-13 (Not Uniform / Uniform Stress)</td></tr>
+        <tr><th>불확도</th><td>확장불확도, 포함계수 k=2 (약 95%)</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="rs-section">
+    <h2 class="rs-section-title"><span>RESULT 1</span>이완 변형률</h2>
+    <p style="font-size:15px; color:var(--text-dim); line-height:1.8; margin-bottom:18px;">세 격자 모두 깊이에 따라 변형률이 누적되는 전형적인 형태를 보입니다. 변형률 곡선만으로는 응력의 부호가 바뀌는 구간을 알아보기 어렵기 때문에, 반드시 적분법(Integral Method) 해석으로 깊이별 응력으로 변환해서 판단합니다.</p>
+    <div class="rs-img-wrap">
+      <img src="../assets/images/sint-samples/sint-aluminum-weld-strain.png" alt="Aluminum weld relaxed strain vs depth" loading="lazy">
+      <div class="rs-img-caption">깊이별 이완 변형률 εA·εB·εC (SINT Technology 샘플 측정 데이터(참고용))</div>
+    </div>
+  </div>
+  <div class="rs-section">
+    <h2 class="rs-section-title"><span>RESULT 2</span>깊이별 잔류응력</h2>
+    <p style="font-size:15px; color:var(--text-dim); line-height:1.8; margin-bottom:18px;">최표층(0.025 mm)에서는 σX +21.2, σY +23.1 MPa의 약한 인장을 보이다가 0.05 mm 이후 압축으로 바뀌어 0.175 mm에서 σMIN −129.1 MPa(±10.4)로 최대 압축에 도달합니다. 0.2~0.8 mm 구간은 −75~−115 MPa의 압축이 이어지다가 0.8 mm 이후 줄어 0.975 mm에서는 약 −20~−32 MPa가 됩니다.</p>
+    <div class="rs-img-wrap">
+      <img src="../assets/images/sint-samples/sint-aluminum-weld-stress.png" alt="Aluminum weld residual stress vs depth" loading="lazy">
+      <div class="rs-img-caption">깊이별 잔류응력 σX·σY·τXY, 음영은 확장불확도 (SINT Technology 샘플 측정 데이터(참고용))</div>
+    </div>
+    <div class="sx-scroll"><table class="sx-data">
+      <thead><tr><th>깊이 [mm]</th><th>σX [MPa]</th><th>±U</th><th>σY [MPa]</th><th>±U</th><th>τXY [MPa]</th></tr></thead>
+      <tbody>
+        <tr><td>0.025</td><td>+21.2</td><td>7.9</td><td>+23.1</td><td>7.9</td><td>+1.0</td></tr>
+        <tr><td>0.125</td><td>−120.9</td><td>10.2</td><td>−96.0</td><td>9.3</td><td>−12.0</td></tr>
+        <tr><td>0.225</td><td>−114.6</td><td>10.0</td><td>−92.1</td><td>9.2</td><td>−8.8</td></tr>
+        <tr><td>0.425</td><td>−93.3</td><td>9.3</td><td>−85.0</td><td>9.0</td><td>−6.3</td></tr>
+        <tr><td>0.625</td><td>−99.6</td><td>9.5</td><td>−95.0</td><td>9.3</td><td>−4.7</td></tr>
+        <tr><td>0.825</td><td>−73.9</td><td>8.8</td><td>−81.3</td><td>8.9</td><td>−22.8</td></tr>
+      </tbody>
+    </table></div>
+    <ul class="rs-feature-list">
+      <li><strong>Uniform Stress 해석</strong> — σx −89.0±9.2, σy −75.8±8.8 MPa, σMIN −92.7, σMAX −72.1 MPa, σVM 84.3, 주응력 방향 β 64.9°.</li>
+      <li><strong>전단 성분</strong> — τXY −7.9±7.8 MPa로 불확도 범위 안입니다.</li>
+    </ul>
+  </div>
+  <div class="rs-section">
+    <h2 class="rs-section-title"><span>CAUTION</span>해석 시 주의점</h2>
+    <p style="font-size:15px; color:var(--text-dim); line-height:1.8; margin-bottom:18px;">용접부는 일반적으로 용접선 부근에서 인장 잔류응력이 생기지만, 이 샘플은 측정 위치에서 압축 응력이 우세했습니다. 용접 잔류응력의 부호와 크기는 용접선과의 거리, 모재/열영향부 구분, 후처리(연삭·피닝) 여부에 따라 달라지므로 <strong>용접부 응력은 이렇다</strong>고 일반화할 수 없고, 위치별로 측정해야 합니다.</p>
+    <p style="font-size:15px; color:var(--text-dim); line-height:1.8; margin-bottom:18px;">항복강도가 0.0으로 입력되어 있어 항복강도 80% 기준의 자동 판정은 이루어지지 않았습니다. 실제 업무에서는 소재의 항복강도를 입력해 응력 신뢰 범위를 함께 확인하시기 바랍니다. 또 최표층 +21~+24 MPa는 불확도(약 ±8)와 크기가 비슷하므로 인장이라고 단정하기보다 0에 가까운 값으로 보는 편이 안전합니다.</p>
+  </div>
+  <div class="rs-section">
+    <h2 class="rs-section-title"><span>APPLICATIONS</span>활용 분야</h2>
+    <div class="rs-app-tags">
+      <span class="rs-app-tag">알루미늄 용접 구조물</span>
+      <span class="rs-app-tag">용접 후 표면처리 효과 확인</span>
+      <span class="rs-app-tag">용접 변형·균열 원인 분석</span>
+      <span class="rs-app-tag">박판 용접부 응력 평가</span>
+      <span class="rs-app-tag">용접 공정 조건 비교</span>
+    </div>
+  </div>
+
+  <div class="rs-section">
+    <h2 class="rs-section-title"><span>FAQ</span>자주 묻는 질문</h2>
+    <div class="sx-faq">
+      <details class="faq-item">
+        <summary class="faq-q"><span>용접부 잔류응력은 항상 인장인가요?</span>
+          <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="faq-a"><p>아닙니다. 용접선 부근은 인장이 되는 경우가 많지만 열영향부, 모재, 후처리 여부에 따라 압축이 나오기도 합니다. 이 샘플도 측정 위치에서 압축 응력이 우세했습니다. 그래서 위치별 실측이 필요합니다.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q"><span>박판(6 mm) 알루미늄도 홀드릴링 측정이 되나요?</span>
+          <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="faq-a"><p>가능합니다. 이 샘플은 6 mm 두께에서 총 1.2 mm 깊이까지 40 steps로 천공했습니다. 다만 두께가 얇을수록 홀 깊이가 두께에 비해 커지지 않도록 해석 깊이를 정하고 로제트 크기를 맞추는 것이 중요합니다.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q"><span>홀 편심은 결과에 얼마나 영향을 주나요?</span>
+          <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="faq-a"><p>이 샘플의 편심은 0.050 mm로 보고되었습니다. 편심이 커지면 응력 오차가 커지므로 현미경 기반 센터링으로 편심을 줄이고, 해석 단계에서 편심 보정을 적용합니다.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q"><span>표면 바로 아래 인장 값은 신뢰할 수 있나요?</span>
+          <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="faq-a"><p>0.025 mm 값은 영점 설정과 표면 상태의 영향이 크고 +21 MPa가 불확도(±7.9)의 약 3배 정도라 정량값으로 쓰기는 어렵습니다. 곡선 전체의 경향을 중심으로 해석하는 것이 좋습니다.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q"><span>용접부 잔류응력 측정은 어떻게 의뢰하나요?</span>
+          <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="faq-a"><p>시편이나 부품 형상, 측정 위치, 소재 정보를 알려 주시면 측정 조건과 해석 방법을 협의해 진행합니다. 시편 수령 측정과 현장 측정 모두 상담 가능합니다.</p></div>
+      </details>
+    </div>
+  </div>
+
+  <p style="font-size:14px; color:var(--text-mute); margin-bottom:16px;">관련 기술 자료 더 보기:</p>
+  <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom:48px;">
+    <a href="welding-residual-stress.html" style="padding:8px 16px; background:var(--bg-card); border:1px solid var(--line); border-radius:999px; font-size:13px; color:var(--text-dim); text-decoration:none;">→ 용접부 잔류응력 측정</a>
+    <a href="mts3000-hole-drilling-system.html" style="padding:8px 16px; background:var(--bg-card); border:1px solid var(--line); border-radius:999px; font-size:13px; color:var(--text-dim); text-decoration:none;">→ MTS3000 홀드릴링 시스템</a>
+    <a href="residual-stress.html" style="padding:8px 16px; background:var(--bg-card); border:1px solid var(--line); border-radius:999px; font-size:13px; color:var(--text-dim); text-decoration:none;">→ 잔류응력 측정 개요</a>
+    <a href="shot-peened-aluminum-residual-stress.html" style="padding:8px 16px; background:var(--bg-card); border:1px solid var(--line); border-radius:999px; font-size:13px; color:var(--text-dim); text-decoration:none;">→ 쇼트피닝 알루미늄 샘플</a>
+    
+  </div>
+
+  <div style="padding:48px 40px; background:linear-gradient(135deg,var(--orange-tint) 0%,var(--white) 60%); border:1px solid var(--orange-line); border-radius:var(--radius); text-align:center;">
+    <div style="font-family:'Pretendard',sans-serif; font-size:11px; font-weight:700; color:var(--accent); letter-spacing:0.1em; margin-bottom:12px;">CONTACT US</div>
+    <h3 style="font-size:24px; font-weight:800; color:var(--charcoal); margin-bottom:12px;">용접부 잔류응력 측정 문의</h3>
+    <p style="font-size:15px; color:var(--text-dim); margin-bottom:28px; max-width:520px; margin-left:auto; margin-right:auto;">용접 시편·부품의 위치별 잔류응력 측정과 깊이 분포 해석이 필요하시면 문의해 주세요.</p>
+    <div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap;">
+      <a href="../contact.html" class="btn btn-primary">문의하기 →</a>
+      <a href="tel:031-680-1225" class="btn btn-secondary" style="display:inline-flex; align-items:center; gap:6px;">031-680-1225</a>
+    </div>
+    <p style="font-size:13px; color:var(--text-mute); margin:18px 0 0;">wgjeon@cndtec.co.kr</p>
+  </div>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-row">
+      <div class="footer-brand">
+        <img src="../assets/images/cnd-logo-dark.svg" alt="CND TECH 씨앤디테크" class="brand-logo-dark" width="260" height="46">
+        <span style="display:none; font-family:'Pretendard',sans-serif; font-weight:700; font-size:16px; color:#fff">CND TECH</span>
+        <p>시험·계측 토탈 솔루션. 25년 이상 경력 엔지니어의 현장 경험으로, 측정의 정확도를 책임집니다.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col"><h5>COMPANY</h5><ul><li><a href="../about.html">회사소개</a></li><li><a href="../products.html">사업분야</a></li><li><a href="../projects.html">주요실적</a></li></ul></div>
+        <div class="footer-col"><h5>RESOURCES</h5><ul><li><a href="residual-stress.html">잔류응력 측정</a></li><li><a href="peening-residual-stress.html">피닝 잔류응력 측정</a></li><li><a href="welding-residual-stress.html">용접 잔류응력 측정</a></li><li><a href="heat-treatment-residual-stress.html">열처리 잔류응력 측정</a></li></ul></div>
+        <div class="footer-col"><h5>CONTACT</h5><ul><li><a href="tel:031-680-1225">031-680-1225</a></li><li><a href="mailto:wgjeon@cndtec.co.kr">wgjeon@cndtec.co.kr</a></li><li><a href="https://candj.tistory.com/" target="_blank" rel="noopener">Tistory Blog</a></li></ul></div>
+      </div>
+    </div>
+    <div class="footer-meta"><span>© 2026 CNDTECH (씨앤디테크) · 경기도 화성시 동탄영천로 131 코너원스마트타워 1018호 · TEL 031-680-1225 · wgjeon@cndtec.co.kr</span></div>
+  </div>
+</footer>
+
+<script>
+// 언어 토글
+const langBtns = document.querySelectorAll('.lang-btn');
+const setLang = (lang) => {
+  document.documentElement.setAttribute('lang', lang);
+  document.querySelectorAll('[data-ko]').forEach(el => { const t = el.getAttribute('data-' + lang); if (t) el.innerHTML = t; });
+  langBtns.forEach(b => b.classList.toggle('active', b.dataset.lang === lang));
+  try { localStorage.setItem('cndtec-lang', lang); } catch(e) {}
+};
+langBtns.forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+try { const saved = localStorage.getItem('cndtec-lang'); if (saved) setLang(saved); } catch(e) {}
+
+// 모바일 메뉴
+const menuBtn = document.getElementById('menuBtn');
+const mobileNav = document.getElementById('mobileNav');
+const navClose = document.getElementById('navClose');
+if (menuBtn && mobileNav) {
+  menuBtn.addEventListener('click', () => mobileNav.classList.add('open'));
+  navClose && navClose.addEventListener('click', () => mobileNav.classList.remove('open'));
+  mobileNav.addEventListener('click', e => { if (e.target === mobileNav) mobileNav.classList.remove('open'); });
+}
+
+// Fade-in observer
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+}, { threshold: 0.08 });
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+</script>
+<script src="../js/main.js"></script>
+</body>
+</html>

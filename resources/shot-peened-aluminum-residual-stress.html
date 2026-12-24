@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>쇼트피닝 알루미늄 잔류응력 측정 데이터 (EN AW 5186) | 씨앤디테크</title>
+<meta name="description" content="쇼트피닝한 알루미늄 EN AW 5186 H111의 ASTM E837 홀드릴링 깊이별 잔류응력 샘플 데이터. 압축 피크와 압축층 깊이, 해석 시 주의점을 정리했습니다." />
+<link rel="canonical" href="https://www.cndtec.co.kr/resources/shot-peened-aluminum-residual-stress.html" />
+<meta property="og:title" content="쇼트피닝 알루미늄 잔류응력 측정 데이터 (EN AW 5186) | 씨앤디테크" />
+<meta property="og:description" content="쇼트피닝한 알루미늄 EN AW 5186 H111의 ASTM E837 홀드릴링 깊이별 잔류응력 샘플 데이터. 압축 피크와 압축층 깊이, 해석 시 주의점을 정리했습니다." />
+<meta property="og:type" content="article" />
+<meta property="og:image" content="https://www.cndtec.co.kr/assets/images/cnd-logo-400.png" />
+<meta property="og:image:width" content="400" />
+<meta property="og:image:alt" content="CND TECH 씨앤디테크 로고" />
+<meta property="og:url" content="https://www.cndtec.co.kr/resources/shot-peened-aluminum-residual-stress.html" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+<link rel="stylesheet" href="../css/style.css?v=9">
+<style>
+body, .container, p, h1, h2, h3, h4, h5, span, div, li, td, th, button, a {
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Malgun Gothic', sans-serif;
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "쇼트피닝 알루미늄(EN AW 5186 H111) 잔류응력 측정 샘플 데이터",
+  "description": "쇼트피닝한 알루미늄 EN AW 5186 H111의 ASTM E837 홀드릴링 깊이별 잔류응력 샘플 데이터. 압축 피크와 압축층 깊이, 해석 시 주의점을 정리했습니다.",
+  "author": {
+    "@type": "Organization",
+    "name": "씨앤디테크",
+    "url": "https://www.cndtec.co.kr"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "씨앤디테크",
+    "url": "https://www.cndtec.co.kr"
+  },
+  "datePublished": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "inLanguage": "ko",
+  "keywords": "쇼트피닝 잔류응력, 알루미늄 잔류응력, EN AW 5186, 홀드릴링, ASTM E837, 깊이별 잔류응력, 압축 잔류응력"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "쇼트피닝 후 압축 잔류응력은 얼마나 깊이 들어가나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "이 샘플에서는 압축 피크가 약 0.175 mm에 있고, 약 0.4 mm 이후에는 −20 MPa 이내로 줄었습니다. 압축층 깊이는 피닝 강도, 숏 크기, 소재 경도에 따라 달라지므로 공정 조건마다 실측해 확인해야 합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "홀드릴링으로 표면 바로 아래 값도 믿을 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "첫 몇 스텝은 영점(zero depth) 설정 오차와 표면 거칠기의 영향이 커서 불확도가 상대적으로 큽니다. 표면 첫 값보다 0.05 mm 이후 곡선의 형태와 피크 위치를 중심으로 해석하시길 권장합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "항복강도의 80%를 넘으면 왜 참고치로만 보나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "홀을 가공하면 홀 가장자리에 응력집중이 생기는데, 잔류응력이 항복강도에 가까우면 이 부분에서 국부 소성이 일어나 이완 변형률이 커져 응력이 크게 계산됩니다. 그래서 ASTM E837 해석 결과 중 항복강도의 일정 비율을 넘는 값은 과대평가 가능성을 표시하고 참고치로 다룹니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Uniform과 Not Uniform 해석은 어떻게 구분해 쓰나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Uniform Stress는 깊이 방향 응력이 일정하다고 가정한 단일 값이고, Not Uniform Stress는 깊이별 분포를 구합니다. 쇼트피닝처럼 깊이에 따라 응력이 급변하는 공정은 반드시 Not Uniform 해석으로 확인해야 하며, Uniform 값은 스크리닝용으로만 쓰는 것이 좋습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "이 데이터가 우리 부품의 값과 같을까요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아닙니다. 이 값은 SINT가 자체 시편으로 측정한 샘플 데이터이며, 소재 상태·피닝 조건·측정 위치가 다르면 결과도 달라집니다. 실제 부품의 압축 잔류응력은 직접 측정해야 확인할 수 있습니다."
+      }
+    }
+  ]
+}
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B25Y10FQK1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B25Y10FQK1');
+</script>
+<style>
+/* ── 페이지 전용 스타일 ── */
+.rs-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 32px 0;
+}
+@media (max-width: 640px) {
+  .rs-stat-grid { grid-template-columns: 1fr; }
+}
+.rs-stat-card {
+  padding: 24px 20px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  text-align: center;
+}
+.rs-stat-card .stat-val {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1;
+  margin-bottom: 6px;
+}
+.rs-stat-card .stat-label {
+  font-size: 12px;
+  color: var(--text-mute);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+.rs-section { margin: 56px 0; }
+.rs-section-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--charcoal);
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--line);
+}
+.rs-section-title span {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 11px;
+  color: var(--accent);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  display: block;
+  margin-bottom: 4px;
+}
+.rs-step-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin: 24px 0;
+}
+@media (max-width: 640px) {
+  .rs-step-grid { grid-template-columns: 1fr; }
+}
+.rs-step {
+  padding: 24px 20px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  position: relative;
+}
+.rs-step .step-num {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: 0.08em;
+  margin-bottom: 8px;
+}
+.rs-step h4 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--charcoal);
+  margin-bottom: 8px;
+}
+.rs-step p {
+  font-size: 13px;
+  color: var(--text-dim);
+  line-height: 1.65;
+  margin: 0;
+}
+.rs-img-wrap {
+  margin: 24px 0;
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--line);
+}
+.rs-img-wrap img {
+  width: 100%;
+  display: block;
+}
+.rs-img-caption {
+  font-size: 12px;
+  color: var(--text-mute);
+  text-align: center;
+  padding: 10px 16px;
+  background: var(--bg-card);
+  border-top: 1px solid var(--line);
+}
+.rs-img-duo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin: 24px 0;
+}
+@media (max-width: 640px) {
+  .rs-img-duo { grid-template-columns: 1fr; }
+}
+.rs-feature-list {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.rs-feature-list li {
+  padding: 12px 16px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  font-size: 14px;
+  color: var(--text-dim);
+  line-height: 1.6;
+}
+.rs-feature-list li strong {
+  color: var(--charcoal);
+  font-weight: 600;
+}
+.rs-spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  font-size: 14px;
+}
+.rs-spec-table th, .rs-spec-table td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+}
+.rs-spec-table th {
+  background: var(--bg-card);
+  font-weight: 600;
+  color: var(--charcoal);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  width: 36%;
+}
+.rs-spec-table td {
+  color: var(--text-dim);
+  font-family: 'Pretendard', sans-serif;
+  font-size: 13px;
+}
+.rs-app-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px 0;
+}
+.rs-app-tag {
+  padding: 8px 16px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 13px;
+  color: var(--text-dim);
+  font-weight: 500;
+}
+.rs-service-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin: 20px 0;
+}
+@media (max-width: 640px) {
+  .rs-service-grid { grid-template-columns: 1fr; }
+}
+.rs-service-card {
+  padding: 28px 24px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.rs-faq { margin: 20px 0; }
+.rs-faq-item {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--line);
+}
+.rs-faq-item:last-child { border-bottom: none; }
+.rs-faq-q {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--charcoal);
+  margin-bottom: 10px;
+  display: flex;
+  gap: 10px;
+}
+.rs-faq-q::before {
+  content: "Q";
+  font-family: 'Pretendard', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--accent);
+  background: var(--orange-tint);
+  padding: 2px 6px;
+  border-radius: 4px;
+  flex-shrink: 0;
+  margin-top: 2px;
+  letter-spacing: 0;
+}
+.rs-faq-a {
+  font-size: 14px;
+  color: var(--text-dim);
+  line-height: 1.75;
+  padding-left: 30px;
+}
+.rs-reason-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 24px 0;
+}
+@media (max-width: 640px) {
+  .rs-reason-grid { grid-template-columns: 1fr; }
+}
+.rs-reason-card {
+  padding: 24px 20px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--accent);
+  border-radius: var(--radius);
+}
+.rs-reason-card .reason-num {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1;
+  margin-bottom: 10px;
+}
+.rs-reason-card h4 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--charcoal);
+  margin-bottom: 8px;
+}
+.rs-reason-card p {
+  font-size: 13px;
+  color: var(--text-dim);
+  line-height: 1.65;
+  margin: 0;
+}
+
+.sx-note{margin:24px 0;padding:18px 20px;background:var(--orange-tint);border:1px solid var(--orange-line);border-radius:var(--radius);font-size:13.5px;color:var(--text-dim);line-height:1.75;}
+.sx-note strong{color:var(--charcoal);}
+.sx-data{width:100%;border-collapse:collapse;margin:16px 0;font-size:13px;}
+.sx-data th,.sx-data td{padding:10px 12px;text-align:right;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums;}
+.sx-data th{background:var(--bg-card);font-weight:600;color:var(--charcoal);font-size:12px;}
+.sx-data th:first-child,.sx-data td:first-child{text-align:left;}
+.sx-data td{color:var(--text-dim);}
+.sx-scroll{overflow-x:auto;}
+.sx-faq{display:flex;flex-direction:column;gap:8px;margin:20px 0;}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://www.cndtec.co.kr/"}, {"@type": "ListItem", "position": 2, "name": "기술자료", "item": "https://www.cndtec.co.kr/resources/"}, {"@type": "ListItem", "position": 3, "name": "잔류응력 측정", "item": "https://www.cndtec.co.kr/resources/category/residual-stress-measurement.html"}, {"@type": "ListItem", "position": 4, "name": "쇼트피닝 알루미늄(EN AW 5186 H111) 잔류응력 측정 샘플 데이터", "item": "https://www.cndtec.co.kr/resources/shot-peened-aluminum-residual-stress.html"}]}
+</script>
+<link rel="stylesheet" href="../css/resource-unify.css?v=1">
+</head>
+<body>
+<div class="bg-grid"></div>
+<div class="bg-orange-glow"></div>
+
+<header>
+  <div class="nav">
+    <a href="../index.html" class="brand">
+      <img src="../assets/images/cnd-logo-dark.svg" alt="CND TECH 씨앤디테크" class="brand-logo brand-logo-full" width="229" height="40"><img src="../assets/images/cnd-logo-dark-compact.svg" alt="" aria-hidden="true" class="brand-logo brand-logo-compact" width="180" height="30">
+      <span style="display:none; align-items:center; gap:6px; font-family:'Pretendard',sans-serif; font-weight:700; font-size:18px; color:var(--charcoal)"><span style="color:var(--accent)">CND</span> TECH</span>
+    </a>
+    <nav class="nav-links">
+      <a href="../about.html" data-ko="회사소개" data-en="About">회사소개</a>
+      <a href="../products.html" data-ko="사업분야·제품" data-en="Products">사업분야·제품</a>
+      <a href="../projects.html" data-ko="주요실적" data-en="Projects">주요실적</a>
+      <a href="index.html" class="page-active" data-ko="기술자료" data-en="Resources">기술자료</a>
+      <a href="../index.html#blog" data-ko="블로그" data-en="Blog">블로그</a>
+      <a href="../contact.html" data-ko="문의" data-en="Contact">문의</a>
+    </nav>
+    <div class="nav-cta">
+      <div class="lang-toggle">
+        <button class="lang-btn active" data-lang="ko">KO</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <a href="../contact.html" class="btn btn-primary" data-ko="문의하기" data-en="Contact Us">문의하기 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+      <button class="menu-toggle" id="menuBtn" aria-label="메뉴"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+    </div>
+  </div>
+<nav class="mobile-subnav" aria-label="모바일 카테고리 메뉴">
+  <a href="../about.html">회사소개</a>
+  <a href="../products.html">사업분야·제품</a>
+  <a href="../projects.html">주요실적</a>
+  <a href="index.html" class="pill-active">기술자료</a>
+  <a href="../index.html#blog">블로그</a>
+  <a href="../contact.html">문의</a>
+</nav>
+</header>
+<div class="mobile-nav" id="mobileNav">
+  <div class="mobile-nav-panel">
+    <button class="mobile-nav-close" id="navClose"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+    <a href="../about.html">회사소개</a><a href="../products.html">사업분야·제품</a><a href="../projects.html">주요실적</a><a href="index.html">기술자료</a><a href="../index.html#blog">블로그</a><a href="../contact.html">문의</a>
+    <div class="nav-divider"></div>
+    <a href="../contact.html" class="btn btn-primary" style="justify-content:center; margin-top:8px">문의하기</a>
+  </div>
+</div>
+
+<main style="max-width:860px; margin:0 auto; padding:100px 24px 80px;">
+
+  <nav style="font-size:13px; color:var(--text-mute); margin-bottom:32px;">
+    <a href="../index.html" style="color:var(--text-mute); text-decoration:none;">홈</a>
+    <span style="margin:0 8px;">›</span>
+    <a href="index.html" style="color:var(--text-mute); text-decoration:none;">기술자료</a>
+    <span style="margin:0 8px;">›</span>
+    <span style="color:var(--charcoal);">쇼트피닝 알루미늄 잔류응력</span>
+  </nav>
+
+  <div style="margin-bottom:48px;">
+    <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px; letter-spacing:0.06em;">SHOT PEENING · AL 5186 · ASTM E837</div>
+    <h1 style="font-size:clamp(28px,5vw,42px); font-weight:800; color:var(--charcoal); line-height:1.2; margin-bottom:20px;">쇼트피닝 알루미늄 잔류응력<br><span style="color:var(--accent);">EN AW 5186 H111 샘플 측정 데이터</span></h1>
+    <p style="font-size:17px; color:var(--text-dim); line-height:1.75; max-width:700px;">쇼트피닝으로 형성된 압축 잔류응력이 표면에서 몇 mm 깊이까지, 어느 정도 크기로 남는지 홀드릴링 점진 가공으로 확인한 샘플 데이터입니다. 압축층 깊이와 해석 시 주의할 점을 함께 정리했습니다.</p>
+  </div>
+
+  <div class="rs-stat-grid">
+    <div class="rs-stat-card">
+      <div class="stat-val">−182 MPa</div>
+      <div class="stat-label">최대 압축 σMIN<br>(깊이 0.175 mm)</div>
+    </div>
+    <div class="rs-stat-card">
+      <div class="stat-val">−106 MPa</div>
+      <div class="stat-label">균일응력 해석 σx·σy<br>(±9.6 MPa)</div>
+    </div>
+    <div class="rs-stat-card">
+      <div class="stat-val">≈0.4 mm</div>
+      <div class="stat-label">압축층 깊이<br>이후 −20 MPa 이내</div>
+    </div>
+  </div>
+
+  <div class="rs-section">
+    <h2 class="rs-section-title"><span>SAMPLE</span>시편 및 측정 조건</h2>
+    <div class="sx-note"><strong>자료 성격</strong> — 이 페이지의 수치는 <strong>SINT Technology 샘플 측정 데이터(참고용)</strong>입니다. 장비 제조사 SINT가 시편으로 측정한 결과를 기술 설명용으로 정리한 것이며, 실제 고객 부품의 측정값이 아닙니다. 같은 소재·공정이라도 시편 상태와 측정 위치에 따라 값은 달라지므로 절대값을 일반화해서는 안 됩니다.</div>
+    <table class="rs-spec-table">
+      <tbody>
+        <tr><th>소재</th><td>알루미늄 합금 EN AW 5186 H111 (쇼트피닝 처리)</td></tr>
+        <tr><th>입력 물성</th><td>E = 71,000 MPa, ν = 0.33, 항복강도 125 MPa(입력값)</td></tr>
+        <tr><th>시편 두께</th><td>100 mm</td></tr>
+        <tr><th>스트레인게이지</th><td>로제트 BE120-2CA-K (직경 6.00 mm)</td></tr>
+        <tr><th>천공</th><td>40 steps, 총 깊이 1.2 mm, 홀 직경 1.91 mm</td></tr>
+        <tr><th>측정 시스템</th><td>SINT MTS3000-Restan 홀드릴링 장치</td></tr>
+        <tr><th>앰프</th><td>HBM QuantumX MX440</td></tr>
+        <tr><th>깊이 확인</th><td>Mitutoyo 2046SB 다이얼 게이지</td></tr>
+        <tr><th>해석 규격</th><td>ASTM E837-13 (Not Uniform / Uniform Stress)</td></tr>
+        <tr><th>불확도</th><td>확장불확도, 포함계수 k=2 (약 95%)</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="rs-section">
+    <h2 class="rs-section-title"><span>RESULT 1</span>이완 변형률</h2>
+    <p style="font-size:15px; color:var(--text-dim); line-height:1.8; margin-bottom:18px;">깊이가 늘수록 세 격자의 이완 변형률이 단조 증가해 1.0 mm 깊이에서 εA 272.4, εB 290.0, εC 270.8 µε에 도달했습니다. 세 방향 값이 비슷해 응력 상태가 등방(equi-biaxial)에 가까움을 먼저 짐작할 수 있습니다.</p>
+    <div class="rs-img-wrap">
+      <img src="../assets/images/sint-samples/sint-shot-peened-aluminum-strain.png" alt="Shot peened aluminum EN AW 5186 relaxed strain vs depth" loading="lazy">
+      <div class="rs-img-caption">깊이별 이완 변형률 εA·εB·εC (SINT Technology 샘플 측정 데이터(참고용))</div>
+    </div>
+  </div>
+  <div class="rs-section">
+    <h2 class="rs-section-title"><span>RESULT 2</span>깊이별 잔류응력</h2>
+    <p style="font-size:15px; color:var(--text-dim); line-height:1.8; margin-bottom:18px;">Not Uniform Stress 해석에서는 표면(0.025 mm)의 약 −110 MPa에서 시작해 0.175 mm 부근에서 σMIN −181.9 MPa(±12.4)로 최대 압축에 이릅니다. 약 0.4 mm를 넘기면 0~−18 MPa 수준으로 급격히 줄어, 쇼트피닝 압축층이 표층 수백 µm에 집중되어 있음을 보여줍니다.</p>
+    <div class="rs-img-wrap">
+      <img src="../assets/images/sint-samples/sint-shot-peened-aluminum-stress.png" alt="Shot peened aluminum EN AW 5186 residual stress vs depth" loading="lazy">
+      <div class="rs-img-caption">깊이별 잔류응력 σX·σY·τXY, 음영은 확장불확도 (SINT Technology 샘플 측정 데이터(참고용))</div>
+    </div>
+    <div class="sx-scroll"><table class="sx-data">
+      <thead><tr><th>깊이 [mm]</th><th>σX [MPa]</th><th>±U</th><th>σY [MPa]</th><th>±U</th><th>τXY [MPa]</th></tr></thead>
+      <tbody>
+        <tr><td>0.025</td><td>−113.4</td><td>9.9</td><td>−110.1</td><td>9.8</td><td>−2.5</td></tr>
+        <tr><td>0.125</td><td>−178.1</td><td>12.3</td><td>−178.9</td><td>12.3</td><td>−0.9</td></tr>
+        <tr><td>0.225</td><td>−153.3</td><td>11.3</td><td>−154.7</td><td>11.3</td><td>+1.7</td></tr>
+        <tr><td>0.325</td><td>−62.7</td><td>8.5</td><td>−61.4</td><td>8.5</td><td>−2.5</td></tr>
+        <tr><td>0.425</td><td>−6.7</td><td>7.8</td><td>−8.7</td><td>7.8</td><td>−7.3</td></tr>
+        <tr><td>0.625</td><td>−10.5</td><td>7.8</td><td>−12.4</td><td>7.8</td><td>−5.8</td></tr>
+        <tr><td>0.825</td><td>−17.6</td><td>7.9</td><td>−8.3</td><td>7.8</td><td>−7.1</td></tr>
+      </tbody>
+    </table></div>
+    <ul class="rs-feature-list">
+      <li><strong>Uniform Stress 해석</strong> — σx −106.2±9.6, σy −106.3±9.6 MPa, σMIN −109.1, σMAX −103.5, σVM 106.4 MPa. 깊이 방향으로 평균한 값이라 최대 압축(−182 MPa)보다 작게 나옵니다.</li>
+      <li><strong>전단 성분</strong> — τXY는 모든 깊이에서 불확도 범위 안이므로 주응력 방향이 거의 정해지지 않는 등방 응력으로 볼 수 있습니다.</li>
+    </ul>
+  </div>
+  <div class="rs-section">
+    <h2 class="rs-section-title"><span>CAUTION</span>해석 시 주의점</h2>
+    <p style="font-size:15px; color:var(--text-dim); line-height:1.8; margin-bottom:18px;">이 시편은 입력 항복강도가 125 MPa로, 측정된 압축 피크(−182 MPa)가 항복강도의 80%(100 MPa)를 넘습니다. 홀드릴링에서는 항복강도의 약 60~80%를 넘는 응력에서 홀 주변에 국부 소성이 생겨 응력이 과대평가될 수 있어, 해당 구간은 정량 보증값보다 <strong>경향을 보는 참고치</strong>로 읽는 것이 안전합니다. 압축 피크의 위치(깊이)와 압축층이 사라지는 깊이 같은 경향 정보는 신뢰도가 높습니다.</p>
+    <p style="font-size:15px; color:var(--text-dim); line-height:1.8; margin-bottom:18px;">또 첫 몇 스텝(0.05 mm 이내)은 영점 설정과 표면 상태의 영향을 크게 받으므로, 표면 값 하나로 판단하지 말고 곡선 전체의 형태를 보시기 바랍니다.</p>
+  </div>
+  <div class="rs-section">
+    <h2 class="rs-section-title"><span>APPLICATIONS</span>활용 분야</h2>
+    <div class="rs-app-tags">
+      <span class="rs-app-tag">쇼트피닝 공정 조건 검증</span>
+      <span class="rs-app-tag">피닝 강도·커버리지 비교</span>
+      <span class="rs-app-tag">알루미늄 구조 부품</span>
+      <span class="rs-app-tag">표면처리 품질관리</span>
+      <span class="rs-app-tag">피로수명 개선 효과 확인</span>
+    </div>
+  </div>
+
+  <div class="rs-section">
+    <h2 class="rs-section-title"><span>FAQ</span>자주 묻는 질문</h2>
+    <div class="sx-faq">
+      <details class="faq-item">
+        <summary class="faq-q"><span>쇼트피닝 후 압축 잔류응력은 얼마나 깊이 들어가나요?</span>
+          <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="faq-a"><p>이 샘플에서는 압축 피크가 약 0.175 mm에 있고, 약 0.4 mm 이후에는 −20 MPa 이내로 줄었습니다. 압축층 깊이는 피닝 강도, 숏 크기, 소재 경도에 따라 달라지므로 공정 조건마다 실측해 확인해야 합니다.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q"><span>홀드릴링으로 표면 바로 아래 값도 믿을 수 있나요?</span>
+          <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="faq-a"><p>첫 몇 스텝은 영점(zero depth) 설정 오차와 표면 거칠기의 영향이 커서 불확도가 상대적으로 큽니다. 표면 첫 값보다 0.05 mm 이후 곡선의 형태와 피크 위치를 중심으로 해석하시길 권장합니다.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q"><span>항복강도의 80%를 넘으면 왜 참고치로만 보나요?</span>
+          <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="faq-a"><p>홀을 가공하면 홀 가장자리에 응력집중이 생기는데, 잔류응력이 항복강도에 가까우면 이 부분에서 국부 소성이 일어나 이완 변형률이 커져 응력이 크게 계산됩니다. 그래서 ASTM E837 해석 결과 중 항복강도의 일정 비율을 넘는 값은 과대평가 가능성을 표시하고 참고치로 다룹니다.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q"><span>Uniform과 Not Uniform 해석은 어떻게 구분해 쓰나요?</span>
+          <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="faq-a"><p>Uniform Stress는 깊이 방향 응력이 일정하다고 가정한 단일 값이고, Not Uniform Stress는 깊이별 분포를 구합니다. 쇼트피닝처럼 깊이에 따라 응력이 급변하는 공정은 반드시 Not Uniform 해석으로 확인해야 하며, Uniform 값은 스크리닝용으로만 쓰는 것이 좋습니다.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q"><span>이 데이터가 우리 부품의 값과 같을까요?</span>
+          <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="faq-a"><p>아닙니다. 이 값은 SINT가 자체 시편으로 측정한 샘플 데이터이며, 소재 상태·피닝 조건·측정 위치가 다르면 결과도 달라집니다. 실제 부품의 압축 잔류응력은 직접 측정해야 확인할 수 있습니다.</p></div>
+      </details>
+    </div>
+  </div>
+
+  <p style="font-size:14px; color:var(--text-mute); margin-bottom:16px;">관련 기술 자료 더 보기:</p>
+  <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom:48px;">
+    <a href="peening-residual-stress.html" style="padding:8px 16px; background:var(--bg-card); border:1px solid var(--line); border-radius:999px; font-size:13px; color:var(--text-dim); text-decoration:none;">→ 피닝 공정별 잔류응력 측정</a>
+    <a href="mts3000-hole-drilling-system.html" style="padding:8px 16px; background:var(--bg-card); border:1px solid var(--line); border-radius:999px; font-size:13px; color:var(--text-dim); text-decoration:none;">→ MTS3000 홀드릴링 시스템</a>
+    <a href="residual-stress.html" style="padding:8px 16px; background:var(--bg-card); border:1px solid var(--line); border-radius:999px; font-size:13px; color:var(--text-dim); text-decoration:none;">→ 잔류응력 측정 개요</a>
+    <a href="aluminum-weld-residual-stress.html" style="padding:8px 16px; background:var(--bg-card); border:1px solid var(--line); border-radius:999px; font-size:13px; color:var(--text-dim); text-decoration:none;">→ 알루미늄 용접부 샘플</a>
+    
+  </div>
+
+  <div style="padding:48px 40px; background:linear-gradient(135deg,var(--orange-tint) 0%,var(--white) 60%); border:1px solid var(--orange-line); border-radius:var(--radius); text-align:center;">
+    <div style="font-family:'Pretendard',sans-serif; font-size:11px; font-weight:700; color:var(--accent); letter-spacing:0.1em; margin-bottom:12px;">CONTACT US</div>
+    <h3 style="font-size:24px; font-weight:800; color:var(--charcoal); margin-bottom:12px;">쇼트피닝 잔류응력 측정 문의</h3>
+    <p style="font-size:15px; color:var(--text-dim); margin-bottom:28px; max-width:520px; margin-left:auto; margin-right:auto;">피닝 조건별 압축 잔류응력의 크기와 깊이를 확인하고 싶으시면 문의해 주세요. 시편 측정과 깊이별 해석을 지원합니다.</p>
+    <div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap;">
+      <a href="../contact.html" class="btn btn-primary">문의하기 →</a>
+      <a href="tel:031-680-1225" class="btn btn-secondary" style="display:inline-flex; align-items:center; gap:6px;">031-680-1225</a>
+    </div>
+    <p style="font-size:13px; color:var(--text-mute); margin:18px 0 0;">wgjeon@cndtec.co.kr</p>
+  </div>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-row">
+      <div class="footer-brand">
+        <img src="../assets/images/cnd-logo-dark.svg" alt="CND TECH 씨앤디테크" class="brand-logo-dark" width="260" height="46">
+        <span style="display:none; font-family:'Pretendard',sans-serif; font-weight:700; font-size:16px; color:#fff">CND TECH</span>
+        <p>시험·계측 토탈 솔루션. 25년 이상 경력 엔지니어의 현장 경험으로, 측정의 정확도를 책임집니다.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col"><h5>COMPANY</h5><ul><li><a href="../about.html">회사소개</a></li><li><a href="../products.html">사업분야</a></li><li><a href="../projects.html">주요실적</a></li></ul></div>
+        <div class="footer-col"><h5>RESOURCES</h5><ul><li><a href="residual-stress.html">잔류응력 측정</a></li><li><a href="peening-residual-stress.html">피닝 잔류응력 측정</a></li><li><a href="welding-residual-stress.html">용접 잔류응력 측정</a></li><li><a href="heat-treatment-residual-stress.html">열처리 잔류응력 측정</a></li></ul></div>
+        <div class="footer-col"><h5>CONTACT</h5><ul><li><a href="tel:031-680-1225">031-680-1225</a></li><li><a href="mailto:wgjeon@cndtec.co.kr">wgjeon@cndtec.co.kr</a></li><li><a href="https://candj.tistory.com/" target="_blank" rel="noopener">Tistory Blog</a></li></ul></div>
+      </div>
+    </div>
+    <div class="footer-meta"><span>© 2026 CNDTECH (씨앤디테크) · 경기도 화성시 동탄영천로 131 코너원스마트타워 1018호 · TEL 031-680-1225 · wgjeon@cndtec.co.kr</span></div>
+  </div>
+</footer>
+
+<script>
+// 언어 토글
+const langBtns = document.querySelectorAll('.lang-btn');
+const setLang = (lang) => {
+  document.documentElement.setAttribute('lang', lang);
+  document.querySelectorAll('[data-ko]').forEach(el => { const t = el.getAttribute('data-' + lang); if (t) el.innerHTML = t; });
+  langBtns.forEach(b => b.classList.toggle('active', b.dataset.lang === lang));
+  try { localStorage.setItem('cndtec-lang', lang); } catch(e) {}
+};
+langBtns.forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+try { const saved = localStorage.getItem('cndtec-lang'); if (saved) setLang(saved); } catch(e) {}
+
+// 모바일 메뉴
+const menuBtn = document.getElementById('menuBtn');
+const mobileNav = document.getElementById('mobileNav');
+const navClose = document.getElementById('navClose');
+if (menuBtn && mobileNav) {
+  menuBtn.addEventListener('click', () => mobileNav.classList.add('open'));
+  navClose && navClose.addEventListener('click', () => mobileNav.classList.remove('open'));
+  mobileNav.addEventListener('click', e => { if (e.target === mobileNav) mobileNav.classList.remove('open'); });
+}
+
+// Fade-in observer
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+}, { threshold: 0.08 });
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+</script>
+<script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>폴리머 소재 잔류응력 홀드릴링 측정 데이터와 한계 | 씨앤디테크</title>
+<meta name="description" content="폴리머 시편에 ASTM E837 홀드릴링을 적용한 샘플 데이터. 변형률은 크지만 응력은 작게 계산되는 이유와 점탄성 소재에서의 해석 한계를 정리했습니다." />
+<link rel="canonical" href="https://www.cndtec.co.kr/resources/polymer-residual-stress-sample.html" />
+<meta property="og:title" content="폴리머 소재 잔류응력 홀드릴링 측정 데이터와 한계 | 씨앤디테크" />
+<meta property="og:description" content="폴리머 시편에 ASTM E837 홀드릴링을 적용한 샘플 데이터. 변형률은 크지만 응력은 작게 계산되는 이유와 점탄성 소재에서의 해석 한계를 정리했습니다." />
+<meta property="og:type" content="article" />
+<meta property="og:image" content="https://www.cndtec.co.kr/assets/images/cnd-logo-400.png" />
+<meta property="og:image:width" content="400" />
+<meta property="og:image:alt" content="CND TECH 씨앤디테크 로고" />
+<meta property="og:url" content="https://www.cndtec.co.kr/resources/polymer-residual-stress-sample.html" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+<link rel="stylesheet" href="../css/style.css?v=9">
+<style>
+body, .container, p, h1, h2, h3, h4, h5, span, div, li, td, th, button, a {
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Malgun Gothic', sans-serif;
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "폴리머(플라스틱) 소재 잔류응력 홀드릴링 측정 샘플 데이터와 해석 한계",
+  "description": "폴리머 시편에 ASTM E837 홀드릴링을 적용한 샘플 데이터. 변형률은 크지만 응력은 작게 계산되는 이유와 점탄성 소재에서의 해석 한계를 정리했습니다.",
+  "author": {
+    "@type": "Organization",
+    "name": "씨앤디테크",
+    "url": "https://www.cndtec.co.kr"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "씨앤디테크",
+    "url": "https://www.cndtec.co.kr"
+  },
+  "datePublished": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "inLanguage": "ko",
+  "keywords": "폴리머 잔류응력, 플라스틱 잔류응력 측정, 점탄성, 홀드릴링, ASTM E837, 낮은 탄성계수"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "폴리머 부품에도 잔류응력 측정이 가능한가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "홀드릴링으로 변형률은 측정되지만, 점탄성 때문에 금속처럼 단순 환산하면 오차가 커집니다. 천공 조건 관리와 시간 의존 거동 보정이 필요하고, 결과는 참고치로 활용하는 것이 안전합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "변형률이 큰데 응력은 왜 작게 나오나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "응력은 변형률에 탄성계수를 곱해 구합니다. 이 폴리머의 E는 860 MPa로 알루미늄(71,000 MPa)의 약 1/80이라, 같은 변형률이라도 응력은 훨씬 작게 환산됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "탄성계수는 어떻게 정하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "재료 시험성적서의 값이나 같은 소재의 인장시험값을 사용합니다. 폴리머는 온도와 변형 속도에 민감하므로 측정 조건과 가까운 상태에서 구한 값을 쓰는 것이 좋습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "측정 중 가공열은 문제가 되지 않나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "문제가 됩니다. 천공 속도를 낮추고 스텝 사이 대기·냉각 시간을 두어 열 영향을 줄여야 하며, 온도 보상이 가능한 게이지 구성을 권장합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "폴리머 잔류응력은 다른 방법으로 평가할 수 없나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "성형품은 층 제거법, 편광 광탄성 관찰, 용제 균열 시험 등이 쓰이기도 합니다. 목적이 정량 응력인지 경향 파악인지에 따라 방법을 선택하므로 먼저 목적을 상담해 주세요."
+      }
+    }
+  ]
+}
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B25Y10FQK1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B25Y10FQK1');
+</script>
+<style>
+/* ── 페이지 전용 스타일 ── */
+.rs-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 32px 0;
+}
+@media (max-width: 640px) {
+  .rs-stat-grid { grid-template-columns: 1fr; }
+}
+.rs-stat-card {
+  padding: 24px 20px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  text-align: center;
+}
+.rs-stat-card .stat-val {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1;
+  margin-bottom: 6px;
+}
+.rs-stat-card .stat-label {
+  font-size: 12px;
+  color: var(--text-mute);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+.rs-section { margin: 56px 0; }
+.rs-section-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--charcoal);
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--line);
+}
+.rs-section-title span {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 11px;
+  color: var(--accent);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  display: block;
+  margin-bottom: 4px;
+}
+.rs-step-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin: 24px 0;
+}
+@media (max-width: 640px) {
+  .rs-step-grid { grid-template-columns: 1fr; }
+}
+.rs-step {
+  padding: 24px 20px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  position: relative;
+}
+.rs-step .step-num {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: 0.08em;
+  margin-bottom: 8px;
+}
+.rs-step h4 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--charcoal);
+  margin-bottom: 8px;
+}
+.rs-step p {
+  font-size: 13px;
+  color: var(--text-dim);
+  line-height: 1.65;
+  margin: 0;
+}
+.rs-img-wrap {
+  margin: 24px 0;
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--line);
+}
+.rs-img-wrap img {
+  width: 100%;
+  display: block;
+}
+.rs-img-caption {
+  font-size: 12px;
+  color: var(--text-mute);
+  text-align: center;
+  padding: 10px 16px;
+  background: var(--bg-card);
+  border-top: 1px solid var(--line);
+}
+.rs-img-duo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin: 24px 0;
+}
+@media (max-width: 640px) {
+  .rs-img-duo { grid-template-columns: 1fr; }
+}
+.rs-feature-list {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.rs-feature-list li {
+  padding: 12px 16px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  font-size: 14px;
+  color: var(--text-dim);
+  line-height: 1.6;
+}
+.rs-feature-list li strong {
+  color: var(--charcoal);
+  font-weight: 600;
+}
+.rs-spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  font-size: 14px;
+}
+.rs-spec-table th, .rs-spec-table td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+}
+.rs-spec-table th {
+  background: var(--bg-card);
+  font-weight: 600;
+  color: var(--charcoal);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  width: 36%;
+}
+.rs-spec-table td {
+  color: var(--text-dim);
+  font-family: 'Pretendard', sans-serif;
+  font-size: 13px;
+}
+.rs-app-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px 0;
+}
+.rs-app-tag {
+  padding: 8px 16px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 13px;
+  color: var(--text-dim);
+  font-weight: 500;
+}
+.rs-service-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin: 20px 0;
+}
+@media (max-width: 640px) {
+  .rs-service-grid { grid-template-columns: 1fr; }
+}
+.rs-service-card {
+  padding: 28px 24px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.rs-faq { margin: 20px 0; }
+.rs-faq-item {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--line);
+}
+.rs-faq-item:last-child { border-bottom: none; }
+.rs-faq-q {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--charcoal);
+  margin-bottom: 10px;
+  display: flex;
+  gap: 10px;
+}
+.rs-faq-q::before {
+  content: "Q";
+  font-family: 'Pretendard', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--accent);
+  background: var(--orange-tint);
+  padding: 2px 6px;
+  border-radius: 4px;
+  flex-shrink: 0;
+  margin-top: 2px;
+  letter-spacing: 0;
+}
+.rs-faq-a {
+  font-size: 14px;
+  color: var(--text-dim);
+  line-height: 1.75;
+  padding-left: 30px;
+}
+.rs-reason-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 24px 0;
+}
+@media (max-width: 640px) {
+  .rs-reason-grid { grid-template-columns: 1fr; }
+}
+.rs-reason-card {
+  padding: 24px 20px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--accent);
+  border-radius: var(--radius);
+}
+.rs-reason-card .reason-num {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1;
+  margin-bottom: 10px;
+}
+.rs-reason-card h4 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--charcoal);
+  margin-bottom: 8px;
+}
+.rs-reason-card p {
+  font-size: 13px;
+  color: var(--text-dim);
+  line-height: 1.65;
+  margin: 0;
+}
+
+.sx-note{margin:24px 0;padding:18px 20px;background:var(--orange-tint);border:1px solid var(--orange-line);border-radius:var(--radius);font-size:13.5px;color:var(--text-dim);line-height:1.75;}
+.sx-note strong{color:var(--charcoal);}
+.sx-data{width:100%;border-collapse:collapse;margin:16px 0;font-size:13px;}
+.sx-data th,.sx-data td{padding:10px 12px;text-align:right;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums;}
+.sx-data th{background:var(--bg-card);font-weight:600;color:var(--charcoal);font-size:12px;}
+.sx-data th:first-child,.sx-data td:first-child{text-align:left;}
+.sx-data td{color:var(--text-dim);}
+.sx-scroll{overflow-x:auto;}
+.sx-faq{display:flex;flex-direction:column;gap:8px;margin:20px 0;}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://www.cndtec.co.kr/"}, {"@type": "ListItem", "position": 2, "name": "기술자료", "item": "https://www.cndtec.co.kr/resources/"}, {"@type": "ListItem", "position": 3, "name": "잔류응력 측정", "item": "https://www.cndtec.co.kr/resources/category/residual-stress-measurement.html"}, {"@type": "ListItem", "position": 4, "name": "폴리머(플라스틱) 소재 잔류응력 홀드릴링 측정 샘플 데이터와 해석 한계", "item": "https://www.cndtec.co.kr/resources/polymer-residual-stress-sample.html"}]}
+</script>
+<link rel="stylesheet" href="../css/resource-unify.css?v=1">
+</head>
+<body>
+<div class="bg-grid"></div>
+<div class="bg-orange-glow"></div>
+
+<header>
+  <div class="nav">
+    <a href="../index.html" class="brand">
+      <img src="../assets/images/cnd-logo-dark.svg" alt="CND TECH 씨앤디테크" class="brand-logo brand-logo-full" width="229" height="40"><img src="../assets/images/cnd-logo-dark-compact.svg" alt="" aria-hidden="true" class="brand-logo brand-logo-compact" width="180" height="30">
+      <span style="display:none; align-items:center; gap:6px; font-family:'Pretendard',sans-serif; font-weight:700; font-size:18px; color:var(--charcoal)"><span style="color:var(--accent)">CND</span> TECH</span>
+    </a>
+    <nav class="nav-links">
+      <a href="../about.html" data-ko="회사소개" data-en="About">회사소개</a>
+      <a href="../products.html" data-ko="사업분야·제품" data-en="Products">사업분야·제품</a>
+      <a href="../projects.html" data-ko="주요실적" data-en="Projects">주요실적</a>
+      <a href="index.html" class="page-active" data-ko="기술자료" data-en="Resources">기술자료</a>
+      <a href="../index.html#blog" data-ko="블로그" data-en="Blog">블로그</a>
+      <a href="../contact.html" data-ko="문의" data-en="Contact">문의</a>
+    </nav>
+    <div class="nav-cta">
+      <div class="lang-toggle">
+        <button class="lang-btn active" data-lang="ko">KO</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <a href="../contact.html" class="btn btn-primary" data-ko="문의하기" data-en="Contact Us">문의하기 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+      <button class="menu-toggle" id="menuBtn" aria-label="메뉴"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+    </div>
+  </div>
+<nav class="mobile-subnav" aria-label="모바일 카테고리 메뉴">
+  <a href="../about.html">회사소개</a>
+  <a href="../products.html">사업분야·제품</a>
+  <a href="../projects.html">주요실적</a>
+  <a href="index.html" class="pill-active">기술자료</a>
+  <a href="../index.html#blog">블로그</a>
+  <a href="../contact.html">문의</a>
+</nav>
+</header>
+<div class="mobile-nav" id="mobileNav">
+  <div class="mobile-nav-panel">
+    <button class="mobile-nav-close" id="navClose"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+    <a href="../about.html">회사소개</a><a href="../products.html">사업분야·제품</a><a href="../projects.html">주요실적</a><a href="index.html">기술자료</a><a href="../index.html#blog">블로그</a><a href="../contact.html">문의</a>
+    <div class="nav-divider"></div>
+    <a href="../contact.html" class="btn btn-primary" style="justify-content:center; margin-top:8px">문의하기</a>
+  </div>
+</div>
+
+<main style="max-width:860px; margin:0 auto; padding:100px 24px 80px;">
+
+  <nav style="font-size:13px; color:var(--text-mute); margin-bottom:32px;">
+    <a href="../index.html" style="color:var(--text-mute); text-decoration:none;">홈</a>
+    <span style="margin:0 8px;">›</span>
+    <a href="index.html" style="color:var(--text-mute); text-decoration:none;">기술자료</a>
+    <span style="margin:0 8px;">›</span>
+    <span style="color:var(--charcoal);">폴리머 소재 잔류응력</span>
+  </nav>
+
+  <div style="margin-bottom:48px;">
+    <div style="display:inline-flex; align-items:center; gap:6px; padding:5px 12px; background:var(--orange-tint); border:1px solid var(--orange-line); border-radius:999px; font-family:'Pretendard',sans-serif; font-size:10px; color:var(--accent-deep); font-weight:700; margin-bottom:20px; letter-spacing:0.06em;">POLYMER · LOW MODULUS · ASTM E837</div>
+    <h1 style="font-size:clamp(28px,5vw,42px); font-weight:800; color:var(--charcoal); line-height:1.2; margin-bottom:20px;">폴리머 소재 잔류응력<br><span style="color:var(--accent);">홀드릴링 샘플 데이터와 해석 한계</span></h1>
+    <p style="font-size:17px; color:var(--text-dim); line-height:1.75; max-width:700px;">탄성계수가 낮은 폴리머는 변형률은 크게 읽히지만 응력으로 환산하면 작게 나옵니다. 금속용으로 만들어진 ASTM E837을 폴리머에 적용할 때 무엇을 조심해야 하는지 샘플로 보여드립니다.</p>
+  </div>
+
+  <div class="rs-stat-grid">
+    <div class="rs-stat-card">
+      <div class="stat-val">+977 µε</div>
+      <div class="stat-label">1.0 mm 깊이 εA<br>(변형률은 큼)</div>
+    </div>
+    <div class="rs-stat-card">
+      <div class="stat-val">±14 MPa</div>
+      <div class="stat-label">깊이별 응력 범위<br>(응력은 작음)</div>
+    </div>
+    <div class="rs-stat-card">
+      <div class="stat-val">860 MPa</div>
+      <div class="stat-label">입력 탄성계수 E<br>(알루미늄의 약 1/80)</div>
+    </div>
+  </div>
+
+  <div class="rs-section">
+    <h2 class="rs-section-title"><span>SAMPLE</span>시편 및 측정 조건</h2>
+    <div class="sx-note"><strong>자료 성격</strong> — 이 페이지의 수치는 <strong>SINT Technology 샘플 측정 데이터(참고용)</strong>입니다. 장비 제조사 SINT가 시편으로 측정한 결과를 기술 설명용으로 정리한 것이며, 실제 고객 부품의 측정값이 아닙니다. 같은 소재·공정이라도 시편 상태와 측정 위치에 따라 값은 달라지므로 절대값을 일반화해서는 안 됩니다.소재 종류는 자료에 기재되어 있지 않습니다.</div>
+    <table class="rs-spec-table">
+      <tbody>
+        <tr><th>소재</th><td>폴리머 시편 (수지 종류 미기재)</td></tr>
+        <tr><th>입력 물성</th><td>E = 860 MPa, ν = 0.45</td></tr>
+        <tr><th>시편 두께</th><td>24 mm</td></tr>
+        <tr><th>스트레인게이지</th><td>로제트 K-RY61-1.5/120R (직경 5.10 mm)</td></tr>
+        <tr><th>천공</th><td>40 steps, 총 깊이 2.0 mm, 홀 직경 1.89 mm, 편심 0.030 mm</td></tr>
+        <tr><th>측정 시스템</th><td>SINT MTS3000-Restan 홀드릴링 장치</td></tr>
+        <tr><th>앰프</th><td>HBM QuantumX MX440</td></tr>
+        <tr><th>깊이 확인</th><td>Mitutoyo 2046SB 다이얼 게이지</td></tr>
+        <tr><th>해석 규격</th><td>ASTM E837-13 (Not Uniform / Uniform Stress)</td></tr>
+        <tr><th>불확도</th><td>확장불확도, 포함계수 k=2 (약 95%)</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="rs-section">
+    <h2 class="rs-section-title"><span>RESULT 1</span>이완 변형률</h2>
+    <p style="font-size:15px; color:var(--text-dim); line-height:1.8; margin-bottom:18px;">1.0 mm 깊이에서 εA 977.0, εB 447.2, εC 49.2 µε로 금속 시편보다 훨씬 큰 변형률이 측정되었습니다. 다만 εC는 음수에서 양수로 바뀌는 등 격자별 거동이 크게 달라, 순수한 탄성 이완만이 아니라 폴리머 특유의 시간 의존 거동(크리프·이완)이 섞였을 가능성을 함께 고려해야 합니다.</p>
+    <div class="rs-img-wrap">
+      <img src="../assets/images/sint-samples/sint-polymer-strain.png" alt="Polymer sample relaxed strain vs depth" loading="lazy">
+      <div class="rs-img-caption">깊이별 이완 변형률 εA·εB·εC (SINT Technology 샘플 측정 데이터(참고용))</div>
+    </div>
+  </div>
+  <div class="rs-section">
+    <h2 class="rs-section-title"><span>RESULT 2</span>깊이별 잔류응력</h2>
+    <p style="font-size:15px; color:var(--text-dim); line-height:1.8; margin-bottom:18px;">탄성계수가 860 MPa로 낮아 큰 변형률도 응력으로는 작게 환산됩니다. Not Uniform 해석 결과는 σX −13.3~+7.2 MPa, σY −10.0~+14.3 MPa이고, 균일응력 해석은 σx −2.0±8.1, σy 0.1±7.8 MPa로 불확도 안에 있습니다. 깊이 0.025 mm의 σMAX 불확도는 ±38.6 MPa로 매우 큽니다.</p>
+    <div class="rs-img-wrap">
+      <img src="../assets/images/sint-samples/sint-polymer-stress.png" alt="Polymer sample residual stress vs depth" loading="lazy">
+      <div class="rs-img-caption">깊이별 잔류응력 σX·σY·τXY, 음영은 확장불확도 (SINT Technology 샘플 측정 데이터(참고용))</div>
+    </div>
+    <div class="sx-scroll"><table class="sx-data">
+      <thead><tr><th>깊이 [mm]</th><th>σX [MPa]</th><th>±U</th><th>σY [MPa]</th><th>±U</th><th>τXY [MPa]</th></tr></thead>
+      <tbody>
+        <tr><td>0.025</td><td>+7.2</td><td>11.4</td><td>+14.3</td><td>7.8</td><td>+0.2</td></tr>
+        <tr><td>0.225</td><td>−3.8</td><td>8.9</td><td>−2.9</td><td>7.8</td><td>−0.6</td></tr>
+        <tr><td>0.425</td><td>−4.1</td><td>9.1</td><td>−2.2</td><td>7.8</td><td>+0.0</td></tr>
+        <tr><td>0.625</td><td>−6.2</td><td>10.6</td><td>−4.4</td><td>7.8</td><td>+0.2</td></tr>
+        <tr><td>0.825</td><td>−9.8</td><td>13.7</td><td>−7.5</td><td>7.8</td><td>−0.1</td></tr>
+        <tr><td>0.975</td><td>−13.3</td><td>17.2</td><td>−10.0</td><td>7.8</td><td>−0.3</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+  <div class="rs-section">
+    <h2 class="rs-section-title"><span>LIMITS</span>폴리머에서 홀드릴링을 쓸 때의 한계</h2>
+    <ul class="rs-feature-list">
+      <li><strong>점탄성</strong> — ASTM E837은 선형 탄성 소재를 가정합니다. 폴리머는 하중을 제거한 뒤에도 시간에 따라 계속 변형(이완)되므로, 천공 속도와 대기 시간에 따라 같은 시편에서도 변형률이 달라질 수 있습니다.</li>
+      <li><strong>가공열</strong> — 드릴링 열로 국부 온도가 오르면 폴리머의 물성이 변하고 게이지 열출력도 생겨 오차가 됩니다.</li>
+      <li><strong>탄성계수 입력</strong> — 결과 응력은 E에 비례합니다. 폴리머는 온도·시간·배합에 따라 E가 크게 달라 입력값이 불확실합니다.</li>
+      <li><strong>게이지 접착</strong> — 낮은 강성 기재에는 게이지 보강 효과와 접착제 영향이 상대적으로 커집니다.</li>
+    </ul>
+    <div class="sx-note">이 샘플의 응력값은 <strong>참고용 환산치</strong>입니다. 폴리머 부품의 잔류응력은 점탄성을 고려한 별도의 측정 프로토콜과 보정을 거쳐야 신뢰할 수 있으며, 자세한 방법은 <a href="plastic-residual-stress.html" style="color:var(--accent-deep);">플라스틱 잔류응력 측정</a> 페이지를 참고하세요.</div>
+  </div>
+  <div class="rs-section">
+    <h2 class="rs-section-title"><span>APPLICATIONS</span>활용 분야</h2>
+    <div class="rs-app-tags">
+      <span class="rs-app-tag">사출 성형품 잔류응력 검토</span>
+      <span class="rs-app-tag">엔지니어링 플라스틱 부품</span>
+      <span class="rs-app-tag">복합재·수지 구조물</span>
+      <span class="rs-app-tag">변형·휨 원인 조사</span>
+      <span class="rs-app-tag">측정법 적합성 사전 검토</span>
+    </div>
+  </div>
+
+  <div class="rs-section">
+    <h2 class="rs-section-title"><span>FAQ</span>자주 묻는 질문</h2>
+    <div class="sx-faq">
+      <details class="faq-item">
+        <summary class="faq-q"><span>폴리머 부품에도 잔류응력 측정이 가능한가요?</span>
+          <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="faq-a"><p>홀드릴링으로 변형률은 측정되지만, 점탄성 때문에 금속처럼 단순 환산하면 오차가 커집니다. 천공 조건 관리와 시간 의존 거동 보정이 필요하고, 결과는 참고치로 활용하는 것이 안전합니다.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q"><span>변형률이 큰데 응력은 왜 작게 나오나요?</span>
+          <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="faq-a"><p>응력은 변형률에 탄성계수를 곱해 구합니다. 이 폴리머의 E는 860 MPa로 알루미늄(71,000 MPa)의 약 1/80이라, 같은 변형률이라도 응력은 훨씬 작게 환산됩니다.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q"><span>탄성계수는 어떻게 정하나요?</span>
+          <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="faq-a"><p>재료 시험성적서의 값이나 같은 소재의 인장시험값을 사용합니다. 폴리머는 온도와 변형 속도에 민감하므로 측정 조건과 가까운 상태에서 구한 값을 쓰는 것이 좋습니다.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q"><span>측정 중 가공열은 문제가 되지 않나요?</span>
+          <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="faq-a"><p>문제가 됩니다. 천공 속도를 낮추고 스텝 사이 대기·냉각 시간을 두어 열 영향을 줄여야 하며, 온도 보상이 가능한 게이지 구성을 권장합니다.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q"><span>폴리머 잔류응력은 다른 방법으로 평가할 수 없나요?</span>
+          <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="faq-a"><p>성형품은 층 제거법, 편광 광탄성 관찰, 용제 균열 시험 등이 쓰이기도 합니다. 목적이 정량 응력인지 경향 파악인지에 따라 방법을 선택하므로 먼저 목적을 상담해 주세요.</p></div>
+      </details>
+    </div>
+  </div>
+
+  <p style="font-size:14px; color:var(--text-mute); margin-bottom:16px;">관련 기술 자료 더 보기:</p>
+  <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom:48px;">
+    <a href="plastic-residual-stress.html" style="padding:8px 16px; background:var(--bg-card); border:1px solid var(--line); border-radius:999px; font-size:13px; color:var(--text-dim); text-decoration:none;">→ 플라스틱 잔류응력 측정</a>
+    <a href="mts3000-hole-drilling-system.html" style="padding:8px 16px; background:var(--bg-card); border:1px solid var(--line); border-radius:999px; font-size:13px; color:var(--text-dim); text-decoration:none;">→ MTS3000 홀드릴링 시스템</a>
+    <a href="residual-stress.html" style="padding:8px 16px; background:var(--bg-card); border:1px solid var(--line); border-radius:999px; font-size:13px; color:var(--text-dim); text-decoration:none;">→ 잔류응력 측정 개요</a>
+    <a href="titanium-stress-relief-residual-stress.html" style="padding:8px 16px; background:var(--bg-card); border:1px solid var(--line); border-radius:999px; font-size:13px; color:var(--text-dim); text-decoration:none;">→ 응력제거 열처리 티타늄 샘플</a>
+    
+  </div>
+
+  <div style="padding:48px 40px; background:linear-gradient(135deg,var(--orange-tint) 0%,var(--white) 60%); border:1px solid var(--orange-line); border-radius:var(--radius); text-align:center;">
+    <div style="font-family:'Pretendard',sans-serif; font-size:11px; font-weight:700; color:var(--accent); letter-spacing:0.1em; margin-bottom:12px;">CONTACT US</div>
+    <h3 style="font-size:24px; font-weight:800; color:var(--charcoal); margin-bottom:12px;">폴리머 잔류응력 측정 상담</h3>
+    <p style="font-size:15px; color:var(--text-dim); margin-bottom:28px; max-width:520px; margin-left:auto; margin-right:auto;">소재와 형상에 맞는 측정 가능성과 방법을 먼저 검토해 드립니다. 편하게 문의해 주세요.</p>
+    <div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap;">
+      <a href="../contact.html" class="btn btn-primary">문의하기 →</a>
+      <a href="tel:031-680-1225" class="btn btn-secondary" style="display:inline-flex; align-items:center; gap:6px;">031-680-1225</a>
+    </div>
+    <p style="font-size:13px; color:var(--text-mute); margin:18px 0 0;">wgjeon@cndtec.co.kr</p>
+  </div>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-row">
+      <div class="footer-brand">
+        <img src="../assets/images/cnd-logo-dark.svg" alt="CND TECH 씨앤디테크" class="brand-logo-dark" width="260" height="46">
+        <span style="display:none; font-family:'Pretendard',sans-serif; font-weight:700; font-size:16px; color:#fff">CND TECH</span>
+        <p>시험·계측 토탈 솔루션. 25년 이상 경력 엔지니어의 현장 경험으로, 측정의 정확도를 책임집니다.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col"><h5>COMPANY</h5><ul><li><a href="../about.html">회사소개</a></li><li><a href="../products.html">사업분야</a></li><li><a href="../projects.html">주요실적</a></li></ul></div>
+        <div class="footer-col"><h5>RESOURCES</h5><ul><li><a href="residual-stress.html">잔류응력 측정</a></li><li><a href="peening-residual-stress.html">피닝 잔류응력 측정</a></li><li><a href="welding-residual-stress.html">용접 잔류응력 측정</a></li><li><a href="heat-treatment-residual-stress.html">열처리 잔류응력 측정</a></li></ul></div>
+        <div class="footer-col"><h5>CONTACT</h5><ul><li><a href="tel:031-680-1225">031-680-1225</a></li><li><a href="mailto:wgjeon@cndtec.co.kr">wgjeon@cndtec.co.kr</a></li><li><a href="https://candj.tistory.com/" target="_blank" rel="noopener">Tistory Blog</a></li></ul></div>
+      </div>
+    </div>
+    <div class="footer-meta"><span>© 2026 CNDTECH (씨앤디테크) · 경기도 화성시 동탄영천로 131 코너원스마트타워 1018호 · TEL 031-680-1225 · wgjeon@cndtec.co.kr</span></div>
+  </div>
+</footer>
+
+<script>
+// 언어 토글
+const langBtns = document.querySelectorAll('.lang-btn');
+const setLang = (lang) => {
+  document.documentElement.setAttribute('lang', lang);
+  document.querySelectorAll('[data-ko]').forEach(el => { const t = el.getAttribute('data-' + lang); if (t) el.innerHTML = t; });
+  langBtns.forEach(b => b.classList.toggle('active', b.dataset.lang === lang));
+  try { localStorage.setItem('cndtec-lang', lang); } catch(e) {}
+};
+langBtns.forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+try { const saved = localStorage.getItem('cndtec-lang'); if (saved) setLang(saved); } catch(e) {}
+
+// 모바일 메뉴
+const menuBtn = document.getElementById('menuBtn');
+const mobileNav = document.getElementById('mobileNav');
+const navClose = document.getElementById('navClose');
+if (menuBtn && mobileNav) {
+  menuBtn.addEventListener('click', () => mobileNav.classList.add('open'));
+  navClose && navClose.addEventListener('click', () => mobileNav.classList.remove('open'));
+  mobileNav.addEventListener('click', e => { if (e.target === mobileNav) mobileNav.classList.remove('open'); });
+}
+
+// Fade-in observer
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+}, { threshold: 0.08 });
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+</script>
+<script src="../js/main.js"></script>
+</body>
+</html>

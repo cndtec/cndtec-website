@@ -1,0 +1,107 @@
+/* ================================================================
+   기술자료(resources/*) 디자인 통일 — 홈(랜딩) 톤 적용
+   · 페이지마다 접두어가 다른 인라인 스타일(rs-/sg-/pcb-/pr- 등)을
+     속성 선택자로 한꺼번에 덮어쓴다. 각 페이지 <head> 마지막에 로드.
+   · 홈 기준: 흰 배경, 잉크 #171a1d, 라인 #dce0e4, 카드 모서리 7px,
+     eyebrow(주황 짧은 선 + 대문자), 두껍고 촘촘한 제목, 장식 최소화
+   ================================================================ */
+:root {
+  --radius: 7px;
+  --ru-ink: #171a1d;
+  --ru-muted: #626970;
+  --ru-line: #dce0e4;
+  --ru-card-line: #d7dce0;
+  --ru-wash: #f4f5f7;
+  --ru-orange: #fe7101;
+  --ru-orange-dark: #a45500;
+  --bg-card: #ffffff;
+  --shadow-sm: none;
+}
+body { background: #fff; color: var(--ru-ink); word-break: keep-all; overflow-wrap: break-word; }
+
+/* ---------- 상단 태그(알약) → eyebrow ---------- */
+main div[style*="border-radius:999px"][style*="orange-tint"],
+main span[style*="border-radius:999px"][style*="orange-tint"] {
+  background: none !important; border: 0 !important; padding: 0 !important; border-radius: 0 !important;
+  display: flex !important; align-items: center; gap: 10px !important;
+  font-family: 'Manrope','Pretendard',sans-serif !important; font-size: 13px !important; font-weight: 800 !important;
+  letter-spacing: .09em !important; color: var(--ru-orange-dark) !important; text-transform: uppercase; margin-bottom: 18px !important;
+}
+main div[style*="border-radius:999px"][style*="orange-tint"]::before,
+main span[style*="border-radius:999px"][style*="orange-tint"]::before {
+  content: ''; width: 28px; height: 2px; background: var(--ru-orange); flex: 0 0 auto;
+}
+
+/* ---------- 제목 ---------- */
+main h1 { letter-spacing: -.05em !important; line-height: 1.2 !important; font-weight: 800 !important; color: var(--ru-ink) !important; }
+main h1 span { color: #ad5600 !important; }
+main h1 > span { display: block; }
+main h2, main h3 { letter-spacing: -.035em; }
+
+/* ---------- 섹션 제목 ---------- */
+main [class$="section-title"] {
+  font-size: 26px; font-weight: 800; letter-spacing: -.04em; line-height: 1.3; color: var(--ru-ink);
+  border-bottom: 1px solid var(--ru-line); border-left: 0 !important; padding-left: 0 !important; padding-bottom: 14px; margin-bottom: 22px;
+}
+main [class$="section-title"] span {
+  display: flex !important; align-items: center; gap: 10px; font-family: 'Manrope','Pretendard',sans-serif;
+  font-size: 12px; font-weight: 800; letter-spacing: .09em; color: var(--ru-orange-dark); margin-bottom: 8px;
+}
+main [class$="section-title"] span::before { content: ''; width: 24px; height: 2px; background: var(--ru-orange); }
+main [class$="section-sub"] { color: var(--ru-muted); }
+
+/* ---------- 카드 계열 ---------- */
+main [class$="stat-card"], main [class$="-step"], main [class$="reason-card"], main [class$="service-card"],
+main [class$="-card"]:not(.res-card):not([class*="stat"]), main .rs-step {
+  background: #fff; border-color: var(--ru-card-line); border-radius: 7px; box-shadow: none;
+}
+main [class$="stat-card"] { text-align: left; padding: 22px 22px; border-top: 3px solid var(--ru-orange); }
+main [class$="stat-card"] .stat-val, main [class$="stat-card"] .sv, main [class$="stat-card"] [class*="val"] {
+  font-family: 'Manrope','Pretendard',sans-serif; font-weight: 800; letter-spacing: -.045em; color: var(--ru-ink);
+}
+main [class$="reason-card"] { border-top: 3px solid var(--ru-orange); }
+main .reason-num, main .step-num { font-family: 'Manrope','Pretendard',sans-serif; }
+
+/* ---------- 이미지 ---------- */
+main [class$="img-wrap"] { border-radius: 6px; border-color: var(--ru-card-line); background: #fff; }
+main [class$="img-caption"] { background: var(--ru-wash); color: var(--ru-muted); text-align: left; }
+
+/* ---------- 표·목록 ---------- */
+main table th { background: var(--ru-wash); color: var(--ru-ink); }
+main .rs-feature-list li { border-color: var(--ru-card-line); border-left-color: var(--ru-orange); border-radius: 0 6px 6px 0; background: #fff; }
+
+/* ---------- 태그/내부링크 알약 ---------- */
+main .rs-app-tag, main a[style*="border-radius:999px"], main span[class*="tag"][class*="app"] {
+  border-radius: 6px !important; background: #fff !important; border-color: var(--ru-card-line) !important;
+}
+main a[style*="border-radius:999px"]:hover { border-color: var(--ru-orange) !important; color: var(--ru-orange-dark) !important; }
+
+/* ---------- FAQ (홈과 동일한 +/− 리스트) ---------- */
+main .faq-item, main [class$="faq-item"] {
+  border: 0; border-bottom: 1px solid #d3d9de; border-radius: 0; background: transparent; box-shadow: none;
+}
+main .faq-item[open] { box-shadow: none; border-color: #d3d9de; }
+main .faq-q { padding: 20px 3px; font-size: 16px; font-weight: 650; color: var(--ru-ink); }
+main .faq-item[open] .faq-q { color: var(--ru-ink); }
+main .faq-chevron { display: none; }
+main .faq-q::after { content: '+'; font: 600 23px/1 'Manrope',sans-serif; color: #9c5100; flex-shrink: 0; }
+main .faq-item[open] .faq-q::after { content: '−'; }
+main .faq-a { padding: 0 3px 20px; }
+main .faq-a p { border-top: 0; padding-top: 0; color: var(--ru-muted); }
+.sx-faq { gap: 0 !important; border-top: 1px solid #cbd0d5; }
+
+/* ---------- CTA 박스 ---------- */
+main div[style*="linear-gradient(135deg"] {
+  background: var(--ru-wash) !important; border: 1px solid var(--ru-line) !important; border-radius: 8px !important; text-align: left !important;
+}
+main div[style*="linear-gradient(135deg"] [style*="margin-left:auto"] { margin-left: 0 !important; margin-right: 0 !important; }
+main div[style*="linear-gradient(135deg"] div[style*="justify-content:center"] { justify-content: flex-start !important; }
+main div[style*="linear-gradient(135deg"] h3 { letter-spacing: -.04em; }
+
+/* ---------- 버튼 ---------- */
+main .btn { border-radius: 5px; font-weight: 750; }
+main .btn-secondary { background: #fff; border: 1px solid #bcc2c8; color: #1c2024; }
+main .btn-secondary:hover { background: #f5f6f7; border-color: #8d949b; }
+
+/* ---------- 브레드크럼 ---------- */
+main nav[style*="font-size:13px"] { letter-spacing: 0; }

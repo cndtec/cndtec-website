@@ -581,3 +581,15 @@ SEO 적용사항:
 - style.css v8: 본문 색상 중립 톤(웜→뉴트럴), Pretendard 폰트, 배경 장식(.bg-grid/.bg-orange-glow) 숨김, `.sec-dark/.cta-band` 딥 네이비(#1B2230), 주황 버튼 글자색 #171A1D.
 - 정사각 로고: `디자인협업_자료/로고_정사각/` (구글비즈니스 720px, 블로그 프로필 161/400px).
 - 실브라우저/모바일 햄버거/EN 토글 확인은 사용자 PC에서 필요.
+
+## 2026-12-24 SINT 샘플 데이터·링코어 기술자료 6종 (로컬 적용, 미푸시)
+- 신규: `resources/mts3000-ringcore.html`, `shot-peened-aluminum-residual-stress.html`, `aluminum-weld-residual-stress.html`, `titanium-stress-relief-residual-stress.html`, `polymer-residual-stress-sample.html`, `deep-rolled-forging-residual-stress.html`.
+- 출처: SINT Technology 샘플 측정 PDF 5종과 MTS3000 RINGCORE 브로셔(Rev 01). 샘플 수치는 "SINT Technology 샘플 측정 데이터(참고용)"로 표기, 고객 데이터 아님. 작업자명·SINT 로고는 사용하지 않음.
+- 그래프(matplotlib 자체 제작): `assets/images/sint-samples/`, 브로셔 이미지: `assets/images/ringcore/`.
+- 등록 완료: resources/index.html, category/residual-stress-measurement.html(카드+ItemList), sitemap.xml, rss.xml, llms.txt, 관련 기존 페이지 5곳 교차 링크.
+- mts3000.com 링코어 페이지는 가져오지 못해 브로셔만 근거로 사용. 링코어는 ASTM E837 적용 범위 밖이라고 명시.
+- 티타늄 샘플은 열처리 전후 구분 정보가 없어 전후 비교로 서술하지 않음.
+
+## 2026-12-24 기술자료 디자인 통일 (로컬 적용, 미푸시)
+- `css/resource-unify.css?v=1` 신규: resources/*.html(55) + resources/category/*.html(7) `</head>` 직전에 로드. 홈 톤(eyebrow, 섹션 제목, 7px 카드, 홈식 FAQ +/−, 회색 CTA 박스)으로 페이지별 접두어(rs-/sg-/pcb-/pr-) 스타일을 속성 선택자로 덮어씀.
+- 새 기술자료 페이지 템플릿에는 이 링크를 포함할 것.
