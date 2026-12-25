@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
 
   <url>
     <loc>https://www.cndtec.co.kr/</loc>
@@ -52,9 +52,18 @@
 
   <url>
     <loc>https://www.cndtec.co.kr/resources/residual-stress.html</loc>
-    <lastmod>2026-07-26</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <video:video>
+      <video:thumbnail_loc>https://www.cndtec.co.kr/assets/images/video/residual-stress-intro-poster.jpg</video:thumbnail_loc>
+      <video:title>홀드릴링 잔류응력 측정 과정 (ASTM E837) — 씨앤디테크 도면 애니메이션</video:title>
+      <video:description>용접부 잔류응력의 분포부터 3방향 로젯 스트레인게이지 부착, 게이지 중심의 단계별 드릴링, 깊이별 해방 변형률 기록, ASTM E837에 따른 주응력 크기·방향 계산까지 홀드릴링 잔류응력 측정 과정을 45초 도면 애니메이션으로 설명합니다. 도면의 수치와 그래프는 예시입니다.</video:description>
+      <video:content_loc>https://www.cndtec.co.kr/assets/video/residual-stress-intro.mp4</video:content_loc>
+      <video:duration>45</video:duration>
+      <video:publication_date>2026-12-26T00:00:00+09:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
   </url>
 
   <url>
@@ -73,9 +82,18 @@
 
   <url>
     <loc>https://www.cndtec.co.kr/resources/strain-gauge-bonding.html</loc>
-    <lastmod>2026-08-12</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <video:video>
+      <video:thumbnail_loc>https://www.cndtec.co.kr/assets/images/video/strain-gauge-installation-intro-poster.jpg</video:thumbnail_loc>
+      <video:title>스트레인게이지 부착 과정 — 표면 처리·접착·결선·점검 (씨앤디테크 도면 애니메이션)</video:title>
+      <video:description>탈지와 ±45° 교차 연마, 기준선 표시, 한 방향 세척, 테이프를 이용한 게이지 정렬, 전용 접착제 도포와 가압, 리드선 납땜과 코팅, 게이지 저항·절연 저항 점검까지 스트레인게이지 부착 절차를 45초 도면 애니메이션으로 설명합니다. 그림의 두께·크기는 과장했고 수치는 예시입니다.</video:description>
+      <video:content_loc>https://www.cndtec.co.kr/assets/video/strain-gauge-installation-intro.mp4</video:content_loc>
+      <video:duration>45</video:duration>
+      <video:publication_date>2026-12-26T00:00:00+09:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
   </url>
 
   <url>
